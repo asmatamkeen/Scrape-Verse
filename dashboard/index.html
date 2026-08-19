@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Changelog Radar</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark">◎</span>
+        <div>
+          <h1>Changelog Radar</h1>
+          <p class="subtitle">Tracking Notion · Supabase · Stripe · Vercel via Bright Data Scraper Studio</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span class="last-updated" id="last-updated">—</span>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" type="button">
+          <span id="theme-icon">🌙</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="stats" id="stats" aria-label="Summary statistics"></section>
+
+    <section class="charts">
+      <div class="card chart-card">
+        <h2>Updates per company</h2>
+        <div class="chart-wrap"><canvas id="barChart" height="220"></canvas></div>
+      </div>
+      <div class="card heatmap-card">
+        <h2>Activity heatmap</h2>
+        <div id="heatmaps"></div>
+      </div>
+    </section>
+
+    <section class="filters" aria-label="Filter updates">
+      <div class="filter-group">
+        <label for="filter-company">Company</label>
+        <select id="filter-company">
+          <option value="all">All companies</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="filter-category">Category</label>
+        <select id="filter-category">
+          <option value="all">All categories</option>
+          <option value="New Feature">New Feature</option>
+          <option value="Improvement">Improvement</option>
+          <option value="Bug Fix">Bug Fix</option>
+          <option value="Breaking Change">Breaking Change</option>
+        </select>
+      </div>
+      <label class="filter-checkbox">
+        <input type="checkbox" id="filter-new" />
+        New only
+      </label>
+      <div class="filter-count" id="filter-count"></div>
+    </section>
+
+    <section class="feed" id="feed" aria-label="Changelog feed"></section>
+  </main>
+
+  <footer class="footer">
+    <span id="footer-generated">—</span>
+    <span class="footer-dot">·</span>
+    <span>Powered by Bright Data Scraper Studio</span>
+  </footer>
+
+  <script src="vendor/chart.umd.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

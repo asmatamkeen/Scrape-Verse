@@ -1,0 +1,34 @@
+[
+  {
+    "id": "notion",
+    "name": "Notion",
+    "url": "https://www.notion.com/releases",
+    "description": "Extract every entry from this reverse-chronological product release notes list. For each entry return: date (the publish date as shown), title (the headline), description (the summary or body text). Return a JSON array, newest first.",
+    "color": "#2a78d6",
+    "color_dark": "#3987e5"
+  },
+  {
+    "id": "supabase",
+    "name": "Supabase",
+    "url": "https://supabase.com/changelog",
+    "description": "Extract every entry from this reverse-chronological product changelog list. For each entry return: date (the publish date as shown), title (the headline), description (the summary or body text). Return a JSON array, newest first.",
+    "color": "#eb6834",
+    "color_dark": "#d95926"
+  },
+  {
+    "id": "stripe",
+    "name": "Stripe",
+    "url": "https://stripe.com/changelog",
+    "description": "Extract every entry from this reverse-chronological product changelog list. For each entry return: date (the publish date as shown), title (the headline or category), description (the summary or body text). Return a JSON array, newest first.",
+    "color": "#1baf7a",
+    "color_dark": "#199e70"
+  },
+  {
+    "id": "vercel",
+    "name": "Vercel",
+    "url": "https://vercel.com/changelog",
+    "description": "Extract every entry from this reverse-chronological product changelog list. For each entry return: date (the publish date as shown), title (the headline), description (the summary or body text). Return a JSON array, newest first.",
+    "color": "#eda100",
+    "color_dark": "#c98500"
+  }
+]
