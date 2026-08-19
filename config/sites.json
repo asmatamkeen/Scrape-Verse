@@ -16,10 +16,10 @@
     "color_dark": "#d95926"
   },
   {
-    "id": "stripe",
-    "name": "Stripe",
-    "url": "https://stripe.com/changelog",
-    "description": "Extract every entry from this reverse-chronological product changelog list. For each entry return: date (the publish date as shown), title (the headline or category), description (the summary or body text). Return a JSON array, newest first.",
+    "id": "linear",
+    "name": "Linear",
+    "url": "https://linear.app/changelog",
+    "description": "Extract every entry from this reverse-chronological product changelog list. For each entry return: date (the publish date as shown), title (the headline), description (the summary or body text). Return a JSON array, newest first.",
     "color": "#1baf7a",
     "color_dark": "#199e70"
   },

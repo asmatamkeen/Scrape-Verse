@@ -1,7 +1,7 @@
 import { readdir } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { readJSON, writeJSONAtomic } from "./lib/fsjson.mjs";
-import { normalizeEntry } from "./lib/normalize.mjs";
+import { flattenRawRow } from "./lib/normalize.mjs";
 import { entryId } from "./lib/hash.mjs";
 import { classify } from "./lib/classify.mjs";
 
@@ -42,7 +42,7 @@ for (const site of sites) {
     continue;
   }
   const snapshot = await readJSON(snapFile);
-  const normalized = snapshot.raw.map(normalizeEntry).filter((e) => e.title || e.description);
+  const normalized = snapshot.raw.flatMap(flattenRawRow);
 
   const masterPath = new URL(`${site.id}.json`, ENTRIES_DIR);
   const master = await readJSON(masterPath, { company: site.id, entries: [] });

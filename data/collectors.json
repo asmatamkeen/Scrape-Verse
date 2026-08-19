@@ -1,0 +1,26 @@
+{
+  "notion": {
+    "collector_id": "c_mt0i3uqgk2jw9mba1",
+    "url": "https://www.notion.com/releases",
+    "status": "done",
+    "created_at": "2026-08-19T19:49:54.284Z"
+  },
+  "supabase": {
+    "collector_id": "c_mt0i9z4n2euzxfppj4",
+    "url": "https://supabase.com/changelog",
+    "status": "done",
+    "created_at": "2026-08-19T19:53:33.861Z"
+  },
+  "vercel": {
+    "collector_id": "c_mt0ikr883rahvkaik",
+    "url": "https://vercel.com/changelog",
+    "status": "done",
+    "created_at": "2026-08-19T20:02:09.395Z"
+  },
+  "linear": {
+    "collector_id": "c_mt0j11at1nvvxddo9i",
+    "url": "https://linear.app/changelog",
+    "status": "done",
+    "created_at": "2026-08-19T20:13:11.588Z"
+  }
+}

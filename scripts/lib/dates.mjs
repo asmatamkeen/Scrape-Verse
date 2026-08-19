@@ -11,9 +11,15 @@ export function parseDate(raw) {
   if (!raw) return null;
   const s = String(raw).trim();
 
+  // Use local getters (not toISOString) to read back the same calendar date
+  // the parser constructed at local midnight — toISOString() converts to
+  // UTC first, which rolls the day backward for any timezone ahead of UTC.
   const native = new Date(s);
   if (!Number.isNaN(native.getTime()) && /\d{4}/.test(s)) {
-    return native.toISOString().slice(0, 10);
+    const y = native.getFullYear();
+    const m = String(native.getMonth() + 1).padStart(2, "0");
+    const d = String(native.getDate()).padStart(2, "0");
+    return `${y}-${m}-${d}`;
   }
 
   const m1 = s.match(/([A-Za-z]{3,})\.?\s+(\d{1,2}),?\s+(\d{4})/);
