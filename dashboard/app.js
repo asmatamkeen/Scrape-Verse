@@ -285,7 +285,7 @@
           }
         });
       },
-      { threshold: 0.12, rootMargin: "0px 0px -30px 0px" }
+      { threshold: 0.01, rootMargin: "0px 0px 200px 0px" }
     );
     targets.forEach((el) => observer.observe(el));
   }
@@ -382,6 +382,15 @@
       : "No data generated yet";
   }
 
+  function setupLiveClock() {
+    const el = document.getElementById("live-clock");
+    function tick() {
+      el.textContent = new Date().toISOString().slice(0, 19).replace("T", " ") + " UTC";
+    }
+    tick();
+    setInterval(tick, 1000);
+  }
+
   // ---------- 3D tilt: cards/tiles rotate in real 3D as the mouse moves
   // over them (a real perspective + rotateX/rotateY transform, not a static
   // effect). Delegated on document so it keeps working across re-renders. ----------
@@ -420,6 +429,7 @@
   setupTheme();
   setupFilters();
   setupTilt();
+  setupLiveClock();
   renderHeader();
   renderStats();
   renderBarChart();

@@ -4,9 +4,14 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Changelog Radar</title>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <div class="ambient-shader" id="ambient-shader" aria-hidden="true">
+    <canvas id="shader-canvas"></canvas>
+  </div>
+
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand">
@@ -17,6 +22,7 @@
         </div>
       </div>
       <div class="topbar-actions">
+        <span class="live-clock" id="live-clock">—</span>
         <span class="last-updated" id="last-updated">—</span>
         <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" type="button">
           <span id="theme-icon">🌙</span>
@@ -74,6 +80,7 @@
 
   <script src="vendor/chart.umd.js"></script>
   <script src="data.js"></script>
+  <script src="shader-bg.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
