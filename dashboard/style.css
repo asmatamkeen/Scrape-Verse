@@ -1,6 +1,5 @@
 :root {
   color-scheme: light;
-  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
   --page: #f2f0eb;
   --surface-1: #fcfcfb;
   --text-primary: #0b0b0b;
@@ -21,10 +20,10 @@
   --status-neutral: #898781;
 
   /* Spatial / glass tokens */
-  --glass-bg: rgba(255, 255, 255, 0.82);
-  --glass-bg-strong: rgba(255, 255, 255, 0.92);
+  --glass-bg: rgba(255, 255, 255, 0.58);
+  --glass-bg-strong: rgba(255, 255, 255, 0.72);
   --glass-border: rgba(255, 255, 255, 0.55);
-  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.7), inset 0 -1px 0 rgba(11, 11, 11, 0.06);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.7);
   --glass-shadow: 0 1px 2px rgba(20, 18, 12, 0.05), 0 12px 32px -8px rgba(20, 18, 12, 0.14);
   --glass-shadow-hover: 0 2px 4px rgba(20, 18, 12, 0.06), 0 20px 44px -10px rgba(20, 18, 12, 0.20);
   --blob-a: rgba(42, 120, 214, 0.40);
@@ -50,10 +49,10 @@
     --series-linear: #199e70;
     --series-vercel: #c98500;
 
-    --glass-bg: rgba(28, 29, 33, 0.82);
-    --glass-bg-strong: rgba(32, 33, 38, 0.92);
+    --glass-bg: rgba(28, 29, 33, 0.55);
+    --glass-bg-strong: rgba(32, 33, 38, 0.72);
     --glass-border: rgba(255, 255, 255, 0.09);
-    --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.07), inset 0 -1px 0 rgba(0, 0, 0, 0.25);
+    --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.05);
     --glass-shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 16px 40px -10px rgba(0, 0, 0, 0.55);
     --glass-shadow-hover: 0 2px 4px rgba(0, 0, 0, 0.45), 0 24px 56px -12px rgba(0, 0, 0, 0.65);
     --blob-a: rgba(57, 135, 229, 0.42);
@@ -79,10 +78,10 @@
   --series-linear: #199e70;
   --series-vercel: #c98500;
 
-  --glass-bg: rgba(28, 29, 33, 0.82);
-  --glass-bg-strong: rgba(32, 33, 38, 0.92);
+  --glass-bg: rgba(28, 29, 33, 0.55);
+  --glass-bg-strong: rgba(32, 33, 38, 0.72);
   --glass-border: rgba(255, 255, 255, 0.09);
-  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.07), inset 0 -1px 0 rgba(0, 0, 0, 0.25);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.05);
   --glass-shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 16px 40px -10px rgba(0, 0, 0, 0.55);
   --glass-shadow-hover: 0 2px 4px rgba(0, 0, 0, 0.45), 0 24px 56px -12px rgba(0, 0, 0, 0.65);
   --blob-a: rgba(57, 135, 229, 0.22);
@@ -95,17 +94,12 @@
 
 html { background: var(--page); }
 
-/* Ambient background: a static CSS gradient is the universal base/fallback
-   (always present — this is what shows under reduced-motion or if WebGL is
-   unavailable). shader-bg.js layers a live animated WebGL gradient on top
-   via #ambient-shader when motion + WebGL are both available. */
+/* Ambient background: soft color blobs, painted directly as the body's own
+   background (not a pseudo-element) so there's no stacking-context ambiguity
+   about what the glass panels' backdrop-filter blurs through. Position is
+   split out from the gradients so it can be keyframe-animated for a slow
+   drift (see ambientDrift below). */
 body {
-  /* Establishes body's own stacking context so the z-index:-1 shader div
-     nests correctly below body's own background paint and below normal
-     content, instead of racing body's background at the root stacking
-     context's "in-flow content" layer (where it was losing — this was the
-     real bug behind the shader appearing invisible). */
-  position: relative;
   margin: 0;
   min-height: 100vh;
   background-color: var(--page);
@@ -122,20 +116,6 @@ body {
   color: var(--text-primary);
   font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
   -webkit-font-smoothing: antialiased;
-}
-
-.ambient-shader {
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  opacity: 0.9;
-  filter: blur(35px);
-  pointer-events: none;
-}
-.ambient-shader canvas {
-  display: block;
-  width: 100%;
-  height: 100%;
 }
 
 .container {
@@ -173,8 +153,7 @@ body {
 .brand h1 { margin: 0; font-size: 19px; font-weight: 650; letter-spacing: -0.01em; }
 .subtitle { margin: 2px 0 0; font-size: 13px; color: var(--text-secondary); }
 .topbar-actions { display: flex; align-items: center; gap: 14px; }
-.last-updated { font: 500 12px var(--font-mono); color: var(--muted); font-variant-numeric: tabular-nums; }
-.live-clock { font: 500 12px var(--font-mono); color: var(--muted); font-variant-numeric: tabular-nums; }
+.last-updated { font-size: 12.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
 .theme-toggle {
   border: 1px solid var(--glass-border);
   background: var(--glass-bg);
@@ -228,12 +207,7 @@ body {
 .entry-card:hover::after {
   opacity: 1;
 }
-.stat-tile .label {
-  font: 500 11px var(--font-mono);
-  color: var(--text-secondary);
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-}
+.stat-tile .label { font-size: 12.5px; color: var(--text-secondary); }
 .stat-tile .value {
   font-size: 30px;
   font-weight: 650;
@@ -330,7 +304,7 @@ body {
 }
 .filter-count {
   margin-left: auto;
-  font: 500 12px var(--font-mono);
+  font-size: 12.5px;
   color: var(--muted);
   font-variant-numeric: tabular-nums;
 }
@@ -338,7 +312,8 @@ body {
 /* Feed */
 .date-group { margin-bottom: 24px; }
 .date-heading {
-  font: 650 12px var(--font-mono);
+  font-size: 12.5px;
+  font-weight: 650;
   color: var(--muted);
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -375,20 +350,12 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font: 600 12px var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
   color: var(--text-secondary);
 }
-.company-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  flex: none;
-  box-shadow:
-    0 0 0 3px color-mix(in oklab, currentColor 18%, transparent),
-    0 0 8px color-mix(in oklab, currentColor 60%, transparent);
-}
+.company-dot { width: 8px; height: 8px; border-radius: 50%; flex: none; box-shadow: 0 0 0 3px color-mix(in oklab, currentColor 18%, transparent); }
 .new-ribbon {
-  font-family: var(--font-mono);
   font-size: 10.5px;
   font-weight: 700;
   letter-spacing: 0.04em;
@@ -427,7 +394,8 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  font: 600 11.5px var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 600;
   color: var(--text-primary);
   padding: 3px 10px 3px 8px;
   border-radius: 999px;
@@ -435,7 +403,7 @@ body {
   background: var(--glass-bg-strong);
 }
 .entry-date {
-  font: 500 11.5px var(--font-mono);
+  font-size: 11.5px;
   color: var(--muted);
   font-variant-numeric: tabular-nums;
 }
@@ -460,6 +428,15 @@ body {
    to actually notice, not just technically present. Disabled under
    prefers-reduced-motion. */
 @media (prefers-reduced-motion: no-preference) {
+  body {
+    animation: ambientDrift 12s ease-in-out infinite alternate;
+  }
+  @keyframes ambientDrift {
+    0%   { background-position: 6% -4%, 98% 18%, 90% 100%, 2% 96%, 58% 38%; }
+    50%  { background-position: 20% 10%, 80% 2%,  74% 84%, 18% 78%, 38% 58%; }
+    100% { background-position: 6% -4%, 98% 18%, 90% 100%, 2% 96%, 58% 38%; }
+  }
+
   @keyframes fadeSlideUp {
     from { opacity: 0; transform: perspective(1200px) rotateX(-35deg) translateY(30px) scale(0.92); }
     to   { opacity: 1; transform: perspective(1200px) rotateX(0deg) translateY(0) scale(1); }
