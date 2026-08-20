@@ -21,8 +21,8 @@
   --status-neutral: #898781;
 
   /* Spatial / glass tokens */
-  --glass-bg: rgba(255, 255, 255, 0.58);
-  --glass-bg-strong: rgba(255, 255, 255, 0.72);
+  --glass-bg: rgba(255, 255, 255, 0.82);
+  --glass-bg-strong: rgba(255, 255, 255, 0.92);
   --glass-border: rgba(255, 255, 255, 0.55);
   --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.7), inset 0 -1px 0 rgba(11, 11, 11, 0.06);
   --glass-shadow: 0 1px 2px rgba(20, 18, 12, 0.05), 0 12px 32px -8px rgba(20, 18, 12, 0.14);
@@ -50,8 +50,8 @@
     --series-linear: #199e70;
     --series-vercel: #c98500;
 
-    --glass-bg: rgba(28, 29, 33, 0.55);
-    --glass-bg-strong: rgba(32, 33, 38, 0.72);
+    --glass-bg: rgba(28, 29, 33, 0.82);
+    --glass-bg-strong: rgba(32, 33, 38, 0.92);
     --glass-border: rgba(255, 255, 255, 0.09);
     --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.07), inset 0 -1px 0 rgba(0, 0, 0, 0.25);
     --glass-shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 16px 40px -10px rgba(0, 0, 0, 0.55);
@@ -79,8 +79,8 @@
   --series-linear: #199e70;
   --series-vercel: #c98500;
 
-  --glass-bg: rgba(28, 29, 33, 0.55);
-  --glass-bg-strong: rgba(32, 33, 38, 0.72);
+  --glass-bg: rgba(28, 29, 33, 0.82);
+  --glass-bg-strong: rgba(32, 33, 38, 0.92);
   --glass-border: rgba(255, 255, 255, 0.09);
   --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.07), inset 0 -1px 0 rgba(0, 0, 0, 0.25);
   --glass-shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 16px 40px -10px rgba(0, 0, 0, 0.55);
@@ -100,6 +100,12 @@ html { background: var(--page); }
    unavailable). shader-bg.js layers a live animated WebGL gradient on top
    via #ambient-shader when motion + WebGL are both available. */
 body {
+  /* Establishes body's own stacking context so the z-index:-1 shader div
+     nests correctly below body's own background paint and below normal
+     content, instead of racing body's background at the root stacking
+     context's "in-flow content" layer (where it was losing — this was the
+     real bug behind the shader appearing invisible). */
+  position: relative;
   margin: 0;
   min-height: 100vh;
   background-color: var(--page);
@@ -122,8 +128,8 @@ body {
   position: fixed;
   inset: 0;
   z-index: -1;
-  opacity: 0.14;
-  filter: blur(50px);
+  opacity: 0.9;
+  filter: blur(35px);
   pointer-events: none;
 }
 .ambient-shader canvas {

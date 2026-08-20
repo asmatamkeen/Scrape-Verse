@@ -87,7 +87,7 @@ void main() {
     gl.viewport(0, 0, canvas.width, canvas.height);
     if (uTime) gl.uniform1f(uTime, t * 0.001);
     if (uRes) gl.uniform2f(uRes, canvas.width, canvas.height);
-    if (uIntensity) gl.uniform1f(uIntensity, isDark() ? 0.1 : 0.06);
+    if (uIntensity) gl.uniform1f(uIntensity, isDark() ? 0.5 : 0.4);
     gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
     requestAnimationFrame(render);
   }
