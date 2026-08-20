@@ -61,23 +61,45 @@
       .join("");
 
     el.innerHTML = `
-      <div class="stat-tile">
+      <div class="stat-tile" style="animation-delay:0ms">
         <div class="label">Total updates tracked</div>
-        <div class="value">${data.meta.total_entries ?? 0}</div>
+        <div class="value" data-count-to="${data.meta.total_entries ?? 0}">0</div>
       </div>
-      <div class="stat-tile">
+      <div class="stat-tile" style="animation-delay:60ms">
         <div class="label">New this run</div>
-        <div class="value">${data.meta.total_new_this_run ?? 0}</div>
+        <div class="value" data-count-to="${data.meta.total_new_this_run ?? 0}">0</div>
       </div>
-      <div class="stat-tile">
+      <div class="stat-tile" style="animation-delay:120ms">
         <div class="label">Companies tracked</div>
-        <div class="value">${data.companies.length}</div>
+        <div class="value" data-count-to="${data.companies.length}">0</div>
       </div>
-      <div class="stat-tile">
+      <div class="stat-tile" style="animation-delay:180ms">
         <div class="label">By category</div>
         <div style="margin-top:8px; display:flex; flex-wrap:wrap;">${categoryDots || '<span style="color:var(--muted);font-size:12.5px;">No data yet</span>'}</div>
       </div>
     `;
+
+    el.querySelectorAll("[data-count-to]").forEach((node) => animateCount(node));
+    setupScrollReveal(el);
+  }
+
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function animateCount(node) {
+    const target = Number(node.dataset.countTo) || 0;
+    if (reduceMotion || target === 0) {
+      node.textContent = String(target);
+      return;
+    }
+    const duration = 650;
+    const start = performance.now();
+    function tick(now) {
+      const t = Math.min(1, (now - start) / duration);
+      const eased = 1 - Math.pow(1 - t, 3);
+      node.textContent = String(Math.round(target * eased));
+      if (t < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
   }
 
   // ---------- Bar chart ----------
@@ -247,40 +269,74 @@
     };
   }
 
+  function setupScrollReveal(root) {
+    const targets = root.querySelectorAll(".entry-card:not(.is-visible), .stat-tile:not(.is-visible)");
+    if (targets.length === 0) return;
+    if (reduceMotion) {
+      targets.forEach((el) => el.classList.add("is-visible"));
+      return;
+    }
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12, rootMargin: "0px 0px -30px 0px" }
+    );
+    targets.forEach((el) => observer.observe(el));
+  }
+
   function renderFeed() {
     const { company, category, newOnly } = currentFilters();
     const feed = document.getElementById("feed");
 
-    const filtered = data.entries.filter((e) => {
-      if (company !== "all" && e.company_id !== company) return false;
-      if (category !== "all" && e.category !== category) return false;
-      if (newOnly && !e.is_new) return false;
-      return true;
-    });
+    function apply() {
+      const filtered = data.entries.filter((e) => {
+        if (company !== "all" && e.company_id !== company) return false;
+        if (category !== "all" && e.category !== category) return false;
+        if (newOnly && !e.is_new) return false;
+        return true;
+      });
 
-    document.getElementById("filter-count").textContent =
-      `${filtered.length} of ${data.entries.length} updates`;
+      document.getElementById("filter-count").textContent =
+        `${filtered.length} of ${data.entries.length} updates`;
 
-    if (filtered.length === 0) {
-      feed.innerHTML = '<div class="empty-state">No updates match these filters yet.</div>';
-      return;
+      if (filtered.length === 0) {
+        feed.innerHTML = '<div class="empty-state">No updates match these filters yet.</div>';
+        feed.style.opacity = "1";
+        return;
+      }
+
+      const groups = new Map();
+      filtered.forEach((e) => {
+        const key = e.date || "undated";
+        if (!groups.has(key)) groups.set(key, []);
+        groups.get(key).push(e);
+      });
+
+      const sortedKeys = Array.from(groups.keys()).sort((a, b) => (a < b ? 1 : -1));
+      feed.innerHTML = sortedKeys
+        .map((key) => {
+          const heading = key === "undated" ? "Undated" : formatDate(key);
+          const cards = groups.get(key).map((e) => entryCard(e)).join("");
+          return `<div class="date-group"><h3 class="date-heading">${heading}</h3><div class="entry-grid">${cards}</div></div>`;
+        })
+        .join("");
+      feed.style.opacity = "1";
+      setupScrollReveal(feed);
     }
 
-    const groups = new Map();
-    filtered.forEach((e) => {
-      const key = e.date || "undated";
-      if (!groups.has(key)) groups.set(key, []);
-      groups.get(key).push(e);
-    });
-
-    const sortedKeys = Array.from(groups.keys()).sort((a, b) => (a < b ? 1 : -1));
-    feed.innerHTML = sortedKeys
-      .map((key) => {
-        const heading = key === "undated" ? "Undated" : formatDate(key);
-        const cards = groups.get(key).map(entryCard).join("");
-        return `<div class="date-group"><h3 class="date-heading">${heading}</h3><div class="entry-grid">${cards}</div></div>`;
-      })
-      .join("");
+    if (feed.dataset.rendered) {
+      feed.style.opacity = "0";
+      setTimeout(apply, reduceMotion ? 0 : 180);
+    } else {
+      feed.dataset.rendered = "1";
+      apply();
+    }
   }
 
   // ---------- Filter setup ----------
@@ -326,8 +382,44 @@
       : "No data generated yet";
   }
 
+  // ---------- 3D tilt: cards/tiles rotate in real 3D as the mouse moves
+  // over them (a real perspective + rotateX/rotateY transform, not a static
+  // effect). Delegated on document so it keeps working across re-renders. ----------
+  function setupTilt() {
+    if (reduceMotion) return;
+    const TILT_SELECTOR = ".entry-card, .stat-tile";
+    let activeCard = null;
+
+    function resetTilt(card) {
+      card.style.transition = "transform 0.4s cubic-bezier(0.2, 0.7, 0.3, 1)";
+      card.style.transform = "";
+    }
+
+    document.addEventListener("mousemove", (e) => {
+      const card = e.target.closest(TILT_SELECTOR);
+      if (card) {
+        if (activeCard && activeCard !== card) resetTilt(activeCard);
+        activeCard = card;
+        const rect = card.getBoundingClientRect();
+        const px = (e.clientX - rect.left) / rect.width;
+        const py = (e.clientY - rect.top) / rect.height;
+        const rotateY = (px - 0.5) * 18;
+        const rotateX = (0.5 - py) * 18;
+        card.style.transition = "transform 0.06s linear";
+        card.style.transform =
+          `perspective(900px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) translateY(-6px) scale(1.025)`;
+        card.style.setProperty("--mx", `${(px * 100).toFixed(1)}%`);
+        card.style.setProperty("--my", `${(py * 100).toFixed(1)}%`);
+      } else if (activeCard) {
+        resetTilt(activeCard);
+        activeCard = null;
+      }
+    });
+  }
+
   setupTheme();
   setupFilters();
+  setupTilt();
   renderHeader();
   renderStats();
   renderBarChart();
