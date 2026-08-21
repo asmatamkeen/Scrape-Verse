@@ -184,7 +184,7 @@
     return 4;
   }
 
-  const BUCKET_MIX = [0, 30, 50, 75, 100];
+  const BUCKET_MIX = [0, 55, 70, 85, 100];
 
   function renderHeatmaps() {
     const container = document.getElementById("heatmaps");

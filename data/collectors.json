@@ -11,12 +11,6 @@
     "status": "done",
     "created_at": "2026-08-19T19:53:33.861Z"
   },
-  "vercel": {
-    "collector_id": "c_mt0ikr883rahvkaik",
-    "url": "https://vercel.com/changelog",
-    "status": "done",
-    "created_at": "2026-08-19T20:02:09.395Z"
-  },
   "linear": {
     "collector_id": "c_mt0j11at1nvvxddo9i",
     "url": "https://linear.app/changelog",

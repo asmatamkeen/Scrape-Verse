@@ -2,7 +2,7 @@
 
 A self-healing changelog tracker built on [Bright Data Scraper Studio](https://brightdata.com) for the Scrape-Verse Hackathon.
 
-Tracks product changelog/release-note pages for **Notion, Supabase, Linear, and Vercel**, detects what's new since the last run, classifies each update (New Feature / Bug Fix / Improvement / Breaking Change), and renders it as a static dashboard — no server, no database, no external AI API key.
+Tracks product changelog/release-note pages for **Notion, Supabase, Linear, and Figma**, detects what's new since the last run, classifies each update (New Feature / Bug Fix / Improvement / Breaking Change), and renders it as a static dashboard — no server, no database, no external AI API key.
 
 The centerpiece: when a target site's page structure changes and the scraper breaks, `bdata scraper heal` fixes it in place, without touching any downstream code.
 
@@ -49,7 +49,7 @@ node scripts/demo/compare-heal-output.mjs <company>
 npm run pipeline
 ```
 
-`<company>` is one of `notion`, `supabase`, `linear`, `vercel`. Collector IDs live in `data/collectors.json`.
+`<company>` is one of `notion`, `supabase`, `linear`, `figma`. Collector IDs live in `data/collectors.json`.
 
 ## Project structure
 

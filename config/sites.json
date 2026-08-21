@@ -24,10 +24,10 @@
     "color_dark": "#199e70"
   },
   {
-    "id": "vercel",
-    "name": "Vercel",
-    "url": "https://vercel.com/changelog",
-    "description": "Extract every entry from this reverse-chronological product changelog list. For each entry return: date (the publish date as shown), title (the headline), description (the summary or body text). Return a JSON array, newest first.",
+    "id": "figma",
+    "name": "Figma",
+    "url": "https://www.figma.com/release-notes/",
+    "description": "Extract every entry from this reverse-chronological product release notes list. For each entry return: date (the publish date as shown), title (the headline), description (the summary or body text). Return a JSON array, newest first.",
     "color": "#eda100",
     "color_dark": "#c98500"
   }
