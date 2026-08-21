@@ -37,6 +37,8 @@ console.log(`\n--- Step 2: heal ("${prompt}") ---`);
 bdataLive(["scraper", "heal", collector.collector_id, prompt]);
 
 console.log("\nHeal proposed a fix and is waiting for approval. Review the output above, then run one of:");
-console.log(`  npx -p @brightdata/cli bdata scraper approve ${collector.collector_id}`);
+console.log(`  npx -p @brightdata/cli bdata scraper approve ${collector.collector_id} --auto-save`);
 console.log(`  npx -p @brightdata/cli bdata scraper approve ${collector.collector_id} --reject`);
+console.log(`\nIMPORTANT: --auto-save is required — without it, "approve" reports success but does NOT`);
+console.log(`persist the fix, and the next scraper run silently uses the old, still-broken template.`);
 console.log(`\nAfter approving, run: node scripts/demo/compare-heal-output.mjs ${company}`);

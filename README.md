@@ -39,8 +39,10 @@ This is the part that matters for judging — it proves the scraper repairs itse
 node scripts/demo/heal-demo.mjs <company> "<what broke, be specific>"
 
 # 2. Review the proposed fix printed above, then approve (or reject and retry with a sharper prompt)
-npx -p @brightdata/cli bdata scraper approve <collector_id>
+npx -p @brightdata/cli bdata scraper approve <collector_id> --auto-save
 npx -p @brightdata/cli bdata scraper approve <collector_id> --reject   # to discard instead
+# --auto-save is required: without it, approve reports success but does NOT persist the fix,
+# and the next scraper run silently uses the old, still-broken template. Verified this the hard way.
 
 # 3. Re-run and compare before/after
 node scripts/demo/compare-heal-output.mjs <company>

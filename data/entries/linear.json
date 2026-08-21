@@ -2,6 +2,18 @@
   "company": "linear",
   "entries": [
     {
+      "id": "b6072f44a7306312",
+      "title": "Coding sessions: environments, browser use, and updated pricing",
+      "date_raw": "August 20, 2026",
+      "date": "2026-08-20",
+      "description": "<figure data-wide=\"false\"><div data-theme=\"dark\" class=\"_91f_Kq_root _91f_Kq_aspect-4:3 _91f_Kq_variant-inline\" style=\"--width:1920px;--height:1440px\" data-orbiter-media-player=\"\" tabindex=\"0\" aria-label=\"Media player\" role=\"region\" data-idle=\"false\" data-status=\"paused\"><div class=\"_91f_Kq_videoContainer\" style=\"aspect-ratio:1920/1440\"><div class=\"_91f_Kq_fallbackPoster\"><svg width=\"20%\" height=\"20%\" viewBox=\"0 0 100 100\" fill=\"rgba(255, 255, 255, 0.1)\" aria-label=\"Linear logo\" color=\"rgba(255, 255, 255, 0.1)\"><path d=\"M1.225 61.523c-.222-.949.908-1.546 1.597-.857l36.512 36.512c.69.69.092 1.82-.857 1.597-18.425-4.323-32.93-18.827-37.252-37.252M.002 46.889a1 1 0 0 0 .29.76L52.35 99.71c.201.2.478.307.76.29 2.37-.149 4.695-.46 6.963-.927.765-.157 1.03-1.096.478-1.648L2.576 39.448c-.552-.551-1.491-.286-1.648.479a50 50 0 0 0-.926 6.962M4.21 29.705a.99.99 0 0 0 .208 1.1l64.776 64.776a.99.99 0 0 0 1.1.208 50 50 0 0 0 5.185-2.684.98.98 0 0 0 .183-1.54L8.436 24.336a.98.98 0 0 0-1.541.183 50 50 0 0 0-2.684 5.185m8.448-11.631a.986.986 0 0 1-.045-1.354C21.78 6.46 35.111 0 49.952 0 77.592 0 100 22.407 100 50.048c0 14.84-6.46 28.172-16.72 37.338a.986.986 0 0 1-1.354-.045z\"></path></svg></div><video preload=\"metadata\" crossorigin=\"anonymous\" poster=\"https://webassets.linear.app/images/ornj730p/production/f7ae17745a2aae2e14f3cc80a4aaa72fe3633c44-1200x800.png?q=95&amp;auto=format&amp;dpr=2\" src=\"https://webassets.linear.app/files/ornj730p/production/3922f252288414570e31823dbfc947723a2e59a2.mp4\" width=\"1920\" height=\"1440\" loop=\"\" class=\"_91f_Kq_video\" style=\"aspect-ratio:1920/1440;cursor:var(--cursor-pointer, var(--pointer, pointer))\" aria-busy=\"false\"></video><div class=\"_91f_Kq_container\"><div class=\"_91f_Kq_overlay _91f_Kq_chrome\"></div><div class=\"_91f_Kq_controls _91f_Kq_chrome\"><button type=\"button\" tabindex=\"0\" id=\"base-ui-_R_1iv91nalqb6lqa_\" data-theme=\"dark\" aria-label=\"Play (keyboard shortcut k)\" aria-keyshortcuts=\"k\" class=\"hbnAuG_root S36ykG_root S36ykG_variant-glass S36ykG_size-small S36ykG_variant\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" role=\"img\" focusable=\"false\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" class=\"sx-1fwcy2r sx-13jp3wb sx-13wgh6h sx-31pjnn sx-m5nenu sx-1fwcy2r sx-13jp3wb sx-18202ia sx-ge2tmq\" style=\"--x---icon-default-color:#9c9da1\" fill=\"#9c9da1\"><path d=\"m5.604 2.41 7.23 4.502a1.375 1.375 0 0 1-.02 2.345L5.585 13.6a1.375 1.375 0 0 1-2.083-1.18V3.576A1.375 1.375 0 0 1 5.604 2.41Z\"></path></svg></button><div class=\"_91f_Kq_sound\"><button type=\"button\" tabindex=\"0\" data-sound=\"true\" id=\"base-ui-_R_6kv91nalqb6lqa_\" data-theme=\"dark\" aria-label=\"Mute (keyboard shortcut m)\" aria-keyshortcuts=\"m\" class=\"hbnAuG_root _91f_Kq_mute S36ykG_root S36ykG_variant-glass S36ykG_size-small S36ykG_variant\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" role=\"img\" focusable=\"false\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" class=\"sx-1fwcy2r sx-13jp3wb sx-13wgh6h sx-31pjnn sx-m5nenu sx-1fwcy2r sx-13jp3wb sx-18202ia sx-ge2tmq\" style=\"--x---icon-default-color:#9c9da1\" fill=\"#9c9da1\"><path fill=\"currentColor\" d=\"M6.756 2.145L3.2 5.43H1.8c-.442 0-.8.384-.8.857v3.426c0 .474.358.857.8.857h1.4l3.556 3.286c.532.38 1.244-.029 1.244-.713V2.858c0-.684-.712-1.092-1.244-.713z\"></path><path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M12.726 3.578a.625.625 0 01.883-.04 6.278 6.278 0 011.49 2.04c.346.765.526 1.589.526 2.422 0 .833-.18 1.657-.527 2.423a6.278 6.278 0 01-1.489 2.038.625.625 0 11-.843-.922 5.028 5.028 0 001.194-1.632A4.613 4.613 0 0014.375 8c0-.653-.14-1.3-.415-1.907a5.028 5.028 0 00-1.194-1.632.625.625 0 01-.04-.883zm-2.187 2a.625.625 0 01.883-.04c.347.319.626.699.818 1.122a3.236 3.236 0 010 2.68c-.192.423-.47.803-.818 1.121a.625.625 0 11-.844-.922 2.2 2.2 0 00.523-.715 1.981 1.981 0 000-1.648 2.2 2.2 0 00-.523-.715.625.625 0 01-.04-.883z\" clip-rule=\"evenodd\"></path></svg></button><div class=\"_91f_Kq_volumePositioner\"><div class=\"_91f_Kq_volumeTint\"></div><div tabindex=\"0\" role=\"slider\" aria-valuemin=\"0\" aria-valuenow=\"100\" aria-valuemax=\"100\" aria-valuetext=\"100% volume\" aria-label=\"Volume\" aria-orientation=\"vertical\" class=\"_91f_Kq_volumeControl Fzcv4W_moreHitArea\"><div class=\"_91f_Kq_trackMask\"><div class=\"_91f_Kq_range\" style=\"--media-player-range-start:0.00;--media-player-range-end:100.00\" data-type=\"volume\"></div></div><div class=\"_91f_Kq_volumeThumb\" style=\"--media-player-thumb-start:100.00\"></div></div></div></div><div class=\"ImRUSq_root ImRUSq_align-center\" style=\"gap:8px;flex-grow:1\"><span class=\"sc-KOGVz eIrnCr\"><time datetime=\"PT0S\" role=\"timer\"><span class=\"sx-c342km sx-1hyvwdk sx-jm9jq1 sx-kdpibf sx-b3r6kr sx-1717udv sx-10l6tqk sx-uxw1ft sx-1i1rx1s\">Elapsed</span>00:00</time></span><div tabindex=\"0\" role=\"slider\" aria-valuemin=\"0\" aria-valuenow=\"0\" aria-valuemax=\"1\" aria-valuetext=\"0 seconds of 0 seconds\" aria-label=\"Seek slider\" class=\"_91f_Kq_progress _91f_Kq_track Fzcv4W_moreHitArea\"><div class=\"_91f_Kq_trackMask\"><div class=\"_91f_Kq_range\" style=\"--media-player-range-start:0.00;--media-player-range-end:0.00\" data-type=\"buffered\"></div><div class=\"_91f_Kq_range\" style=\"--media-player-range-start:0.00;--media-player-range-end:0.00\" data-type=\"played\"></div></div><div class=\"_91f_Kq_previewLineThumb _91f_Kq_thumb\" style=\"--media-player-thumb-start:0\"></div><div class=\"_91f_Kq_timestampThumb _91f_Kq_thumb\" style=\"--media-player-thumb-start:0\"><span class=\"sc-KOGVz iOXgtG\"><span class=\"sc-KOGVz dYCPFa\"><span style=\"--media-player-preview:0\"><span class=\"sx-c342km sx-1hyvwdk sx-jm9jq1 sx-kdpibf sx-b3r6kr sx-1717udv sx-10l6tqk sx-uxw1ft sx-1i1rx1s\">Seek to:</span>00:00</span></span><span class=\"sc-KOGVz dEPHWI\">&nbsp;/&nbsp;<time datetime=\"PT0S\"><span class=\"sx-c342km sx-1hyvwdk sx-jm9jq1 sx-kdpibf sx-b3r6kr sx-1717udv sx-10l6tqk sx-uxw1ft sx-1i1rx1s\">Duration</span>00:00</time></span></span></div></div><span class=\"sc-KOGVz bfymNY\"><time datetime=\"PT0S\" role=\"timer\"><span class=\"sx-c342km sx-1hyvwdk sx-jm9jq1 sx-kdpibf sx-b3r6kr sx-1717udv sx-10l6tqk sx-uxw1ft sx-1i1rx1s\">Remaining</span><span aria-hidden=\"true\">−</span>00:00</time></span></div><select id=\"base-ui-_R_1ov91nalqb6lqa_\" data-theme=\"dark\" class=\"_91f_Kq_playbackRate _91f_Kq_glassContainer hCgVwa_reset-select\" aria-label=\"Change playback rate (keyboard shortcut > or <)\" aria-keyshortcuts=\"Shift+. Shift+,\"><option value=\"0.25\">0.25<!-- -->×</option><option value=\"0.5\">0.5<!-- -->×</option><option value=\"0.75\">0.75<!-- -->×</option><option value=\"1\" selected=\"\">1<!-- -->×</option><option value=\"1.25\">1.25<!-- -->×</option><option value=\"1.5\">1.5<!-- -->×</option><option value=\"1.75\">1.75<!-- -->×</option><option value=\"2\">2<!-- -->×</option></select><button type=\"button\" tabindex=\"0\" id=\"base-ui-_R_1uv91nalqb6lqa_\" data-theme=\"dark\" aria-label=\"Full screen (keyboard shortcut f)\" aria-keyshortcuts=\"f\" class=\"hbnAuG_root S36ykG_root S36ykG_variant-glass S36ykG_size-small S36ykG_variant\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" role=\"img\" focusable=\"false\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" class=\"sx-1fwcy2r sx-13jp3wb sx-13wgh6h sx-31pjnn sx-m5nenu sx-1fwcy2r sx-13jp3wb sx-18202ia sx-ge2tmq\" style=\"--x---icon-default-color:#9c9da1\" fill=\"#9c9da1\"><path d=\"M6.2168 8.72266C6.50798 8.42824 6.98279 8.4257 7.27734 8.7168C7.57154 9.00799 7.57423 9.48287 7.2832 9.77734L4.59863 12.5H6.2998C6.71402 12.5 7.0498 12.8358 7.0498 13.25C7.04964 13.6641 6.71392 14 6.2998 14H2.75C2.55116 14 2.36036 13.9208 2.21973 13.7803C2.07915 13.6397 2.00008 13.4488 2 13.25V9.75C2 9.33579 2.33579 9 2.75 9C3.16421 9 3.5 9.33579 3.5 9.75V11.4775L6.2168 8.72266Z\"></path><path d=\"M13.25 2C13.4488 2.00006 13.6397 2.07917 13.7803 2.21973C13.9208 2.36033 14 2.55119 14 2.75V6.25C14 6.66414 13.6641 6.99988 13.25 7C12.8358 7 12.5 6.66421 12.5 6.25V4.52246L9.7832 7.27734C9.49206 7.57173 9.01721 7.57419 8.72266 7.2832C8.42838 6.99201 8.42575 6.51716 8.7168 6.22266L11.4014 3.5H9.7002C9.28598 3.5 8.9502 3.16421 8.9502 2.75C8.95028 2.33586 9.28603 2 9.7002 2H13.25Z\"></path></svg></button></div></div></div></div></figure><p>Linear Agent can now set up, run, and test your code before returning its work. That means fewer handoffs and changes that are further along when they come back to you.</p><p>We’re also introducing lower, more transparent pricing, making AI credit usage easier to understand and control.</p><h2><span id=\"configurable-environments\" class=\"j8azeW_iconOnlyParent\"><strong>Configurable environments</strong><a href=\"#configurable-environments\" aria-label=\"Link to this section\" class=\"j8azeW_root I_mUeq_root I_mUeq_variant-none\" rel=\"noopener\"><span class=\"j8azeW_inline wRGcmq_root\">⁠<span class=\"j8azeW_positioner\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" role=\"img\" focusable=\"false\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" class=\"sx-1fwcy2r sx-13jp3wb sx-13wgh6h sx-31pjnn sx-m5nenu sx-1fwcy2r sx-13jp3wb sx-18202ia sx-ge2tmq j8azeW_icon\" style=\"--x---icon-default-color:var(--color-text-tertiary)\" fill=\"var(--color-text-tertiary)\"><path d=\"M9.30558 10.206C9.57224 10.4726 9.59447 10.8912 9.37225 11.1831L9.30558 11.2594L6.84751 13.7175C5.58692 14.9781 3.54311 14.9781 2.28252 13.7175C1.0654 12.5004 1.02344 10.5531 2.15661 9.28564L2.28252 9.15251L4.74059 6.69443C5.0315 6.40353 5.50315 6.40353 5.79405 6.69443C6.06071 6.9611 6.08294 7.37963 5.86072 7.67161L5.79405 7.74789L3.33598 10.206C2.6572 10.8847 2.6572 11.9853 3.33598 12.664C3.98082 13.3089 5.00628 13.3411 5.68918 12.7608L5.79405 12.664L8.25212 10.206C8.54303 9.91506 9.01468 9.91506 9.30558 10.206ZM9.82982 6.17019C10.1207 6.46109 10.1207 6.93274 9.82982 7.22365L7.34921 9.70427C7.0583 9.99518 6.58665 9.99518 6.29575 9.70427C6.00484 9.41337 6.00484 8.94172 6.29575 8.65081L8.77637 6.17019C9.06727 5.87928 9.53892 5.87928 9.82982 6.17019ZM13.7175 2.2825C14.9346 3.49962 14.9766 5.44688 13.8434 6.71436L13.7175 6.84749L11.2594 9.30557C10.9685 9.59647 10.4969 9.59647 10.206 9.30557C9.93931 9.03891 9.91709 8.62037 10.1393 8.32839L10.206 8.25211L12.664 5.79403C13.3428 5.11525 13.3428 4.01474 12.664 3.33596C12.0192 2.69112 10.9938 2.65888 10.3109 3.23923L10.206 3.33596L7.74791 5.79403C7.457 6.08494 6.98535 6.08494 6.69445 5.79403C6.42779 5.52737 6.40556 5.10883 6.62778 4.81686L6.69445 4.74057L9.15252 2.2825C10.4131 1.02191 12.4569 1.02191 13.7175 2.2825Z\"></path></svg></span></span></a></span></h2><p>Coding sessions now automatically adapt to each codebase’s configuration, with broader out-of-the-box support for Python, Ruby, Go, and more.</p><p>During a session, Linear detects and installs the toolchains and dependencies it needs to complete the task. Teams can go further by pinning runtime versions, adding setup scripts, and defining environment variables.</p><p>To get started, create an environment in <a href=\"https://linear.app/settings/ai/coding-sessions\" target=\"_blank\" rel=\"noopener noreferrer\">settings</a>. Visit the <a href=\"https://linear.app/docs/coding-sessions\" target=\"_blank\" rel=\"noopener noreferrer\">docs</a> for more details.</p><h2><span id=\"browser-testing\" class=\"j8azeW_iconOnlyParent\">Browser testing<a href=\"#browser-testing\" aria-label=\"Link to this section\" class=\"j8azeW_root I_mUeq_root I_mUeq_variant-none\" rel=\"noopener\"><span class=\"j8azeW_inline wRGcmq_root\">⁠<span class=\"j8azeW_positioner\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" role=\"img\" focusable=\"false\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" class=\"sx-1fwcy2r sx-13jp3wb sx-13wgh6h sx-31pjnn sx-m5nenu sx-1fwcy2r sx-13jp3wb sx-18202ia sx-ge2tmq j8azeW_icon\" style=\"--x---icon-default-color:var(--color-text-tertiary)\" fill=\"var(--color-text-tertiary)\"><path d=\"M9.30558 10.206C9.57224 10.4726 9.59447 10.8912 9.37225 11.1831L9.30558 11.2594L6.84751 13.7175C5.58692 14.9781 3.54311 14.9781 2.28252 13.7175C1.0654 12.5004 1.02344 10.5531 2.15661 9.28564L2.28252 9.15251L4.74059 6.69443C5.0315 6.40353 5.50315 6.40353 5.79405 6.69443C6.06071 6.9611 6.08294 7.37963 5.86072 7.67161L5.79405 7.74789L3.33598 10.206C2.6572 10.8847 2.6572 11.9853 3.33598 12.664C3.98082 13.3089 5.00628 13.3411 5.68918 12.7608L5.79405 12.664L8.25212 10.206C8.54303 9.91506 9.01468 9.91506 9.30558 10.206ZM9.82982 6.17019C10.1207 6.46109 10.1207 6.93274 9.82982 7.22365L7.34921 9.70427C7.0583 9.99518 6.58665 9.99518 6.29575 9.70427C6.00484 9.41337 6.00484 8.94172 6.29575 8.65081L8.77637 6.17019C9.06727 5.87928 9.53892 5.87928 9.82982 6.17019ZM13.7175 2.2825C14.9346 3.49962 14.9766 5.44688 13.8434 6.71436L13.7175 6.84749L11.2594 9.30557C10.9685 9.59647 10.4969 9.59647 10.206 9.30557C9.93931 9.03891 9.91709 8.62037 10.1393 8.32839L10.206 8.25211L12.664 5.79403C13.3428 5.11525 13.3428 4.01474 12.664 3.33596C12.0192 2.69112 10.9938 2.65888 10.3109 3.23923L10.206 3.33596L7.74791 5.79403C7.457 6.08494 6.98535 6.08494 6.69445 5.79403C6.42779 5.52737 6.40556 5.10883 6.62778 4.81686L6.69445 4.74057L9.15252 2.2825C10.4131 1.02191 12.4569 1.02191 13.7175 2.2825Z\"></path></svg></span></span></a></span></h2><p>Once the application is running, Linear Agent tests its work where users experience it: in the browser.</p><p>The agent opens the app, navigates through a flow, and verifies its implementation. It also captures before-and-after screenshots, making visual changes easier to review alongside the code.</p><p>Browser testing can catch broken interactions and visual regressions that code review alone might miss. If the agent finds a problem, it can make a fix, rerun the test, and return the work with that validation complete.</p><figure data-wide=\"false\"><div aria-label=\"Zoom image\" class=\"o2aWCW_wrapper\"><img src=\"https://webassets.linear.app/images/ornj730p/production/4949ed5cd70ac79c7cb914eb65373f5e494af720-3600x2160.png?q=95&amp;auto=format&amp;dpr=2\" alt=\"Screenshot of Linear UI\" width=\"3600\" height=\"2160\" loading=\"lazy\" decoding=\"async\" class=\"Sz_9La_root\" data-nimg=\"1\" style=\"border-radius:8px\" data-nosnippet=\"true\" data-loaded=\"false\"></div></figure><h2><span id=\"transparent-pricing\" class=\"j8azeW_iconOnlyParent\">Transparent pricing<a href=\"#transparent-pricing\" aria-label=\"Link to this section\" class=\"j8azeW_root I_mUeq_root I_mUeq_variant-none\" rel=\"noopener\"><span class=\"j8azeW_inline wRGcmq_root\">⁠<span class=\"j8azeW_positioner\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" role=\"img\" focusable=\"false\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" class=\"sx-1fwcy2r sx-13jp3wb sx-13wgh6h sx-31pjnn sx-m5nenu sx-1fwcy2r sx-13jp3wb sx-18202ia sx-ge2tmq j8azeW_icon\" style=\"--x---icon-default-color:var(--color-text-tertiary)\" fill=\"var(--color-text-tertiary)\"><path d=\"M9.30558 10.206C9.57224 10.4726 9.59447 10.8912 9.37225 11.1831L9.30558 11.2594L6.84751 13.7175C5.58692 14.9781 3.54311 14.9781 2.28252 13.7175C1.0654 12.5004 1.02344 10.5531 2.15661 9.28564L2.28252 9.15251L4.74059 6.69443C5.0315 6.40353 5.50315 6.40353 5.79405 6.69443C6.06071 6.9611 6.08294 7.37963 5.86072 7.67161L5.79405 7.74789L3.33598 10.206C2.6572 10.8847 2.6572 11.9853 3.33598 12.664C3.98082 13.3089 5.00628 13.3411 5.68918 12.7608L5.79405 12.664L8.25212 10.206C8.54303 9.91506 9.01468 9.91506 9.30558 10.206ZM9.82982 6.17019C10.1207 6.46109 10.1207 6.93274 9.82982 7.22365L7.34921 9.70427C7.0583 9.99518 6.58665 9.99518 6.29575 9.70427C6.00484 9.41337 6.00484 8.94172 6.29575 8.65081L8.77637 6.17019C9.06727 5.87928 9.53892 5.87928 9.82982 6.17019ZM13.7175 2.2825C14.9346 3.49962 14.9766 5.44688 13.8434 6.71436L13.7175 6.84749L11.2594 9.30557C10.9685 9.59647 10.4969 9.59647 10.206 9.30557C9.93931 9.03891 9.91709 8.62037 10.1393 8.32839L10.206 8.25211L12.664 5.79403C13.3428 5.11525 13.3428 4.01474 12.664 3.33596C12.0192 2.69112 10.9938 2.65888 10.3109 3.23923L10.206 3.33596L7.74791 5.79403C7.457 6.08494 6.98535 6.08494 6.69445 5.79403C6.42779 5.52737 6.40556 5.10883 6.62778 4.81686L6.69445 4.74057L9.15252 2.2825C10.4131 1.02191 12.4569 1.02191 13.7175 2.2825Z\"></path></svg></span></span></a></span></h2><p>As coding sessions take on more work, costs need to be easy to understand and easy to control.</p><p>Starting today, coding sessions use a lower-cost pricing model with two components:</p><ul><li><strong>Model usage:</strong> Tokens are charged at the provider’s published rates, with no markup</li><li><strong>Sandbox runtime:</strong> Charged at $0.25 per 20-minute block</li></ul><p>Together, model usage and runtime determine the AI credit cost of a session. The usage dashboard shows the breakdown, along with token usage and cost by model.</p><p>Admins can also set workspace-wide and per-user spend limits that reset daily, weekly, or monthly. When a limit is reached, additional AI credit usage is paused until the limit resets or an admin increases it.</p><p>Learn more about AI credits in the <a href=\"https://linear.app/docs/ai-credits\" target=\"_blank\" rel=\"noopener noreferrer\">docs</a>.</p><div><div data-state=\"closed\" class=\"lAb7VG_root lAb7VG_variant-default\" id=\"collapsible-ea397b02-c5b8-49b2-85ad-25ac48ab77dd\"><div class=\"lAb7VG_header\"><button type=\"button\" aria-controls=\"radix-_R_1knalqb6lqa_\" aria-expanded=\"false\" data-state=\"closed\" class=\"lAb7VG_trigger hCgVwa_reset-button\"><span class=\"lAb7VG_chevron\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" role=\"img\" focusable=\"false\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" class=\"sx-1fwcy2r sx-13jp3wb sx-13wgh6h sx-31pjnn sx-m5nenu sx-1fwcy2r sx-13jp3wb sx-18202ia sx-ge2tmq\" style=\"--x---icon-default-color:currentColor\" fill=\"currentColor\"><path d=\"M5.46967 11.4697C5.17678 11.7626 5.17678 12.2374 5.46967 12.5303C5.76256 12.8232 6.23744 12.8232 6.53033 12.5303L10.5303 8.53033C10.8207 8.23999 10.8236 7.77014 10.5368 7.47624L6.63419 3.47624C6.34492 3.17976 5.87009 3.17391 5.57361 3.46318C5.27713 3.75244 5.27128 4.22728 5.56054 4.52376L8.94583 7.99351L5.46967 11.4697Z\"></path></svg></span>Fixes</button></div><div data-state=\"closed\" id=\"radix-_R_1knalqb6lqa_\" class=\"lAb7VG_content\" tabindex=\"-1\"><div style=\"height:0px\"><div class=\"lAb7VG_contentOpacity lAb7VG_contentOpacity-default\" style=\"opacity:0\"><div class=\"VAt0ja_prose\"><ul><li><div class=\"_5p4vjG_root\" style=\"--color:#4cb782\">Agents</div> Fixed an issue where Linear couldn’t find or assign a future cycle when referenced by its number (e.g. “Cycle 13”) in Slack and comments</li><li><div class=\"_5p4vjG_root\" style=\"--color:#f7c8c1\">Android</div> Fixed read AI conversations appearing bold in the conversation picker</li><li><div class=\"_5p4vjG_root\" style=\"--color:#f2c94c\">Desktop</div> Fixed search and create issue buttons in the sidebar not responding to clicks at narrow window sizes</li><li><div class=\"_5p4vjG_root\" style=\"--color:#26b5ce\">Diffs</div> Fixed merge queue duration tooltips appearing stuck</li><li><div class=\"_5p4vjG_root\" style=\"--color:#26b5ce\">Diffs</div> Fixed guide sections with a lot of files in them not being scrollable</li><li><div class=\"_5p4vjG_root\" style=\"--color:#26b5ce\">Diffs</div> Fixed Linear guest users with a connected GitHub account being able to edit Diff title and description if they have write access to that PR on GitHub</li><li><div class=\"_5p4vjG_root\" style=\"--color:#26b5ce\">Diffs</div> Removed hover underlines from GitHub code embed header links, kept their link cursors when focused, and added external-link indicators to file names</li><li><div class=\"_5p4vjG_root\" style=\"--color:#26b5ce\">Diffs</div> Fixed repeated review cache errors when IndexedDB is unavailable</li></ul></div></div></div></div></div><div data-state=\"closed\" class=\"lAb7VG_root lAb7VG_variant-default\" id=\"collapsible-fe0d6a4f-de14-4cdb-ba4b-52880c382940\"><div class=\"lAb7VG_header\"><button type=\"button\" aria-controls=\"radix-_R_2knalqb6lqa_\" aria-expanded=\"false\" data-state=\"closed\" class=\"lAb7VG_trigger hCgVwa_reset-button\"><span class=\"lAb7VG_chevron\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" role=\"img\" focusable=\"false\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" class=\"sx-1fwcy2r sx-13jp3wb sx-13wgh6h sx-31pjnn sx-m5nenu sx-1fwcy2r sx-13jp3wb sx-18202ia sx-ge2tmq\" style=\"--x---icon-default-color:currentColor\" fill=\"currentColor\"><path d=\"M5.46967 11.4697C5.17678 11.7626 5.17678 12.2374 5.46967 12.5303C5.76256 12.8232 6.23744 12.8232 6.53033 12.5303L10.5303 8.53033C10.8207 8.23999 10.8236 7.77014 10.5368 7.47624L6.63419 3.47624C6.34492 3.17976 5.87009 3.17391 5.57361 3.46318C5.27713 3.75244 5.27128 4.22728 5.56054 4.52376L8.94583 7.99351L5.46967 11.4697Z\"></path></svg></span>Improvements</button></div><div data-state=\"closed\" id=\"radix-_R_2knalqb6lqa_\" class=\"lAb7VG_content\" tabindex=\"-1\"><div style=\"height:0px\"><div class=\"lAb7VG_contentOpacity lAb7VG_contentOpacity-default\" style=\"opacity:0\"><div class=\"VAt0ja_prose\"><ul><li><div class=\"_5p4vjG_root\" style=\"--color:#bec2c8\">Asks</div> Added a per-channel Asks setting that posts a message mentioning the new assignee in the synced Slack thread when an Ask is assigned</li><li><div class=\"_5p4vjG_root\" style=\"--color:#f2c94c\">Authentication</div> Improved pending SAML domain verification from 24 hours to seven days</li><li><div class=\"_5p4vjG_root\" style=\"--color:#26b5ce\">Diffs</div> Improved meaningful change count on PR tooltips as well</li><li><div class=\"_5p4vjG_root\" style=\"--color:#95a2b3\">IOS</div> Improved error messages for unsupported media formats</li><li><div class=\"_5p4vjG_root\" style=\"--color:#95a2b3\">Issues</div> Added the full issue copy menu to the issue header URL button</li><li><div class=\"_5p4vjG_root\" style=\"--color:#f7c8c1\">Team Home</div> Initiative documents pinned to a team’s overview now also appear in the team’s documents tab</li><li><div class=\"_5p4vjG_root\" style=\"--color:#95a2b3\">Views</div> Added ability to subscribe to events in project views and receive notifications in Inbox or Slack</li></ul></div></div></div></div></div><div data-state=\"closed\" class=\"lAb7VG_root lAb7VG_variant-default\" id=\"collapsible-356ca2a4-90b7-44f0-9915-d676e28759f2\"><div class=\"lAb7VG_header\"><button type=\"button\" aria-controls=\"radix-_R_3knalqb6lqa_\" aria-expanded=\"false\" data-state=\"closed\" class=\"lAb7VG_trigger hCgVwa_reset-button\"><span class=\"lAb7VG_chevron\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" role=\"img\" focusable=\"false\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" class=\"sx-1fwcy2r sx-13jp3wb sx-13wgh6h sx-31pjnn sx-m5nenu sx-1fwcy2r sx-13jp3wb sx-18202ia sx-ge2tmq\" style=\"--x---icon-default-color:currentColor\" fill=\"currentColor\"><path d=\"M5.46967 11.4697C5.17678 11.7626 5.17678 12.2374 5.46967 12.5303C5.76256 12.8232 6.23744 12.8232 6.53033 12.5303L10.5303 8.53033C10.8207 8.23999 10.8236 7.77014 10.5368 7.47624L6.63419 3.47624C6.34492 3.17976 5.87009 3.17391 5.57361 3.46318C5.27713 3.75244 5.27128 4.22728 5.56054 4.52376L8.94583 7.99351L5.46967 11.4697Z\"></path></svg></span>Keyboard shortcuts</button></div><div data-state=\"closed\" id=\"radix-_R_3knalqb6lqa_\" class=\"lAb7VG_content\" tabindex=\"-1\"><div style=\"height:0px\"><div class=\"lAb7VG_contentOpacity lAb7VG_contentOpacity-default\" style=\"opacity:0\"><div class=\"VAt0ja_prose\"><ul><li><div class=\"_5p4vjG_root\" style=\"--color:#95a2b3\">Issues</div> <!-- -->Open a GitHub-synced issue in GitHub with <kbd>O</kbd><kbd>G</kbd></li><li><div class=\"_5p4vjG_root\" style=\"--color:#95a2b3\">Issues</div> <!-- -->Fixed <kbd>Cmd/Ctrl</kbd><kbd>Up/Down</kbd> scrolling to the top or bottom of an issue after editing its title or description</li></ul></div></div></div></div></div></div>",
+      "url": "https://linear.app/changelog/2026-08-20-coding-environments",
+      "category": "Bug Fix",
+      "category_matched": "fix",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
+    },
+    {
       "id": "84631b2f810e0699",
       "title": "Team initiatives",
       "date_raw": "August 13, 2026",
@@ -10,8 +22,8 @@
       "url": "https://linear.app/changelog/2026-08-13-team-initiatives",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "aa23f92eb0a5e4a7",
@@ -22,8 +34,8 @@
       "url": "https://linear.app/changelog/2026-07-30-coding-sessions-on-mobile",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "ce18a1b29774aa10",
@@ -34,8 +46,8 @@
       "url": "https://linear.app/changelog/2026-07-23-agent-assisted-editing",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "4b58a58f53400292",
@@ -46,8 +58,8 @@
       "url": "https://linear.app/changelog/2026-07-20-introducing-loops",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "c80bd70201209a78",
@@ -58,8 +70,8 @@
       "url": "https://linear.app/changelog/2026-07-02-initiative-properties",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "2fb3ba7c23b64a2b",
@@ -70,8 +82,8 @@
       "url": "https://linear.app/changelog/2026-06-18-agent-assisted-project-updates",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "999acff002832a60",
@@ -82,8 +94,8 @@
       "url": "https://linear.app/changelog/2026-06-11-coding-sessions",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "5f0ad1fea2d0972c",
@@ -94,8 +106,8 @@
       "url": "https://linear.app/changelog/2026-06-04-team-documents",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "9063572fde73a10a",
@@ -106,8 +118,8 @@
       "url": "https://linear.app/changelog/2026-05-27-linear-diffs",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "f6cbd5b8d1eecb47",
@@ -118,8 +130,8 @@
       "url": "https://linear.app/changelog/2026-05-21-project-slack-channels",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "893b4dac9f1cc8e1",
@@ -130,8 +142,8 @@
       "url": "https://linear.app/changelog/2026-05-14-code-intelligence",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "5051fb2bcefaa86f",
@@ -142,8 +154,8 @@
       "url": "https://linear.app/changelog/2026-04-30-releases",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "526593f4f17d29ac",
@@ -154,8 +166,8 @@
       "url": "https://linear.app/changelog/2026-04-23-linear-agent-mcp-support",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "abdd762bd11f2c5d",
@@ -166,8 +178,8 @@
       "url": "https://linear.app/changelog/2026-04-16-linear-for-microsoft-teams",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "eafc3333edc30358",
@@ -178,8 +190,8 @@
       "url": "https://linear.app/changelog/2026-04-09-multi-level-sub-teams",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "285280f263860a91",
@@ -190,8 +202,8 @@
       "url": "https://linear.app/changelog/2026-04-02-web-forms-for-linear-asks",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "336fa9c8e0458642",
@@ -202,8 +214,8 @@
       "url": "https://linear.app/changelog/2026-03-24-introducing-linear-agent",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "3a0e788b49b8c711",
@@ -214,8 +226,8 @@
       "url": "https://linear.app/changelog/2026-03-12-ui-refresh",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "8b03da674ff76cee",
@@ -226,8 +238,8 @@
       "url": "https://linear.app/changelog/2026-02-26-deeplink-to-ai-coding-tools",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "54a5352f9fe0ebc5",
@@ -238,8 +250,8 @@
       "url": "https://linear.app/changelog/2026-02-13-advanced-filters-and-share-issues-in-private-teams",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "eec2889a4c0bb074",
@@ -250,8 +262,8 @@
       "url": "https://linear.app/changelog/2026-02-05-linear-mcp-for-product-management",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "f7601c11ea4a6681",
@@ -262,8 +274,8 @@
       "url": "https://linear.app/changelog/2026-01-29-time-in-status",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "0aa5fba06fef2a9c",
@@ -274,8 +286,8 @@
       "url": "https://linear.app/changelog/2026-01-22-customize-your-navigation-in-linear-mobile",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "b002d19d02783a31",
@@ -286,8 +298,8 @@
       "url": "https://linear.app/changelog/2025-12-17-team-owners",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "58e4e9a41ccae0c9",
@@ -298,8 +310,8 @@
       "url": "https://linear.app/changelog/2025-12-11-linear-agent-for-intercom-zendesk-gong",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "0c88594bd40d491b",
@@ -310,8 +322,8 @@
       "url": "https://linear.app/changelog/2025-12-04-openai-codex-agent",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "9c9aacf2a8110368",
@@ -322,8 +334,8 @@
       "url": "https://linear.app/changelog/2025-11-20-form-templates",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "53520f6a229adec3",
@@ -334,8 +346,8 @@
       "url": "https://linear.app/changelog/2025-11-13-pulse-on-mobile",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "018a7b6e4eb7e85b",
@@ -346,8 +358,8 @@
       "url": "https://linear.app/changelog/2025-10-28-github-copilot-agent",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "85a489129e47cab4",
@@ -358,8 +370,8 @@
       "url": "https://linear.app/changelog/2025-10-23-linear-agent-for-slack",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "e888aee9149a84f6",
@@ -370,8 +382,8 @@
       "url": "https://linear.app/changelog/2025-10-16-mobile-app-redesign",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "35da7b6b6ef94f65",
@@ -382,8 +394,8 @@
       "url": "https://linear.app/changelog/2025-10-09-label-descriptions-and-archiving",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "e92adffaa3dcdb5d",
@@ -394,8 +406,8 @@
       "url": "https://linear.app/changelog/2025-10-02-issue-discussion-summaries",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "f47dda383b6daf26",
@@ -406,8 +418,8 @@
       "url": "https://linear.app/changelog/2025-09-19-auto-apply-triage-suggestions",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "7c4aee33583f0ddc",
@@ -418,8 +430,8 @@
       "url": "https://linear.app/changelog/2025-09-04-salesforce",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "f19a84d45da9dab1",
@@ -430,8 +442,8 @@
       "url": "https://linear.app/changelog/2025-08-21-cursor-agent",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "eb526ef50621f4fe",
@@ -442,8 +454,8 @@
       "url": "https://linear.app/changelog/2025-08-14-product-intelligence-technology-preview",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "ee13cefdca65a3ef",
@@ -454,8 +466,8 @@
       "url": "https://linear.app/changelog/2025-07-30-agent-interaction-guidelines-and-sdk",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "59cfbd4d424d3aaa",
@@ -466,8 +478,8 @@
       "url": "https://linear.app/changelog/2025-07-24-dashboards",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "ce6b79c627b84e58",
@@ -478,8 +490,8 @@
       "url": "https://linear.app/changelog/2025-07-17-email-intake-for-asks",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "844233c1a338e355",
@@ -490,8 +502,8 @@
       "url": "https://linear.app/changelog/2025-07-10-sub-initiatives",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "97d2d7738e622197",
@@ -502,8 +514,8 @@
       "url": "https://linear.app/changelog/2025-06-12-project-labels",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "f8959f29669432db",
@@ -514,8 +526,8 @@
       "url": "https://linear.app/changelog/2025-06-05-asks-fields-and-triage-routing",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "51ee00fbe7bd0926",
@@ -526,8 +538,8 @@
       "url": "https://linear.app/changelog/2025-05-20-linear-for-agents",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "d849527bccbe3135",
@@ -538,8 +550,8 @@
       "url": "https://linear.app/changelog/2025-05-15-custom-feeds-in-pulse",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "4ee13e3aff524d96",
@@ -550,8 +562,8 @@
       "url": "https://linear.app/changelog/2025-05-01-mcp",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "45a4538209b9c849",
@@ -562,8 +574,8 @@
       "url": "https://linear.app/changelog/2025-04-30-customer-requests-on-projects",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "a550b668de9464f8",
@@ -574,8 +586,8 @@
       "url": "https://linear.app/changelog/2025-04-16-pulse",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "6231178a4a795291",
@@ -586,8 +598,8 @@
       "url": "https://linear.app/changelog/2025-04-10-new-search",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "2b080ae3040320cf",
@@ -598,8 +610,8 @@
       "url": "https://linear.app/changelog/2025-04-03-collapsed-issue-history",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "07c1f2b3b5f59c89",
@@ -610,8 +622,8 @@
       "url": "https://linear.app/changelog/2025-03-19-collapsible-sections",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "914e9c00432c4ce9",
@@ -622,8 +634,8 @@
       "url": "https://linear.app/changelog/2025-03-06-sub-teams",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "a25b9879b1fbf02e",
@@ -634,8 +646,8 @@
       "url": "https://linear.app/changelog/2025-02-13-initiative-updates",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "437f67e0b9223abe",
@@ -646,8 +658,8 @@
       "url": "https://linear.app/changelog/2025-01-23-pull-request-reviews",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "2fe0fdcb733a03ba",
@@ -658,8 +670,8 @@
       "url": "https://linear.app/changelog/2024-12-18-personalized-sidebar",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "08ec7f1d57324189",
@@ -670,8 +682,8 @@
       "url": "https://linear.app/changelog/2024-12-09-customer-requests",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "ffe64d55006db571",
@@ -682,8 +694,8 @@
       "url": "https://linear.app/changelog/2024-12-05-recurring-issues",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "2aad4fc9d40f112f",
@@ -694,8 +706,8 @@
       "url": "https://linear.app/changelog/2024-11-13-improvements-for-slas-templates-and-jira-and-github-issues-sync",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "0a7beb01b0a82563",
@@ -706,8 +718,8 @@
       "url": "https://linear.app/changelog/2024-10-24-new-team-issues-page",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "dce6a8b0d4adc7f0",
@@ -718,8 +730,8 @@
       "url": "https://linear.app/changelog/2024-10-10-document-subscriptions",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "f3a4218a2c6752c8",
@@ -730,8 +742,8 @@
       "url": "https://linear.app/changelog/2024-09-19-introducing-linear-mobile",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "c49aeaace80f59cb",
@@ -742,8 +754,8 @@
       "url": "https://linear.app/changelog/2024-09-06-auto-close-parent-and-sub-issues",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "c01f79ecf51f847c",
@@ -754,8 +766,8 @@
       "url": "https://linear.app/changelog/2024-08-23-slack-channel-notifications-for-custom-views",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "af97f57a359100d8",
@@ -766,8 +778,8 @@
       "url": "https://linear.app/changelog/2024-08-08-project-dependencies",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "592d806dc0ac32f5",
@@ -778,8 +790,8 @@
       "url": "https://linear.app/changelog/2024-07-25-priority-for-projects-and-micro-adjust",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "55ec32922286dddf",
@@ -790,8 +802,8 @@
       "url": "https://linear.app/changelog/2024-06-25-introducing-initiatives",
       "category": "New Feature",
       "category_matched": "introducing",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "775b9d83c1ce9deb",
@@ -802,8 +814,8 @@
       "url": "https://linear.app/changelog/2024-06-17-a-new-home-for-your-projects",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "a3beb15660bd02ed",
@@ -814,8 +826,8 @@
       "url": "https://linear.app/changelog/2024-05-30-passkeys-a-fast-and-secure-way-to-log-in-to-linear",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "35c1d6066190d495",
@@ -826,8 +838,8 @@
       "url": "https://linear.app/changelog/2024-05-23-european-union-data-hosting",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "9978cbacfdd24e2e",
@@ -838,8 +850,8 @@
       "url": "https://linear.app/changelog/2024-05-02-the-next-generation-of-linear-projects",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "0e0f6614b823a722",
@@ -850,8 +862,8 @@
       "url": "https://linear.app/changelog/2024-04-24-editor-improvements",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "288fdbb04abce715",
@@ -862,8 +874,8 @@
       "url": "https://linear.app/changelog/2024-04-03-swimlanes",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "142331d58f36d2da",
@@ -874,8 +886,8 @@
       "url": "https://linear.app/changelog/2024-03-20-new-linear-ui",
       "category": "Improvement",
       "category_matched": "improve",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "fda1241bb39eacb0",
@@ -886,8 +898,8 @@
       "url": "https://linear.app/changelog/2024-03-19-custom-statuses-for-projects",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "ff3a024e988d31be",
@@ -898,8 +910,8 @@
       "url": "https://linear.app/changelog/2024-02-29-milestones-on-the-timeline",
       "category": "Bug Fix",
       "category_matched": "resolved",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "07dc0a896e3f46d5",
@@ -910,8 +922,8 @@
       "url": "https://linear.app/changelog/2024-02-15-create-issues-via-email",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "c0716cf09c5c5d92",
@@ -922,8 +934,8 @@
       "url": "https://linear.app/changelog/2024-02-01-project-update-comments",
       "category": "New Feature",
       "category_matched": "you can now",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "0079c83ee7bb5bdc",
@@ -934,8 +946,8 @@
       "url": "https://linear.app/changelog/2024-01-17-project-timeframes",
       "category": "New Feature",
       "category_matched": "you can now",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "8662fee64c7692b3",
@@ -946,8 +958,8 @@
       "url": "https://linear.app/changelog/2023-12-20-jira-sync",
       "category": "New Feature",
       "category_matched": "added support",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "b6db99578cd53dfa",
@@ -958,8 +970,8 @@
       "url": "https://linear.app/changelog/2023-12-14-github-issues-sync",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "2ab0e7fe30230c40",
@@ -970,8 +982,8 @@
       "url": "https://linear.app/changelog/2023-12-06-editor-improvements",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "0c45827399c0d131",
@@ -982,8 +994,8 @@
       "url": "https://linear.app/changelog/2023-11-15-github-workflow-updates",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "7006e3074cb51db6",
@@ -994,8 +1006,8 @@
       "url": "https://linear.app/changelog/2023-11-08-resolve-comments",
       "category": "New Feature",
       "category_matched": "you can now",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "79f5a70b547fba55",
@@ -1006,8 +1018,8 @@
       "url": "https://linear.app/changelog/2023-10-25-linear-asks",
       "category": "New Feature",
       "category_matched": "introducing",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "34719b1ea6a38886",
@@ -1018,8 +1030,8 @@
       "url": "https://linear.app/changelog/2023-10-12-triage-responsibility",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "195af59b2c26b369",
@@ -1030,8 +1042,8 @@
       "url": "https://linear.app/changelog/2023-09-28-resize-images",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "0b3e1e07558f0fb9",
@@ -1042,8 +1054,8 @@
       "url": "https://linear.app/changelog/2023-09-21-project-templates",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "6c070c0fcfa3074c",
@@ -1054,8 +1066,8 @@
       "url": "https://linear.app/changelog/2023-08-30-mentions",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "fc634bb1bda9554f",
@@ -1066,8 +1078,8 @@
       "url": "https://linear.app/changelog/2023-08-16-project-progress-reports",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "0d6ea8561fb6065a",
@@ -1078,8 +1090,8 @@
       "url": "https://linear.app/changelog/2023-08-03-similar-issues",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "50d91142f5578e0b",
@@ -1090,8 +1102,8 @@
       "url": "https://linear.app/changelog/2023-07-20-templates-for-slack-intercom-and-zendesk",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "39a32b89a8656c43",
@@ -1102,8 +1114,8 @@
       "url": "https://linear.app/changelog/2023-07-06-slack-sync",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "c7f23a672b078346",
@@ -1114,8 +1126,8 @@
       "url": "https://linear.app/changelog/2023-06-21-figma-plugin-config",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "5367e35647ed41d3",
@@ -1126,8 +1138,8 @@
       "url": "https://linear.app/changelog/2023-06-15-burn-up-charts",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "96ceca765634e36f",
@@ -1138,8 +1150,8 @@
       "url": "https://linear.app/changelog/2023-06-01-ai-filters",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "68004a1854af8fd0",
@@ -1150,8 +1162,8 @@
       "url": "https://linear.app/changelog/2023-05-25-project-views",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "70fc4522200ecea1",
@@ -1162,8 +1174,8 @@
       "url": "https://linear.app/changelog/2023-05-11-issue-drafts",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "811f073efd989f81",
@@ -1174,8 +1186,8 @@
       "url": "https://linear.app/changelog/2023-04-27-improved-drag-and-drop",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     },
     {
       "id": "b0ab5ce37216068a",
@@ -1186,22 +1198,10 @@
       "url": "https://linear.app/changelog/project-milestones",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
-    },
-    {
-      "id": "1f940d9ddc8fe3ae",
-      "title": "Linear Insights",
-      "date_raw": "March 23, 2023",
-      "date": "2023-03-23",
-      "description": "<figure><div aria-label=\"Zoom image\" class=\"o2aWCW_wrapper\"><img src=\"https://webassets.linear.app/images/ornj730p/production/e5f4d5bd456dd559cf541fd9b0b4350fd1df2d5d-3312x1734.jpg?q=95&amp;auto=format&amp;dpr=2\" alt=\"screenshots of the new linear insights panel\" width=\"3312\" height=\"1734\" loading=\"lazy\" decoding=\"async\" class=\"Sz_9La_root\" data-nimg=\"1\" style=\"border-radius:8px\" data-nosnippet=\"true\" data-loaded=\"false\"></div></figure><h2><span id=\"linear-insights\" class=\"j8azeW_iconOnlyParent\">Linear Insights<a href=\"#linear-insights\" aria-label=\"Link to this section\" class=\"j8azeW_root I_mUeq_root I_mUeq_variant-none\" rel=\"noopener\"><span class=\"j8azeW_inline wRGcmq_root\">⁠<span class=\"j8azeW_positioner\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" role=\"img\" focusable=\"false\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" class=\"sx-1fwcy2r sx-13jp3wb sx-13wgh6h sx-31pjnn sx-m5nenu sx-1fwcy2r sx-13jp3wb sx-18202ia sx-ge2tmq j8azeW_icon\" style=\"--x---icon-default-color:var(--color-text-tertiary)\" fill=\"var(--color-text-tertiary)\"><path d=\"M9.30558 10.206C9.57224 10.4726 9.59447 10.8912 9.37225 11.1831L9.30558 11.2594L6.84751 13.7175C5.58692 14.9781 3.54311 14.9781 2.28252 13.7175C1.0654 12.5004 1.02344 10.5531 2.15661 9.28564L2.28252 9.15251L4.74059 6.69443C5.0315 6.40353 5.50315 6.40353 5.79405 6.69443C6.06071 6.9611 6.08294 7.37963 5.86072 7.67161L5.79405 7.74789L3.33598 10.206C2.6572 10.8847 2.6572 11.9853 3.33598 12.664C3.98082 13.3089 5.00628 13.3411 5.68918 12.7608L5.79405 12.664L8.25212 10.206C8.54303 9.91506 9.01468 9.91506 9.30558 10.206ZM9.82982 6.17019C10.1207 6.46109 10.1207 6.93274 9.82982 7.22365L7.34921 9.70427C7.0583 9.99518 6.58665 9.99518 6.29575 9.70427C6.00484 9.41337 6.00484 8.94172 6.29575 8.65081L8.77637 6.17019C9.06727 5.87928 9.53892 5.87928 9.82982 6.17019ZM13.7175 2.2825C14.9346 3.49962 14.9766 5.44688 13.8434 6.71436L13.7175 6.84749L11.2594 9.30557C10.9685 9.59647 10.4969 9.59647 10.206 9.30557C9.93931 9.03891 9.91709 8.62037 10.1393 8.32839L10.206 8.25211L12.664 5.79403C13.3428 5.11525 13.3428 4.01474 12.664 3.33596C12.0192 2.69112 10.9938 2.65888 10.3109 3.23923L10.206 3.33596L7.74791 5.79403C7.457 6.08494 6.98535 6.08494 6.69445 5.79403C6.42779 5.52737 6.40556 5.10883 6.62778 4.81686L6.69445 4.74057L9.15252 2.2825C10.4131 1.02191 12.4569 1.02191 13.7175 2.2825Z\"></path></svg></span></span></a></span></h2><p>Today, we are excited to launch Linear Insights into public beta.</p><p>Insights offers instant analytics for any stream of work. Aggregate, segment and visualize data across your entire workspace. Spot trends, remove blockers, and make better decisions.</p><p>To learn more, head over to <a href=\"https://linear.app/features/insights\" target=\"_blank\" rel=\"noopener noreferrer\">the new Linear Insights website</a>, where you can find exact specifications and interactive use cases.</p><p>Insights is available in public beta to all workspaces on the Linear Plus plan.<br>You can sign-up to a free 30 day trial to see if Insights is right for you.</p><h2><span id=\"improvements-and-fixes\" class=\"j8azeW_iconOnlyParent\">Improvements &amp; Fixes<a href=\"#improvements-and-fixes\" aria-label=\"Link to this section\" class=\"j8azeW_root I_mUeq_root I_mUeq_variant-none\" rel=\"noopener\"><span class=\"j8azeW_inline wRGcmq_root\">⁠<span class=\"j8azeW_positioner\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" role=\"img\" focusable=\"false\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" class=\"sx-1fwcy2r sx-13jp3wb sx-13wgh6h sx-31pjnn sx-m5nenu sx-1fwcy2r sx-13jp3wb sx-18202ia sx-ge2tmq j8azeW_icon\" style=\"--x---icon-default-color:var(--color-text-tertiary)\" fill=\"var(--color-text-tertiary)\"><path d=\"M9.30558 10.206C9.57224 10.4726 9.59447 10.8912 9.37225 11.1831L9.30558 11.2594L6.84751 13.7175C5.58692 14.9781 3.54311 14.9781 2.28252 13.7175C1.0654 12.5004 1.02344 10.5531 2.15661 9.28564L2.28252 9.15251L4.74059 6.69443C5.0315 6.40353 5.50315 6.40353 5.79405 6.69443C6.06071 6.9611 6.08294 7.37963 5.86072 7.67161L5.79405 7.74789L3.33598 10.206C2.6572 10.8847 2.6572 11.9853 3.33598 12.664C3.98082 13.3089 5.00628 13.3411 5.68918 12.7608L5.79405 12.664L8.25212 10.206C8.54303 9.91506 9.01468 9.91506 9.30558 10.206ZM9.82982 6.17019C10.1207 6.46109 10.1207 6.93274 9.82982 7.22365L7.34921 9.70427C7.0583 9.99518 6.58665 9.99518 6.29575 9.70427C6.00484 9.41337 6.00484 8.94172 6.29575 8.65081L8.77637 6.17019C9.06727 5.87928 9.53892 5.87928 9.82982 6.17019ZM13.7175 2.2825C14.9346 3.49962 14.9766 5.44688 13.8434 6.71436L13.7175 6.84749L11.2594 9.30557C10.9685 9.59647 10.4969 9.59647 10.206 9.30557C9.93931 9.03891 9.91709 8.62037 10.1393 8.32839L10.206 8.25211L12.664 5.79403C13.3428 5.11525 13.3428 4.01474 12.664 3.33596C12.0192 2.69112 10.9938 2.65888 10.3109 3.23923L10.206 3.33596L7.74791 5.79403C7.457 6.08494 6.98535 6.08494 6.69445 5.79403C6.42779 5.52737 6.40556 5.10883 6.62778 4.81686L6.69445 4.74057L9.15252 2.2825C10.4131 1.02191 12.4569 1.02191 13.7175 2.2825Z\"></path></svg></span></span></a></span></h2><ul><li>[API] GraphQL responses now include a list of deprecated fields used in the request under </li><li>[API] We are now correctly clearing issue description if empty string is passed to <code>issueUpdate</code> mutation</li><li>Improved the <em>No priority</em> icon to be more easily distinguishable from the <em>High priority</em> icon </li><li>Your last selected quick filter tab will now be remembered even after you close the application</li><li>Added ability to clear recent searches</li><li>Added sorting by project name </li><li> Snoozing and reminder actions will now have titles that better represent the input you typed in</li><li>Tweaked the project health icons</li><li>Clarified copy on error message when attempting to link a Discord message  in a private channel</li><li>[Desktop] It’s now possible to create a new project from <em>File</em> =&gt; <em>New project</em> </li></ul><p></p><ul><li>Fixed a problem with service worker not being registered and and desktop push notifications not working in Firefox</li><li>Fixed a bug where completing or canceling an issue linked to a Front conversation did not always reopen the Front conversation if that setting was toggled on</li><li>Fixed an incorrect page title appearing when editing a template</li><li>Fixed incorrect hover states for workflow icons in the list component</li><li>Removed accidentally exposed developer actions from command menu</li><li>Fixed a bug in Inbox where inputs could lose focus when a new notification came in</li><li>Fixed an issue where the filter buttons clickable area on project page was too big</li><li>Fixed <em>Add a member</em> button not appearing in certain cases</li><li>Fixed a problem where an issue’s project wasn’t immediately set to none when the project was deleted and you were looking at the issue</li><li>The inbox now correctly displays when issues were marked as duplicates rather than indicating that they were canceled</li><li>Fixed order of items in quick filters section</li><li>Fixed a bug where some users were having trouble integrating Linear with Notion.</li></ul>",
-      "url": "https://linear.app/changelog/2023-03-23-linear-insights",
-      "category": "Breaking Change",
-      "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:23:14.317Z",
-      "is_first_run_entry": false
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
     }
   ],
   "url": "https://linear.app/changelog",
-  "last_scraped": "2026-08-19T20:22:22.657Z"
+  "last_scraped": "2026-08-21T17:57:12.237Z"
 }

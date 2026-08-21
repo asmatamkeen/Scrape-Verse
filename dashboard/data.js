@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
-  "generated_at": "2026-08-19T20:23:14.470Z",
+  "generated_at": "2026-08-21T18:00:16.279Z",
   "companies": [
     {
       "id": "notion",
@@ -16,7 +16,7 @@ window.DASHBOARD_DATA = {
       "color": "#eb6834",
       "color_dark": "#d95926",
       "url": "https://supabase.com/changelog",
-      "total_entries": 212,
+      "total_entries": 214,
       "new_since_last_run": 0
     },
     {
@@ -26,60 +26,84 @@ window.DASHBOARD_DATA = {
       "color_dark": "#199e70",
       "url": "https://linear.app/changelog",
       "total_entries": 100,
-      "new_since_last_run": 100
+      "new_since_last_run": 0
     },
     {
-      "id": "vercel",
-      "name": "Vercel",
+      "id": "figma",
+      "name": "Figma",
       "color": "#eda100",
       "color_dark": "#c98500",
-      "url": "https://vercel.com/changelog",
-      "total_entries": 18,
+      "url": "https://www.figma.com/release-notes/",
+      "total_entries": 8,
       "new_since_last_run": 0
     }
   ],
   "entries": [
     {
-      "id": "65fc0335f37713e7",
-      "company_id": "vercel",
-      "date": "2026-08-19",
-      "date_raw": "19 August",
-      "title": "Algolia joins the Vercel Marketplace",
-      "description": "You can now build bots for Instagram with the new Instagram adapter for Chat SDK. Bots can send and receive DMs and media, render cards as quick replies and link buttons, show typing indicators, receive reactions, and handle story replies. Reply to a direct message on Instagram The adapter connects through Meta's Instagram Messaging API and requires a professional Business or Creator account. Messages are buffered, so streamed responses send as one message when the stream completes. Meta enforces a 24-hour messaging window, so bots can only reply within a day of the user's last message. Read the documentation to get started or browse the adapter directory.",
-      "url": "https://vercel.com/changelog/chat-sdk-adds-instagram-adapter",
-      "category": "New Feature",
-      "category_matched": "you can now",
+      "id": "0f14708cf09aad45",
+      "company_id": "supabase",
+      "date": "2026-08-21",
+      "date_raw": "Aug 21, 2026",
+      "title": "Read replicas moved to Project Settings → Infrastructure",
+      "description": "Read replica management now lives on Project Settings → Infrastructure , next to compute and disk. Database → Replication is for Pipelines destinations only. What stays the same: What changes in the Dashboard: See the getting started guide for the updated create path.",
+      "url": "https://supabase.com/changelog/read-replicas-moved-to-infrastructure",
+      "category": "Improvement",
+      "category_matched": "update",
       "is_new": false
     },
     {
-      "id": "08ba4d17c9696252",
-      "company_id": "vercel",
-      "date": "2026-08-18",
-      "date_raw": "18 August",
-      "title": "Algolia joins the Vercel Marketplace",
-      "description": "Vercel KMS lets you sign JWTs and arbitrary messages from your Vercel Functions using managed asymmetric signing keys, so private keys never live in your code or environment variables. Your function authenticates with its Vercel OIDC token, and the private key stays inside Vercel's key management service while verifiers use only the public key. With Vercel KMS you can: Create and rotate issuers and signing keys (RSA, ECDSA, and EdDSA) from the CLI and dashboard. Sign JWTs with custom claims and a configurable TTL, or sign raw bytes, using the @vercel/kms package. Grant a project signing access per environment, including production, preview, development, and custom environments. Constrain the claims a project can request per grant, and validate token claims against a JSON Schema. Verify signed tokens anywhere. Each issuer publishes a public OpenID Connect Discovery document at https://kms.vercel.com/<issuerId>/.well-known/openid-configuration and a JWK set at https://kms.vercel.com/<issuerId>/jwks.json, so any standard OIDC or JOSE library can validate tokens without Vercel-specific code. Sign a token inside a function: The private key never leaves Vercel KMS Verify a token anywhere with a standard JOSE library, using the issuer's public JWKS: The JWK set is used to verify the token Set up an issuer and grant a project access from the CLI: Requires Vercel CLI 59.1.0 or Later As a best practice, create a separate issuer per project and environment. Isolating issuers keeps each token audience distinct, scopes signing access to exactly one project and environment, and lets you rotate or revoke keys for one without affecting the others. To get started, read the docs or open Key Management in your team's dashboard. Vercel KMS is in beta and available on all plans. Features and behavior may change before general availability. Usage is subject to the Beta Agreement.",
-      "url": "https://vercel.com/changelog/sign-jwts-from-your-functions-without-managing-private-keys",
-      "category": "New Feature",
-      "category_matched": "general availability",
-      "is_new": false
-    },
-    {
-      "id": "babab2c82d8e9db9",
-      "company_id": "vercel",
-      "date": "2026-08-17",
-      "date_raw": "17 August",
-      "title": "Algolia joins the Vercel Marketplace",
-      "description": "Pro customers can now connect Origin repositories to Vercel. Once connected, pull requests on Origin will automatically generate Preview deployments on Vercel, and merging will trigger a Production deployment. You can connect Origin through Team settings, Project settings, or by clicking \"Continue with Origin\" when creating a new project. You can also connect Vercel to a repository from within Origin by adding Vercel in the repo's Apps tab. Vercel's integration is in public beta and Origin is in early beta. Origin repositories are subject to Vercel's existing private repository policy. Learn more about connecting Origin in the Git integration documentation. Eric Dodds",
-      "url": "https://vercel.com/changelog/deploy-cursor-origin-repositories-with-vercel-in-public-beta",
+      "id": "ec3113acb1efb534",
+      "company_id": "figma",
+      "date": "2026-08-21",
+      "date_raw": "2026-08-21T00:00:00.000Z",
+      "title": "Responsive spacing across design and CSS",
+      "description": "Auto layout's auto spacing now has two new options, “Around” and “Evenly”, alongside the existing default auto spacing behavior now called “Between”. These match spacing patterns CSS already supports including: → Between: even gaps between items, nothing at the edges. Same existing default functionality, renamed to match CSS terminology. → Around: even gaps between items, with half that gap at each edge. → Evenly: every gap is identical, including the edges.",
+      "url": "https://www.figma.com/release-notes/",
       "category": "Improvement",
       "category_matched": "(default fallback)",
       "is_new": false
     },
     {
-      "id": "346c3376c9a37d9c",
+      "id": "b6072f44a7306312",
+      "company_id": "linear",
+      "date": "2026-08-20",
+      "date_raw": "August 20, 2026",
+      "title": "Coding sessions: environments, browser use, and updated pricing",
+      "description": "<figure data-wide=\"false\"><div data-theme=\"dark\" class=\"_91f_Kq_root _91f_Kq_aspect-4:3 _91f_Kq_variant-inline\" style=\"--width:1920px;--height:1440px\" data-orbiter-media-player=\"\" tabindex=\"0\" aria-label=\"Media player\" role=\"region\" data-idle=\"false\" data-status=\"paused\"><div class=\"_91f_Kq_videoContainer\" style=\"aspect-ratio:1920/1440\"><div class=\"_91f_Kq_fallbackPoster\"><svg width=\"20%\" height=\"20%\" viewBox=\"0 0 100 100\" fill=\"rgba(255, 255, 255, 0.1)\" aria-label=\"Linear logo\" color=\"rgba(255, 255, 255, 0.1)\"><path d=\"M1.225 61.523c-.222-.949.908-1.546 1.597-.857l36.512 36.512c.69.69.092 1.82-.857 1.597-18.425-4.323-32.93-18.827-37.252-37.252M.002 46.889a1 1 0 0 0 .29.76L52.35 99.71c.201.2.478.307.76.29 2.37-.149 4.695-.46 6.963-.927.765-.157 1.03-1.096.478-1.648L2.576 39.448c-.552-.551-1.491-.286-1.648.479a50 50 0 0 0-.926 6.962M4.21 29.705a.99.99 0 0 0 .208 1.1l64.776 64.776a.99.99 0 0 0 1.1.208 50 50 0 0 0 5.185-2.684.98.98 0 0 0 .183-1.54L8.436 24.336a.98.98 0 0 0-1.541.183 50 50 0 0 0-2.684 5.185m8.448-11.631a.986.986 0 0 1-.045-1.354C21.78 6.46 35.111 0 49.952 0 77.592 0 100 22.407 100 50.048c0 14.84-6.46 28.172-16.72 37.338a.986.986 0 0 1-1.354-.045z\"></path></svg></div><video preload=\"metadata\" crossorigin=\"anonymous\" poster=\"https://webassets.linear.app/images/ornj730p/production/f7ae17745a2aae2e14f3cc80a4aaa72fe3633c44-1200x800.png?q=95&amp;auto=format&amp;dpr=2\" src=\"https://webassets.linear.app/files/ornj730p/production/3922f252288414570e31823dbfc947723a2e59a2.mp4\" width=\"1920\" height=\"1440\" loop=\"\" class=\"_91f_Kq_video\" style=\"aspect-ratio:1920/1440;cursor:var(--cursor-pointer, var(--pointer, pointer))\" aria-busy=\"false\"></video><div class=\"_91f_Kq_container\"><div class=\"_91f_Kq_overlay _91f_Kq_chrome\"></div><div class=\"_91f_Kq_controls _91f_Kq_chrome\"><button type=\"button\" tabindex=\"0\" id=\"base-ui-_R_1iv91nalqb6lqa_\" data-theme=\"dark\" aria-label=\"Play (keyboard shortcut k)\" aria-keyshortcuts=\"k\" class=\"hbnAuG_root S36ykG_root S36ykG_variant-glass S36ykG_size-small S36ykG_variant\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" role=\"img\" focusable=\"false\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" class=\"sx-1fwcy2r sx-13jp3wb sx-13wgh6h sx-31pjnn sx-m5nenu sx-1fwcy2r sx-13jp3wb sx-18202ia sx-ge2tmq\" style=\"--x---icon-default-color:#9c9da1\" fill=\"#9c9da1\"><path d=\"m5.604 2.41 7.23 4.502a1.375 1.375 0 0 1-.02 2.345L5.585 13.6a1.375 1.375 0 0 1-2.083-1.18V3.576A1.375 1.375 0 0 1 5.604 2.41Z\"></path></svg></button><div class=\"_91f_Kq_sound\"><button type=\"button\" tabindex=\"0\" data-sound=\"true\" id=\"base-ui-_R_6kv91nalqb6lqa_\" data-theme=\"dark\" aria-label=\"Mute (keyboard shortcut m)\" aria-keyshortcuts=\"m\" class=\"hbnAuG_root _91f_Kq_mute S36ykG_root S36ykG_variant-glass S36ykG_size-small S36ykG_variant\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" role=\"img\" focusable=\"false\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" class=\"sx-1fwcy2r sx-13jp3wb sx-13wgh6h sx-31pjnn sx-m5nenu sx-1fwcy2r sx-13jp3wb sx-18202ia sx-ge2tmq\" style=\"--x---icon-default-color:#9c9da1\" fill=\"#9c9da1\"><path fill=\"currentColor\" d=\"M6.756 2.145L3.2 5.43H1.8c-.442 0-.8.384-.8.857v3.426c0 .474.358.857.8.857h1.4l3.556 3.286c.532.38 1.244-.029 1.244-.713V2.858c0-.684-.712-1.092-1.244-.713z\"></path><path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M12.726 3.578a.625.625 0 01.883-.04 6.278 6.278 0 011.49 2.04c.346.765.526 1.589.526 2.422 0 .833-.18 1.657-.527 2.423a6.278 6.278 0 01-1.489 2.038.625.625 0 11-.843-.922 5.028 5.028 0 001.194-1.632A4.613 4.613 0 0014.375 8c0-.653-.14-1.3-.415-1.907a5.028 5.028 0 00-1.194-1.632.625.625 0 01-.04-.883zm-2.187 2a.625.625 0 01.883-.04c.347.319.626.699.818 1.122a3.236 3.236 0 010 2.68c-.192.423-.47.803-.818 1.121a.625.625 0 11-.844-.922 2.2 2.2 0 00.523-.715 1.981 1.981 0 000-1.648 2.2 2.2 0 00-.523-.715.625.625 0 01-.04-.883z\" clip-rule=\"evenodd\"></path></svg></button><div class=\"_91f_Kq_volumePositioner\"><div class=\"_91f_Kq_volumeTint\"></div><div tabindex=\"0\" role=\"slider\" aria-valuemin=\"0\" aria-valuenow=\"100\" aria-valuemax=\"100\" aria-valuetext=\"100% volume\" aria-label=\"Volume\" aria-orientation=\"vertical\" class=\"_91f_Kq_volumeControl Fzcv4W_moreHitArea\"><div class=\"_91f_Kq_trackMask\"><div class=\"_91f_Kq_range\" style=\"--media-player-range-start:0.00;--media-player-range-end:100.00\" data-type=\"volume\"></div></div><div class=\"_91f_Kq_volumeThumb\" style=\"--media-player-thumb-start:100.00\"></div></div></div></div><div class=\"ImRUSq_root ImRUSq_align-center\" style=\"gap:8px;flex-grow:1\"><span class=\"sc-KOGVz eIrnCr\"><time datetime=\"PT0S\" role=\"timer\"><span class=\"sx-c342km sx-1hyvwdk sx-jm9jq1 sx-kdpibf sx-b3r6kr sx-1717udv sx-10l6tqk sx-uxw1ft sx-1i1rx1s\">Elapsed</span>00:00</time></span><div tabindex=\"0\" role=\"slider\" aria-valuemin=\"0\" aria-valuenow=\"0\" aria-valuemax=\"1\" aria-valuetext=\"0 seconds of 0 seconds\" aria-label=\"Seek slider\" class=\"_91f_Kq_progress _91f_Kq_track Fzcv4W_moreHitArea\"><div class=\"_91f_Kq_trackMask\"><div class=\"_91f_Kq_range\" style=\"--media-player-range-start:0.00;--media-player-range-end:0.00\" data-type=\"buffered\"></div><div class=\"_91f_Kq_range\" style=\"--media-player-range-start:0.00;--media-player-range-end:0.00\" data-type=\"played\"></div></div><div class=\"_91f_Kq_previewLineThumb _91f_Kq_thumb\" style=\"--media-player-thumb-start:0\"></div><div class=\"_91f_Kq_timestampThumb _91f_Kq_thumb\" style=\"--media-player-thumb-start:0\"><span class=\"sc-KOGVz iOXgtG\"><span class=\"sc-KOGVz dYCPFa\"><span style=\"--media-player-preview:0\"><span class=\"sx-c342km sx-1hyvwdk sx-jm9jq1 sx-kdpibf sx-b3r6kr sx-1717udv sx-10l6tqk sx-uxw1ft sx-1i1rx1s\">Seek to:</span>00:00</span></span><span class=\"sc-KOGVz dEPHWI\">&nbsp;/&nbsp;<time datetime=\"PT0S\"><span class=\"sx-c342km sx-1hyvwdk sx-jm9jq1 sx-kdpibf sx-b3r6kr sx-1717udv sx-10l6tqk sx-uxw1ft sx-1i1rx1s\">Duration</span>00:00</time></span></span></div></div><span class=\"sc-KOGVz bfymNY\"><time datetime=\"PT0S\" role=\"timer\"><span class=\"sx-c342km sx-1hyvwdk sx-jm9jq1 sx-kdpibf sx-b3r6kr sx-1717udv sx-10l6tqk sx-uxw1ft sx-1i1rx1s\">Remaining</span><span aria-hidden=\"true\">−</span>00:00</time></span></div><select id=\"base-ui-_R_1ov91nalqb6lqa_\" data-theme=\"dark\" class=\"_91f_Kq_playbackRate _91f_Kq_glassContainer hCgVwa_reset-select\" aria-label=\"Change playback rate (keyboard shortcut > or <)\" aria-keyshortcuts=\"Shift+. Shift+,\"><option value=\"0.25\">0.25<!-- -->×</option><option value=\"0.5\">0.5<!-- -->×</option><option value=\"0.75\">0.75<!-- -->×</option><option value=\"1\" selected=\"\">1<!-- -->×</option><option value=\"1.25\">1.25<!-- -->×</option><option value=\"1.5\">1.5<!-- -->×</option><option value=\"1.75\">1.75<!-- -->×</option><option value=\"2\">2<!-- -->×</option></select><button type=\"button\" tabindex=\"0\" id=\"base-ui-_R_1uv91nalqb6lqa_\" data-theme=\"dark\" aria-label=\"Full screen (keyboard shortcut f)\" aria-keyshortcuts=\"f\" class=\"hbnAuG_root S36ykG_root S36ykG_variant-glass S36ykG_size-small S36ykG_variant\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" role=\"img\" focusable=\"false\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" class=\"sx-1fwcy2r sx-13jp3wb sx-13wgh6h sx-31pjnn sx-m5nenu sx-1fwcy2r sx-13jp3wb sx-18202ia sx-ge2tmq\" style=\"--x---icon-default-color:#9c9da1\" fill=\"#9c9da1\"><path d=\"M6.2168 8.72266C6.50798 8.42824 6.98279 8.4257 7.27734 8.7168C7.57154 9.00799 7.57423 9.48287 7.2832 9.77734L4.59863 12.5H6.2998C6.71402 12.5 7.0498 12.8358 7.0498 13.25C7.04964 13.6641 6.71392 14 6.2998 14H2.75C2.55116 14 2.36036 13.9208 2.21973 13.7803C2.07915 13.6397 2.00008 13.4488 2 13.25V9.75C2 9.33579 2.33579 9 2.75 9C3.16421 9 3.5 9.33579 3.5 9.75V11.4775L6.2168 8.72266Z\"></path><path d=\"M13.25 2C13.4488 2.00006 13.6397 2.07917 13.7803 2.21973C13.9208 2.36033 14 2.55119 14 2.75V6.25C14 6.66414 13.6641 6.99988 13.25 7C12.8358 7 12.5 6.66421 12.5 6.25V4.52246L9.7832 7.27734C9.49206 7.57173 9.01721 7.57419 8.72266 7.2832C8.42838 6.99201 8.42575 6.51716 8.7168 6.22266L11.4014 3.5H9.7002C9.28598 3.5 8.9502 3.16421 8.9502 2.75C8.95028 2.33586 9.28603 2 9.7002 2H13.25Z\"></path></svg></button></div></div></div></div></figure><p>Linear Agent can now set up, run, and test your code before returning its work. That means fewer handoffs and changes that are further along when they come back to you.</p><p>We’re also introducing lower, more transparent pricing, making AI credit usage easier to understand and control.</p><h2><span id=\"configurable-environments\" class=\"j8azeW_iconOnlyParent\"><strong>Configurable environments</strong><a href=\"#configurable-environments\" aria-label=\"Link to this section\" class=\"j8azeW_root I_mUeq_root I_mUeq_variant-none\" rel=\"noopener\"><span class=\"j8azeW_inline wRGcmq_root\">⁠<span class=\"j8azeW_positioner\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" role=\"img\" focusable=\"false\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" class=\"sx-1fwcy2r sx-13jp3wb sx-13wgh6h sx-31pjnn sx-m5nenu sx-1fwcy2r sx-13jp3wb sx-18202ia sx-ge2tmq j8azeW_icon\" style=\"--x---icon-default-color:var(--color-text-tertiary)\" fill=\"var(--color-text-tertiary)\"><path d=\"M9.30558 10.206C9.57224 10.4726 9.59447 10.8912 9.37225 11.1831L9.30558 11.2594L6.84751 13.7175C5.58692 14.9781 3.54311 14.9781 2.28252 13.7175C1.0654 12.5004 1.02344 10.5531 2.15661 9.28564L2.28252 9.15251L4.74059 6.69443C5.0315 6.40353 5.50315 6.40353 5.79405 6.69443C6.06071 6.9611 6.08294 7.37963 5.86072 7.67161L5.79405 7.74789L3.33598 10.206C2.6572 10.8847 2.6572 11.9853 3.33598 12.664C3.98082 13.3089 5.00628 13.3411 5.68918 12.7608L5.79405 12.664L8.25212 10.206C8.54303 9.91506 9.01468 9.91506 9.30558 10.206ZM9.82982 6.17019C10.1207 6.46109 10.1207 6.93274 9.82982 7.22365L7.34921 9.70427C7.0583 9.99518 6.58665 9.99518 6.29575 9.70427C6.00484 9.41337 6.00484 8.94172 6.29575 8.65081L8.77637 6.17019C9.06727 5.87928 9.53892 5.87928 9.82982 6.17019ZM13.7175 2.2825C14.9346 3.49962 14.9766 5.44688 13.8434 6.71436L13.7175 6.84749L11.2594 9.30557C10.9685 9.59647 10.4969 9.59647 10.206 9.30557C9.93931 9.03891 9.91709 8.62037 10.1393 8.32839L10.206 8.25211L12.664 5.79403C13.3428 5.11525 13.3428 4.01474 12.664 3.33596C12.0192 2.69112 10.9938 2.65888 10.3109 3.23923L10.206 3.33596L7.74791 5.79403C7.457 6.08494 6.98535 6.08494 6.69445 5.79403C6.42779 5.52737 6.40556 5.10883 6.62778 4.81686L6.69445 4.74057L9.15252 2.2825C10.4131 1.02191 12.4569 1.02191 13.7175 2.2825Z\"></path></svg></span></span></a></span></h2><p>Coding sessions now automatically adapt to each codebase’s configuration, with broader out-of-the-box support for Python, Ruby, Go, and more.</p><p>During a session, Linear detects and installs the toolchains and dependencies it needs to complete the task. Teams can go further by pinning runtime versions, adding setup scripts, and defining environment variables.</p><p>To get started, create an environment in <a href=\"https://linear.app/settings/ai/coding-sessions\" target=\"_blank\" rel=\"noopener noreferrer\">settings</a>. Visit the <a href=\"https://linear.app/docs/coding-sessions\" target=\"_blank\" rel=\"noopener noreferrer\">docs</a> for more details.</p><h2><span id=\"browser-testing\" class=\"j8azeW_iconOnlyParent\">Browser testing<a href=\"#browser-testing\" aria-label=\"Link to this section\" class=\"j8azeW_root I_mUeq_root I_mUeq_variant-none\" rel=\"noopener\"><span class=\"j8azeW_inline wRGcmq_root\">⁠<span class=\"j8azeW_positioner\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" role=\"img\" focusable=\"false\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" class=\"sx-1fwcy2r sx-13jp3wb sx-13wgh6h sx-31pjnn sx-m5nenu sx-1fwcy2r sx-13jp3wb sx-18202ia sx-ge2tmq j8azeW_icon\" style=\"--x---icon-default-color:var(--color-text-tertiary)\" fill=\"var(--color-text-tertiary)\"><path d=\"M9.30558 10.206C9.57224 10.4726 9.59447 10.8912 9.37225 11.1831L9.30558 11.2594L6.84751 13.7175C5.58692 14.9781 3.54311 14.9781 2.28252 13.7175C1.0654 12.5004 1.02344 10.5531 2.15661 9.28564L2.28252 9.15251L4.74059 6.69443C5.0315 6.40353 5.50315 6.40353 5.79405 6.69443C6.06071 6.9611 6.08294 7.37963 5.86072 7.67161L5.79405 7.74789L3.33598 10.206C2.6572 10.8847 2.6572 11.9853 3.33598 12.664C3.98082 13.3089 5.00628 13.3411 5.68918 12.7608L5.79405 12.664L8.25212 10.206C8.54303 9.91506 9.01468 9.91506 9.30558 10.206ZM9.82982 6.17019C10.1207 6.46109 10.1207 6.93274 9.82982 7.22365L7.34921 9.70427C7.0583 9.99518 6.58665 9.99518 6.29575 9.70427C6.00484 9.41337 6.00484 8.94172 6.29575 8.65081L8.77637 6.17019C9.06727 5.87928 9.53892 5.87928 9.82982 6.17019ZM13.7175 2.2825C14.9346 3.49962 14.9766 5.44688 13.8434 6.71436L13.7175 6.84749L11.2594 9.30557C10.9685 9.59647 10.4969 9.59647 10.206 9.30557C9.93931 9.03891 9.91709 8.62037 10.1393 8.32839L10.206 8.25211L12.664 5.79403C13.3428 5.11525 13.3428 4.01474 12.664 3.33596C12.0192 2.69112 10.9938 2.65888 10.3109 3.23923L10.206 3.33596L7.74791 5.79403C7.457 6.08494 6.98535 6.08494 6.69445 5.79403C6.42779 5.52737 6.40556 5.10883 6.62778 4.81686L6.69445 4.74057L9.15252 2.2825C10.4131 1.02191 12.4569 1.02191 13.7175 2.2825Z\"></path></svg></span></span></a></span></h2><p>Once the application is running, Linear Agent tests its work where users experience it: in the browser.</p><p>The agent opens the app, navigates through a flow, and verifies its implementation. It also captures before-and-after screenshots, making visual changes easier to review alongside the code.</p><p>Browser testing can catch broken interactions and visual regressions that code review alone might miss. If the agent finds a problem, it can make a fix, rerun the test, and return the work with that validation complete.</p><figure data-wide=\"false\"><div aria-label=\"Zoom image\" class=\"o2aWCW_wrapper\"><img src=\"https://webassets.linear.app/images/ornj730p/production/4949ed5cd70ac79c7cb914eb65373f5e494af720-3600x2160.png?q=95&amp;auto=format&amp;dpr=2\" alt=\"Screenshot of Linear UI\" width=\"3600\" height=\"2160\" loading=\"lazy\" decoding=\"async\" class=\"Sz_9La_root\" data-nimg=\"1\" style=\"border-radius:8px\" data-nosnippet=\"true\" data-loaded=\"false\"></div></figure><h2><span id=\"transparent-pricing\" class=\"j8azeW_iconOnlyParent\">Transparent pricing<a href=\"#transparent-pricing\" aria-label=\"Link to this section\" class=\"j8azeW_root I_mUeq_root I_mUeq_variant-none\" rel=\"noopener\"><span class=\"j8azeW_inline wRGcmq_root\">⁠<span class=\"j8azeW_positioner\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" role=\"img\" focusable=\"false\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" class=\"sx-1fwcy2r sx-13jp3wb sx-13wgh6h sx-31pjnn sx-m5nenu sx-1fwcy2r sx-13jp3wb sx-18202ia sx-ge2tmq j8azeW_icon\" style=\"--x---icon-default-color:var(--color-text-tertiary)\" fill=\"var(--color-text-tertiary)\"><path d=\"M9.30558 10.206C9.57224 10.4726 9.59447 10.8912 9.37225 11.1831L9.30558 11.2594L6.84751 13.7175C5.58692 14.9781 3.54311 14.9781 2.28252 13.7175C1.0654 12.5004 1.02344 10.5531 2.15661 9.28564L2.28252 9.15251L4.74059 6.69443C5.0315 6.40353 5.50315 6.40353 5.79405 6.69443C6.06071 6.9611 6.08294 7.37963 5.86072 7.67161L5.79405 7.74789L3.33598 10.206C2.6572 10.8847 2.6572 11.9853 3.33598 12.664C3.98082 13.3089 5.00628 13.3411 5.68918 12.7608L5.79405 12.664L8.25212 10.206C8.54303 9.91506 9.01468 9.91506 9.30558 10.206ZM9.82982 6.17019C10.1207 6.46109 10.1207 6.93274 9.82982 7.22365L7.34921 9.70427C7.0583 9.99518 6.58665 9.99518 6.29575 9.70427C6.00484 9.41337 6.00484 8.94172 6.29575 8.65081L8.77637 6.17019C9.06727 5.87928 9.53892 5.87928 9.82982 6.17019ZM13.7175 2.2825C14.9346 3.49962 14.9766 5.44688 13.8434 6.71436L13.7175 6.84749L11.2594 9.30557C10.9685 9.59647 10.4969 9.59647 10.206 9.30557C9.93931 9.03891 9.91709 8.62037 10.1393 8.32839L10.206 8.25211L12.664 5.79403C13.3428 5.11525 13.3428 4.01474 12.664 3.33596C12.0192 2.69112 10.9938 2.65888 10.3109 3.23923L10.206 3.33596L7.74791 5.79403C7.457 6.08494 6.98535 6.08494 6.69445 5.79403C6.42779 5.52737 6.40556 5.10883 6.62778 4.81686L6.69445 4.74057L9.15252 2.2825C10.4131 1.02191 12.4569 1.02191 13.7175 2.2825Z\"></path></svg></span></span></a></span></h2><p>As coding sessions take on more work, costs need to be easy to understand and easy to control.</p><p>Starting today, coding sessions use a lower-cost pricing model with two components:</p><ul><li><strong>Model usage:</strong> Tokens are charged at the provider’s published rates, with no markup</li><li><strong>Sandbox runtime:</strong> Charged at $0.25 per 20-minute block</li></ul><p>Together, model usage and runtime determine the AI credit cost of a session. The usage dashboard shows the breakdown, along with token usage and cost by model.</p><p>Admins can also set workspace-wide and per-user spend limits that reset daily, weekly, or monthly. When a limit is reached, additional AI credit usage is paused until the limit resets or an admin increases it.</p><p>Learn more about AI credits in the <a href=\"https://linear.app/docs/ai-credits\" target=\"_blank\" rel=\"noopener noreferrer\">docs</a>.</p><div><div data-state=\"closed\" class=\"lAb7VG_root lAb7VG_variant-default\" id=\"collapsible-ea397b02-c5b8-49b2-85ad-25ac48ab77dd\"><div class=\"lAb7VG_header\"><button type=\"button\" aria-controls=\"radix-_R_1knalqb6lqa_\" aria-expanded=\"false\" data-state=\"closed\" class=\"lAb7VG_trigger hCgVwa_reset-button\"><span class=\"lAb7VG_chevron\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" role=\"img\" focusable=\"false\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" class=\"sx-1fwcy2r sx-13jp3wb sx-13wgh6h sx-31pjnn sx-m5nenu sx-1fwcy2r sx-13jp3wb sx-18202ia sx-ge2tmq\" style=\"--x---icon-default-color:currentColor\" fill=\"currentColor\"><path d=\"M5.46967 11.4697C5.17678 11.7626 5.17678 12.2374 5.46967 12.5303C5.76256 12.8232 6.23744 12.8232 6.53033 12.5303L10.5303 8.53033C10.8207 8.23999 10.8236 7.77014 10.5368 7.47624L6.63419 3.47624C6.34492 3.17976 5.87009 3.17391 5.57361 3.46318C5.27713 3.75244 5.27128 4.22728 5.56054 4.52376L8.94583 7.99351L5.46967 11.4697Z\"></path></svg></span>Fixes</button></div><div data-state=\"closed\" id=\"radix-_R_1knalqb6lqa_\" class=\"lAb7VG_content\" tabindex=\"-1\"><div style=\"height:0px\"><div class=\"lAb7VG_contentOpacity lAb7VG_contentOpacity-default\" style=\"opacity:0\"><div class=\"VAt0ja_prose\"><ul><li><div class=\"_5p4vjG_root\" style=\"--color:#4cb782\">Agents</div> Fixed an issue where Linear couldn’t find or assign a future cycle when referenced by its number (e.g. “Cycle 13”) in Slack and comments</li><li><div class=\"_5p4vjG_root\" style=\"--color:#f7c8c1\">Android</div> Fixed read AI conversations appearing bold in the conversation picker</li><li><div class=\"_5p4vjG_root\" style=\"--color:#f2c94c\">Desktop</div> Fixed search and create issue buttons in the sidebar not responding to clicks at narrow window sizes</li><li><div class=\"_5p4vjG_root\" style=\"--color:#26b5ce\">Diffs</div> Fixed merge queue duration tooltips appearing stuck</li><li><div class=\"_5p4vjG_root\" style=\"--color:#26b5ce\">Diffs</div> Fixed guide sections with a lot of files in them not being scrollable</li><li><div class=\"_5p4vjG_root\" style=\"--color:#26b5ce\">Diffs</div> Fixed Linear guest users with a connected GitHub account being able to edit Diff title and description if they have write access to that PR on GitHub</li><li><div class=\"_5p4vjG_root\" style=\"--color:#26b5ce\">Diffs</div> Removed hover underlines from GitHub code embed header links, kept their link cursors when focused, and added external-link indicators to file names</li><li><div class=\"_5p4vjG_root\" style=\"--color:#26b5ce\">Diffs</div> Fixed repeated review cache errors when IndexedDB is unavailable</li></ul></div></div></div></div></div><div data-state=\"closed\" class=\"lAb7VG_root lAb7VG_variant-default\" id=\"collapsible-fe0d6a4f-de14-4cdb-ba4b-52880c382940\"><div class=\"lAb7VG_header\"><button type=\"button\" aria-controls=\"radix-_R_2knalqb6lqa_\" aria-expanded=\"false\" data-state=\"closed\" class=\"lAb7VG_trigger hCgVwa_reset-button\"><span class=\"lAb7VG_chevron\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" role=\"img\" focusable=\"false\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" class=\"sx-1fwcy2r sx-13jp3wb sx-13wgh6h sx-31pjnn sx-m5nenu sx-1fwcy2r sx-13jp3wb sx-18202ia sx-ge2tmq\" style=\"--x---icon-default-color:currentColor\" fill=\"currentColor\"><path d=\"M5.46967 11.4697C5.17678 11.7626 5.17678 12.2374 5.46967 12.5303C5.76256 12.8232 6.23744 12.8232 6.53033 12.5303L10.5303 8.53033C10.8207 8.23999 10.8236 7.77014 10.5368 7.47624L6.63419 3.47624C6.34492 3.17976 5.87009 3.17391 5.57361 3.46318C5.27713 3.75244 5.27128 4.22728 5.56054 4.52376L8.94583 7.99351L5.46967 11.4697Z\"></path></svg></span>Improvements</button></div><div data-state=\"closed\" id=\"radix-_R_2knalqb6lqa_\" class=\"lAb7VG_content\" tabindex=\"-1\"><div style=\"height:0px\"><div class=\"lAb7VG_contentOpacity lAb7VG_contentOpacity-default\" style=\"opacity:0\"><div class=\"VAt0ja_prose\"><ul><li><div class=\"_5p4vjG_root\" style=\"--color:#bec2c8\">Asks</div> Added a per-channel Asks setting that posts a message mentioning the new assignee in the synced Slack thread when an Ask is assigned</li><li><div class=\"_5p4vjG_root\" style=\"--color:#f2c94c\">Authentication</div> Improved pending SAML domain verification from 24 hours to seven days</li><li><div class=\"_5p4vjG_root\" style=\"--color:#26b5ce\">Diffs</div> Improved meaningful change count on PR tooltips as well</li><li><div class=\"_5p4vjG_root\" style=\"--color:#95a2b3\">IOS</div> Improved error messages for unsupported media formats</li><li><div class=\"_5p4vjG_root\" style=\"--color:#95a2b3\">Issues</div> Added the full issue copy menu to the issue header URL button</li><li><div class=\"_5p4vjG_root\" style=\"--color:#f7c8c1\">Team Home</div> Initiative documents pinned to a team’s overview now also appear in the team’s documents tab</li><li><div class=\"_5p4vjG_root\" style=\"--color:#95a2b3\">Views</div> Added ability to subscribe to events in project views and receive notifications in Inbox or Slack</li></ul></div></div></div></div></div><div data-state=\"closed\" class=\"lAb7VG_root lAb7VG_variant-default\" id=\"collapsible-356ca2a4-90b7-44f0-9915-d676e28759f2\"><div class=\"lAb7VG_header\"><button type=\"button\" aria-controls=\"radix-_R_3knalqb6lqa_\" aria-expanded=\"false\" data-state=\"closed\" class=\"lAb7VG_trigger hCgVwa_reset-button\"><span class=\"lAb7VG_chevron\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" role=\"img\" focusable=\"false\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" class=\"sx-1fwcy2r sx-13jp3wb sx-13wgh6h sx-31pjnn sx-m5nenu sx-1fwcy2r sx-13jp3wb sx-18202ia sx-ge2tmq\" style=\"--x---icon-default-color:currentColor\" fill=\"currentColor\"><path d=\"M5.46967 11.4697C5.17678 11.7626 5.17678 12.2374 5.46967 12.5303C5.76256 12.8232 6.23744 12.8232 6.53033 12.5303L10.5303 8.53033C10.8207 8.23999 10.8236 7.77014 10.5368 7.47624L6.63419 3.47624C6.34492 3.17976 5.87009 3.17391 5.57361 3.46318C5.27713 3.75244 5.27128 4.22728 5.56054 4.52376L8.94583 7.99351L5.46967 11.4697Z\"></path></svg></span>Keyboard shortcuts</button></div><div data-state=\"closed\" id=\"radix-_R_3knalqb6lqa_\" class=\"lAb7VG_content\" tabindex=\"-1\"><div style=\"height:0px\"><div class=\"lAb7VG_contentOpacity lAb7VG_contentOpacity-default\" style=\"opacity:0\"><div class=\"VAt0ja_prose\"><ul><li><div class=\"_5p4vjG_root\" style=\"--color:#95a2b3\">Issues</div> <!-- -->Open a GitHub-synced issue in GitHub with <kbd>O</kbd><kbd>G</kbd></li><li><div class=\"_5p4vjG_root\" style=\"--color:#95a2b3\">Issues</div> <!-- -->Fixed <kbd>Cmd/Ctrl</kbd><kbd>Up/Down</kbd> scrolling to the top or bottom of an issue after editing its title or description</li></ul></div></div></div></div></div></div>",
+      "url": "https://linear.app/changelog/2026-08-20-coding-environments",
+      "category": "Bug Fix",
+      "category_matched": "fix",
+      "is_new": false
+    },
+    {
+      "id": "b3243838379b63f8",
+      "company_id": "notion",
+      "date": "2026-08-19",
+      "date_raw": "2026-08-19",
+      "title": "Your Developer Portal, now in the sidebar",
+      "description": "Manage your Workers, connections, and personal access tokens from the new Developer section of your Notion workspace. See an overview of deployed Workers and logs behind every run. Plus, the new developer bar makes it easy for anyone building with the API to find IDs for the page, database, block, workspace, or user. Copy any one of them, or the full API object, in one click.",
+      "url": "https://www.notion.com/releases/2026-08-14",
+      "category": "Improvement",
+      "category_matched": "(default fallback)",
+      "is_new": false
+    },
+    {
+      "id": "b7c73a42bdf5086d",
+      "company_id": "figma",
+      "date": "2026-08-17",
+      "date_raw": "2026-08-17T00:00:00.000Z",
+      "title": "Recommend resources you want users to discover and use",
+      "description": "Admins can now choose which resources (skills, templates, libraries, and Make kits) are recommended to your organization or workspace, so your users work with the right tools from the start. Recommended resources display a checkmark and a tooltip noting \"Recommended by [organization or workspace admin],\" helping users identify the right resources without guessing.",
+      "url": "https://www.figma.com/release-notes/",
+      "category": "Improvement",
+      "category_matched": "(default fallback)",
+      "is_new": false
+    },
+    {
+      "id": "65349bd1fe684f77",
       "company_id": "notion",
       "date": "2026-08-14",
-      "date_raw": "August 14, 2026",
+      "date_raw": "2026-08-14",
       "title": "Model selection, simplified",
       "description": "No more guessing which model to use. The model picker now leads with a shortlist of models made for your hardest tasks, and every model has a scorecard to compare speed, intelligence, and cost. Pin your favorites for easy access and dial up the effort when you need a more thorough answer.",
       "url": "https://www.notion.com/releases/2026-08-14",
@@ -88,15 +112,15 @@ window.DASHBOARD_DATA = {
       "is_new": false
     },
     {
-      "id": "c9dc9d3b6c890d57",
-      "company_id": "vercel",
+      "id": "d4daa209ae90d62f",
+      "company_id": "figma",
       "date": "2026-08-14",
-      "date_raw": "14 August",
-      "title": "Algolia joins the Vercel Marketplace",
-      "description": "Vercel CDN now supports Encrypted Client Hello (ECH) for domains managed by Vercel DNS. ECH encrypts the Server Name Indication (SNI) in the TLS handshake, the last part of an HTTPS connection that revealed which hostname a client was connecting to. With ECH, network observers see a connection to Vercel's shared ECH hostname, vercel-ech.com. ECH is managed at the platform level and automatically enabled selectively where supported, starting in the US for a limited number of TLDs, and expanding to more TLDs and regions over time. Recent versions of Chrome, Edge, and Firefox support Encrypted Client Hello. Learn more about ECH and how Vercel CDN protects your application in the CDN encryption documentation.",
-      "url": "https://vercel.com/changelog/encrypted-client-hello-now-supported-on-vercel-cdn",
-      "category": "New Feature",
-      "category_matched": "now supports",
+      "date_raw": "2026-08-14T00:00:00.000Z",
+      "title": "Get responsive text across screens with text wrap",
+      "description": "Text wrap makes your text responsive with two new options: Balance and Pretty. Set either on a text layer, a text style, or an individual paragraph in text settings. → Balance : distributes text evenly across lines. → Pretty: avoids a single word stranded alone on the last line.",
+      "url": "https://www.figma.com/release-notes/",
+      "category": "Improvement",
+      "category_matched": "(default fallback)",
       "is_new": false
     },
     {
@@ -109,183 +133,99 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2026-08-13-team-initiatives",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "64fcb826545449d1",
-      "company_id": "vercel",
+      "id": "025b86b3a5a3be15",
+      "company_id": "figma",
       "date": "2026-08-13",
-      "date_raw": "13 August",
-      "title": "Algolia joins the Vercel Marketplace",
-      "description": "The AI SDK harness layer lets you run established coding-agent runtimes through one unified interface, so you can switch runtimes without changing your application code. Today we are adding Grok Build, which runs through the same HarnessAgent interface as every other supported harness. @ai-sdk/harness-grok-build is the official harness adapter for Grok Build, built on top of the ACP harness adapter (@ai-sdk/harness-acp). Basic example for using Grok Build with HarnessAgent Read the Grok Build harness documentation to get started. The full supported list of harnesses is now: Claude Code, Codex, Deep Agents, Grok Build, OpenCode, Pi, with more coming soon.",
-      "url": "https://vercel.com/changelog/grok-build-harness-adapter",
-      "category": "Improvement",
-      "category_matched": "(default fallback)",
+      "date_raw": "2026-08-13T00:00:00.000Z",
+      "title": "Try skills from the Community and make your own with the Figma agent",
+      "description": "We've added more ways to discover, create, and share skills for the Figma agent. What's new: Agent skills in the Figma Community : Browse through 50+ skills for design workflows—from research and design systems to handoff—in the AI skills library. Add skills to your agent to try them for yourself, or copy and paste markdown files to your agent of choice. Create skills with the agent : Ask the Figma agent to create a skill based on context in a file to package up repeatable workflows. The newly created skill can be invoked with a / in the Figma agent. Publish skills to the Figma Community : Add your skill to the AI skills library on the Figma Community for anyone to try or remix it for their workflows. Read more about authoring your own skills and discover some of our favorite ones published on the Figma Community .",
+      "url": "https://www.figma.com/release-notes/",
+      "category": "New Feature",
+      "category_matched": "new:",
       "is_new": false
     },
     {
-      "id": "fe2148e97bd174ce",
-      "company_id": "vercel",
+      "id": "040e582cd6d7a445",
+      "company_id": "supabase",
       "date": "2026-08-12",
-      "date_raw": "12 August",
-      "title": "Algolia joins the Vercel Marketplace",
-      "description": "We recently announced that new Pro teams are eligible to claim a free domain for their first year. We are now extending this offer to all Pro teams. Existing Pro teams can now also claim a free domain for one year. The offer covers one eligible domain per team across six TLDs: .online, .site, .space, .store, .tech, and .website. After the first year, your domain will renew automatically at the regular price shown at checkout when you claim it. Claim yours at vercel.com/domains, and see the free domain FAQ for full terms.",
-      "url": "https://vercel.com/changelog/free-domain-for-one-year-now-for-all-pro-teams",
-      "category": "Improvement",
-      "category_matched": "(default fallback)",
+      "date_raw": "Aug 12, 2026",
+      "title": "Fixed daily backups occasionally skipped due to a scheduling timeout",
+      "description": "The job that schedules daily backups checks which projects are due on a strict time budget. Under database replica lag, that check could exceed its budget, and with no retry in place the whole 10-minute scheduling window was silently dropped fleet-wide — any project due in that window missed its backup for the day. Backup scheduling now retries on failure, anchored to its original scheduled window so a retry can't skip or re-scan the wrong projects, reads eligibility from the primary database instead of a replica to avoid the lag that triggered the timeout, and no longer lets a project in an unroutable region crash the whole scheduling run. A companion fix (supabase/platform#36499) addresses the underlying slow query.",
+      "url": "https://supabase.com/changelog/bulk-prepare-retry-on-transient-failure",
+      "category": "Bug Fix",
+      "category_matched": "fix",
       "is_new": false
     },
     {
-      "id": "ac24c83717ef0ed3",
-      "company_id": "vercel",
+      "id": "83dfc2bc51de2ee5",
+      "company_id": "figma",
       "date": "2026-08-11",
-      "date_raw": "11 August",
-      "title": "Algolia joins the Vercel Marketplace",
-      "description": "LaunchDarkly is now available on the Vercel Marketplace, allowing you to quickly get started with feature flags without additional setup. You can: Sync flags into Global Config and evaluate them locally Target releases by user, attribute, or segment Run experiments with metrics, and roll back with a kill switch View and override flags from the Vercel Toolbar with the Flags Explorer To get started, run vercel install launchdarkly, add the @flags-sdk/launchdarkly adapter, and declare a flag with the Flags SDK: Feature flag declared with the LaunchDarkly adapter Using a coding agent? Hand it this prompt: Set up LaunchDarkly feature flags in this project using Vercel's Flags SDK. Reference: https://flags-sdk.dev/providers/launchdarkly The project connects to LaunchDarkly through the Vercel Marketplace integration. The adapter reads LAUNCHDARKLY_CLIENT_SIDE_ID, LAUNCHDARKLY_PROJECT_SLUG, and EXPERIMENTATION_CONFIG from the environment. Run vercel env pull to fetch them locally, and set any that are missing using values from the LaunchDarkly dashboard. Install @flags-sdk/launchdarkly. Declare each flag in flags.ts using flag() from flags/next with adapter: ldAdapter.variation(), and an identify function that builds the LDContext from cookies or headers without making network calls. Flag keys must match flags that exist in LaunchDarkly. Evaluate flags server-side by awaiting them in a Server Component or route handler, and gate the new feature behind one. Add LaunchDarkly from the Vercel Marketplace, or read the adapter docs.",
-      "url": "https://vercel.com/changelog/launchdarkly-is-now-available-on-the-vercel-marketplace",
-      "category": "New Feature",
-      "category_matched": "now available",
-      "is_new": false
-    },
-    {
-      "id": "5b92f31d63c0e6f1",
-      "company_id": "vercel",
-      "date": "2026-08-10",
-      "date_raw": "10 August",
-      "title": "Algolia joins the Vercel Marketplace",
-      "description": "deepsec, the open-source security review harness from Vercel, now lets you set up a repository and run its first security review with a single command. Initializing deepsec from the repository root The init command now automates the standard setup process: creates the isolated .deepsec/ workspace, the only thing added to your repository, and installs its dependencies configures model access, through Vercel AI Gateway or your own provider keys generates a description of the codebase and its attack surface that every later review depends on runs a pattern scan, generating extra scan patterns where the built-in set leaves coverage gaps starts the AI review of the flagged files Setup is checkpointed after each step. If a run stops, whether from closing the process, a failed step, or a hit cost or duration limit, re-running init resumes from the last completed step. Run npx deepsec init to start your first scan, or read the docs to learn more.",
-      "url": "https://vercel.com/changelog/simplified-onboarding-for-deepsec",
+      "date_raw": "2026-08-11T00:00:00.000Z",
+      "title": "Figma MCP: Run Weave tools, right from your favorite agent.",
+      "description": "Starting today, you can run your Figma Weave tools from clients like ChatGPT, Claude, or Cursor using the Figma MCP server. Describe what you need and the agent finds the tool, runs it, and returns the result in your conversation. This helps you: Stay in the flow by running Weave tools without switching apps. Keep your context, including prompts, images, and brand guidelines. Chat with your agent as results return directly to your conversation. For example, if you’ve built a Brand mockup tool that turns product images into a mockup, just ask your agent: “Run my Brand mockup tool in Figma Weave with these images.” Your agent can find the tool, run it, track its progress, and return the result. You can learn more about Weave tools via Figma MCP server in our article or watch our tutorial . For the full list of supported clients, see the Figma MCP catalog . Coming next: Build new workflows in Figma Weave without leaving your agent.",
+      "url": "https://www.figma.com/release-notes/",
       "category": "Improvement",
       "category_matched": "(default fallback)",
       "is_new": false
     },
     {
-      "id": "3020546ea5bb1059",
-      "company_id": "vercel",
-      "date": "2026-08-08",
-      "date_raw": "8 August",
-      "title": "Algolia joins the Vercel Marketplace",
-      "description": "Grok Imagine Image 2.0 Preview from xAI is now available on AI Gateway. The model follows detailed instructions closely and plans typography and layout together, so dense, multi-part visuals like infographics, posters, and title screens hold their structure and small text stays legible. Grok Imagine Image 2.0 Preview also supports image editing, keeping subjects and details consistent across repeated generations. Try the model out now in imagine.vercel.sh, running on AI Gateway. To use Grok Imagine Image 2.0 Preview, set model to xai/grok-imagine-image-2.0-preview and call generateImage from the AI SDK. Set resolution to 1k or 2k under providerOptions.xai to pick an output tier, and n for more than one image per call. For image editing, pass an image in prompt.images alongside the instruction, and the model changes what you asked for and leaves the rest: To view all image models supported on AI Gateway, see the full list here.",
-      "url": "https://vercel.com/changelog/grok-imagine-image-2-0-preview-now-available-on-vercel-ai-gateway",
-      "category": "New Feature",
-      "category_matched": "now available",
-      "is_new": false
-    },
-    {
-      "id": "bb8859ef1e3d262c",
+      "id": "bba753f1d2de584f",
       "company_id": "notion",
       "date": "2026-08-07",
-      "date_raw": "August 7, 2026",
+      "date_raw": "2026-08-07",
       "title": "Share context with Custom Agents from the Share menu",
-      "description": "See a doc or database your agent would find useful? Now you can share it directly from the Share menu. No need to click over to the agent’s settings. Learn more about Custom Agent sharing and permissions →",
-      "url": "https://www.notion.com/releases/2026-08-07",
+      "description": "See a doc or database your agent would find useful? Now you can share it directly from the Share menu. No need to click over to the agent’s settings.",
+      "url": "https://www.notion.com/releases/2026-08-14",
       "category": "New Feature",
       "category_matched": "now you can",
       "is_new": false
     },
     {
-      "id": "3d01904aac44c286",
-      "company_id": "vercel",
-      "date": "2026-08-07",
-      "date_raw": "7 August",
-      "title": "Algolia joins the Vercel Marketplace",
-      "description": "Hermes Agent can now use Vercel AI Gateway as its inference layer and run its agent commands in an isolated Vercel Sandbox microVM. Access 200+ models through AI Gateway at no markup on tokens, and every request appears in your AI Gateway dashboard with the rest of your usage and spend. Install Hermes, then pick Vercel AI Gateway in the setup wizard: The picker pulls live model availability and current pricing from AI Gateway. For the full walkthrough, see Configuring Hermes. The Vercel Sandbox backend is opt-in. Commands run locally until you set terminal.backend to vercel_sandbox; with it enabled, agent commands run in a cloud microVM with a workspace root of /vercel/sandbox instead of on your machine. The backend supports node24 (default), node22, and python3.13 runtimes. For local development, use VERCEL_OIDC_TOKEN. Run vercel link and vercel env pull to get a development token. To get started, read the Hermes documentation and the Vercel Sandbox documentation, or browse AI Gateway models.",
-      "url": "https://vercel.com/changelog/vercel-ai-gateway-and-vercel-sandbox-now-available-on-hermes-agent",
-      "category": "Improvement",
-      "category_matched": "(default fallback)",
-      "is_new": false
-    },
-    {
-      "id": "87c032a067401c3d",
-      "company_id": "vercel",
-      "date": "2026-08-06",
-      "date_raw": "6 August",
-      "title": "Algolia joins the Vercel Marketplace",
-      "description": "You can build human-in-the-loop approvals with Chat SDK through the new chat/workflow subpath. One requestApproval call posts a card with Approve and Deny buttons and suspends a Workflow SDK workflow until someone decides. The wait can last seconds or days and survives deploys and restarts. You don't need an approvals table, an onAction handler, or a polling loop: Send a card to request approval for a deployment Start the workflow from any handler, and Thread instances serialize across the workflow boundary automatically. The card handles the rest: Scoped approvers: Pass approvers to restrict who can decide. Clicks from anyone else post a notice, and the workflow keeps waiting. Verified decisions: Chat SDK checks the platform's signature on every click, so the user.id on the result is the person who decided. Audit trail: Once a decision lands or the timeout elapses, the card is edited in place with an outcome line, preventing stale clicks. Get started by reading the approvals documentation.",
-      "url": "https://vercel.com/changelog/chat-sdk-durable-approvals",
-      "category": "Improvement",
-      "category_matched": "(default fallback)",
-      "is_new": false
-    },
-    {
-      "id": "21ae2b09188906ef",
-      "company_id": "vercel",
+      "id": "ddc407d62d30570c",
+      "company_id": "figma",
       "date": "2026-08-05",
-      "date_raw": "5 August",
-      "title": "Algolia joins the Vercel Marketplace",
-      "description": "You can now measure the time between any two steps in the trace viewer for Vercel Workflows and the Workflow SDK. Select a step, hold Option on macOS or Alt on Windows and Linux, then hover another step to see a measurement line between them: Between sequential steps, the line measures from the end of the earlier step to the start of the later step. Between overlapping or nested steps, it measures the difference between their start times. With no step selected, hold the modifier to see the gaps across the timeline, now drawn with the same measurement line. This can be useful for spotting delayed starts and queue waits when a run takes longer than its steps account for. To get started, open a workflow run from the Workflows tab in Vercel Observability, or locally with npx workflow@beta web.",
-      "url": "https://vercel.com/changelog/measure-time-between-steps-in-vercel-workflows",
-      "category": "New Feature",
-      "category_matched": "you can now",
-      "is_new": false
-    },
-    {
-      "id": "9ab2e76361b398bd",
-      "company_id": "vercel",
-      "date": "2026-08-04",
-      "date_raw": "4 August",
-      "title": "Algolia joins the Vercel Marketplace",
-      "description": "Deploys are now up to 33% faster for apps using Incremental Static Regeneration (ISR). The more prerendered pages you have, the more you're likely to save. ISR combines the speed of static generation with the flexibility of dynamic rendering, letting sites update content without full rebuilds. Every ISR page has routing metadata that ships alongside it. Previously, when that metadata grew too large, it split into a separate upload, adding work to every deploy. Now it always ships in a single upload. The same holds for other prerendered pages, including Partial Prerendering. This applies automatically to every deploy, with no configuration needed. Learn more about builds in the documentation.",
-      "url": "https://vercel.com/changelog/deploys-are-now-up-to-33-faster-for-apps-with-many-isr-pages",
-      "category": "Improvement",
-      "category_matched": "faster",
-      "is_new": false
-    },
-    {
-      "id": "748334d3981b874c",
-      "company_id": "vercel",
-      "date": "2026-08-03",
-      "date_raw": "3 August",
-      "title": "Algolia joins the Vercel Marketplace",
-      "description": "Vercel WAF for Blob is now generally available and supported for production use on all plans. If you protected a store during the beta, nothing has changed: your rules and setup carry over exactly as they are. Vercel WAF protects a Blob store with custom rules, the same kind you use to guard your deployments. Rules that match on properties like IP address, country, and path can deny, challenge, or rate limit requests to your stored objects. This requires no changes to your code, your blob URLs, or how you use @vercel/blob. Rules are evaluated at Vercel's edge, so a denied request is turned away before any data transfer occurs. Unwanted traffic to AI-generated media, user uploads, or paid downloads never reaches your store and never generates a bill. To enable protection, open your Blob store's Settings tab, and in the Firewall section select Protect your store, then Enable firewall. This connects the store to a dedicated team-wide project where your Blob firewall rules live, shared by every store you protect. Read the Blob security documentation to protect a store. Kevin Sundstrom",
-      "url": "https://vercel.com/changelog/vercel-waf-for-blob-is-now-generally-available",
+      "date_raw": "2026-08-05T00:00:00.000Z",
+      "title": "AI credit user limits and credit requests",
+      "description": "Admins now have more control over how AI credits are used in their teams and organizations. Admins can set a \"Custom credit limit\" for individual users to control how many AI credits any one person can use. When users hit the limit, they can send a request to their admin to raise their limit.",
+      "url": "https://www.figma.com/release-notes/",
       "category": "Improvement",
       "category_matched": "(default fallback)",
       "is_new": false
     },
     {
-      "id": "1290c5b314150b16",
-      "company_id": "vercel",
-      "date": "2026-08-02",
-      "date_raw": "2 August",
-      "title": "Algolia joins the Vercel Marketplace",
-      "description": "Qwen 3.8 Max is now available on AI Gateway. Qwen 3.8 Max handles text-only and vision-language work in one model, with 2.4 trillion parameters and a context window of up to 1 million tokens. The model is suited for software engineering and office productivity, along with visual work like turning screenshots or design files into working pages, captioning video, and answering questions grounded in an image. To use Qwen 3.8 Max, set model to alibaba/qwen3.8-max. Try Qwen 3.8 Max in the model playground. To use it in a coding agent, run vercel ai-gateway coding-agents setup to connect Claude Code, Codex, OpenCode, or Pi, then select alibaba/qwen3.8-max inside the agent. AI Gateway provides a unified API for calling models, tracking usage and cost, and configuring retries, failover, and performance optimizations for higher-than-provider uptime. It includes built-in custom reporting, Zero Data Retention support, budgets for API keys, routing rules, and more. AI Gateway reflects provider pricing with no markup and does not charge a platform fee on inference, including on Bring Your Own Key (BYOK) requests. AI Gateway: Track top AI models by usage The AI Gateway model leaderboard tracks the most popular models over time, ranking them by the total volume of tokens processed across all Gateway traffic. View the leaderboard",
-      "url": "https://vercel.com/changelog/qwen-3-8-max-now-available-on-vercel-ai-gateway",
-      "category": "New Feature",
-      "category_matched": "now available",
+      "id": "db34e5bd64af8128",
+      "company_id": "figma",
+      "date": "2026-08-03",
+      "date_raw": "2026-08-03T00:00:00.000Z",
+      "title": "Get organized with nested folders",
+      "description": "Organize files the way your team actually works with nested folders. Folders replace Projects and can be nested and colorized to add structure that can flex as your work grows. Projects are now folders. All files in Teams now live in folders. All previous references to Projects in the UI have been renamed to Folders. Folder nesting and colors. Nest folders up to 10 layers deep and assign folders colors to create hierarchy. Simpler sharing. Nested folders inherit access from the folder above it, or you can limit access to specific people. Folders are rolling out over the coming weeks to all users on all plans. Learn more in the help center . From treating code as a proposal to turning handoffs into conversations, read the story of how nested folders got built on the Figma blog .",
+      "url": "https://www.figma.com/release-notes/",
+      "category": "Improvement",
+      "category_matched": "(default fallback)",
       "is_new": false
     },
     {
-      "id": "41331d81723e53e3",
+      "id": "1835e7326e52951c",
       "company_id": "notion",
       "date": "2026-07-31",
-      "date_raw": "July 31, 2026",
+      "date_raw": "2026-07-31",
       "title": "AI Meeting Notes can now trigger Custom Agents",
-      "description": "Custom Agents can now run right after an AI Meeting Note is finished. No more need to manually update status trackers, post recaps to the project channel, or file tickets by hand. Here’s a few of our favorite post-meeting workflows: Update your project tracker with the latest status Post a recap to Slack or email with decisions and next steps Turn feedback into tickets for your engineering team To get started, open your Custom Agent’s settings, add the Meeting note summarized trigger, and choose which meetings kick it off. After your next call, your agent will get to work. Learn more about Custom Agent triggers →",
-      "url": "https://www.notion.com/releases/2026-07-31",
+      "description": "Custom Agents can now run right after an AI Meeting Note is finished. No more need to manually update status trackers, post recaps to the project channel, or file tickets by hand.",
+      "url": "https://www.notion.com/releases/2026-08-14",
       "category": "Improvement",
       "category_matched": "update",
       "is_new": false
     },
     {
-      "id": "6e8d0d4f4ba80bcf",
-      "company_id": "vercel",
-      "date": "2026-07-31",
-      "date_raw": "31 July",
-      "title": "Algolia joins the Vercel Marketplace",
-      "description": "Chat SDK's Microsoft Teams adapter now supports reactions and ephemeral messages through the same API as other adapters. Bots can add and remove reactions on Teams messages, and call thread.postEphemeral() or channel.postEphemeral() to send native, targeted messages that only the intended user sees, like permission prompts. This release also adds: Author emails: Incoming Teams messages include the author's Microsoft Graph email, with their user principal name as a fallback. Custom token factory: Pass a token function in TeamsAdapterConfig to supply your own access tokens, so bots on runtimes without Azure IMDS can authenticate without a static client secret. Native DM status: Progress messages now show as a native Teams status in direct messages. Conversation routing: Group conversations are no longer misidentified as direct messages, so they're always handled correctly. Mention conversion: Email addresses, @handles inside URLs, and mentions inside code spans are no longer turned into Teams mentions. Read the Teams adapter documentation to get started, or learn more about ephemeral messages and reactions. Special thanks to onmax for their contributions to this release.",
-      "url": "https://vercel.com/changelog/chat-sdk-reactions-and-ephemeral-messages-on-teams",
-      "category": "New Feature",
-      "category_matched": "now supports",
-      "is_new": false
-    },
-    {
-      "id": "460a5d79916f5591",
+      "id": "330c3c574f0cd189",
       "company_id": "notion",
       "date": "2026-07-30",
-      "date_raw": "July 30, 2026",
+      "date_raw": "2026-07-30",
       "title": "High contrast mode",
-      "description": "Accessibility win! High contrast mode is a new display option that makes text, icons, and borders easier to read. Try it by going to Settings > Preferences > Appearance . Available on desktop and web.",
+      "description": "Accessibility win!  High contrast mode  is a new display option that makes text, icons, and borders easier to read. Try it by going to  Settings  >  Preferences  >  Appearance . Available on desktop and web.",
       "url": "https://www.notion.com/releases/2026-07-30",
       "category": "Improvement",
       "category_matched": "(default fallback)",
@@ -313,18 +253,18 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2026-07-30-coding-sessions-on-mobile",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "57951afeed00a1c2",
-      "company_id": "vercel",
+      "id": "fdf4faee8a7b20b8",
+      "company_id": "figma",
       "date": "2026-07-30",
-      "date_raw": "30 July",
-      "title": "Algolia joins the Vercel Marketplace",
-      "description": "mcp-handler@2.0.0 is now available with support for the 2026-07-28 Model Context Protocol specification and MCP TypeScript SDK v2. We originally built mcp-handler to make it easier to spin up MCP servers on popular web frameworks including Next, Nuxt, Svelte, and more. With the new 2.0 release, the handler now supports: The stateless 2026-07-28 protocol, served natively, including per-request metadata and server/discover A stateless compatibility layer for clients using 2025-era Streamable HTTP Both protocols with no Redis dependency or session storage Existing stateless Streamable HTTP clients can continue connecting to the same /mcp endpoint while servers adopt the latest protocol. Install the new packages: Create a Next.js route handler: MCP clients can connect to /api/mcp. Get started with the Next.js MCP server template, updated for mcp-handler 2.0. Version 2 requires Node.js 20 or later and zod4, and replaces @modelcontextprotocol/sdk with @modelcontextprotocol/server. Tool, prompt, and resource definitions now use the SDK v2 registration APIs and Standard Schema inputs, such as registerTool with z.object(...). The deprecated HTTP+SSE transport has been removed. Requests to /sse and /message return 410 Gone. If your clients still depend on that transport, remain on mcp-handler 1.x while migrating them to Streamable HTTP.",
-      "url": "https://vercel.com/changelog/latest-mcp-spec-now-supported-in-mcp-handler",
-      "category": "Breaking Change",
-      "category_matched": "deprecat",
+      "date_raw": "2026-07-30T00:00:00.000Z",
+      "title": "New - The editing panel in Figma Make",
+      "description": "- Shape it yourself with granular control over spacing, type, and layout. Your edits stack in the chat panel, so you can review each one before you apply it. - Point to what you mean with annotations—mark a spot and describe intent that's easier to say than to click, like \"make this section feel calmer,\" and the agent makes the change right there. - See it across screen sizes by switching device frames as you edit, so your design holds up everywhere. - Reach the panel faster from the updated toolbar— Edit and Annotate to the agent are right where you start. Read more about how the new properties panel and annotations bring a more direct way to build in Figma Make. Learn more in the help center.",
+      "url": "https://www.figma.com/release-notes/",
+      "category": "Improvement",
+      "category_matched": "faster",
       "is_new": false
     },
     {
@@ -340,24 +280,12 @@ window.DASHBOARD_DATA = {
       "is_new": false
     },
     {
-      "id": "27c6384ab149bd72",
-      "company_id": "vercel",
-      "date": "2026-07-29",
-      "date_raw": "29 July",
-      "title": "Algolia joins the Vercel Marketplace",
-      "description": "Sign in with ChatGPT adds your ChatGPT account as an authentication option for Vercel. It is available when adding the Vercel plugin to ChatGPT and when signing in to Vercel or v0. When you add the Vercel plugin to ChatGPT, you can easily sign in to Vercel and grant team and project permissions without leaving ChatGPT. \"Continue with ChatGPT\" also appears as a sign-in option on the Vercel and v0 sign-in and sign-up pages. Team requirements like 2FA and SSO still apply. You can re-authenticate or disconnect the ChatGPT sign-in method in your account Authentication settings. Sign in with ChatGPT is in beta. Add the Vercel plugin to ChatGPT to try it and read OpenAI's changelog to learn more.",
-      "url": "https://vercel.com/changelog/sign-in-with-chatgpt-is-now-available-on-vercel",
-      "category": "Improvement",
-      "category_matched": "(default fallback)",
-      "is_new": false
-    },
-    {
-      "id": "a79b864bb981637d",
+      "id": "d497e644e5b25620",
       "company_id": "notion",
       "date": "2026-07-24",
-      "date_raw": "July 24, 2026",
+      "date_raw": "2026-07-24",
       "title": "Workers, now in your Notion credits dashboard",
-      "description": "Notion Workers run custom code on Notion's infrastructure to sync data, power tools for Custom Agents, and trigger webhook automations. Now you can track your Workers’ usage in the credits dashboard , alongside your other spend. Workers are free to try during the beta on Business and Enterprise plans (including Business trials). Usage is now visible in the dashboard to help your team size credits before the beta ends. Learn more about the Notion Workers beta and pricing in our Help Center →",
+      "description": "run custom code on Notion's infrastructure to sync data, power tools for Custom Agents, and trigger webhook automations. Now you can track your Workers’ usage in the credits dashboard , alongside your other spend. Workers are free to try during the beta on Business and Enterprise plans (including Business trials). Usage is now visible in the dashboard to help your team size credits before the beta ends.  Learn more about the Notion Workers beta and pricing in our   →",
       "url": "https://www.notion.com/releases/2026-07-24",
       "category": "New Feature",
       "category_matched": "now you can",
@@ -385,7 +313,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2026-07-23-agent-assisted-editing",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "8660c375582f85ad",
@@ -421,7 +349,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2026-07-20-introducing-loops",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "5e7c27c70dc70799",
@@ -436,12 +364,12 @@ window.DASHBOARD_DATA = {
       "is_new": false
     },
     {
-      "id": "bfdf968c6419cf67",
+      "id": "e86e3b9a26d3a9f6",
       "company_id": "notion",
       "date": "2026-07-16",
-      "date_raw": "July 16, 2026",
+      "date_raw": "2026-07-16",
       "title": "New calendar tools for your agent",
-      "description": "Your agent just got new calendar tools to show and manage your schedule. Join calls, send invites, and find times that work for everyone — all from the chat. Try asking your agent: What’s on my schedule today? Move my meeting with Sandra to 1pm Create a scheduling link for tomorrow between 2-5pm Get started by asking your agent to “Connect your calendar,” or go to Settings → Connections . Available on desktop. Mobile is coming soon!",
+      "description": "Your agent just got new calendar tools to show and manage your schedule. Join calls, send invites, and find times that work for  everyone — all from the chat.  Try asking your agent: Get started by asking your agent to “Connect your calendar,” or go to  Settings  →  Connections . Available on desktop. Mobile is coming soon!",
       "url": "https://www.notion.com/releases/2026-07-16",
       "category": "Improvement",
       "category_matched": "(default fallback)",
@@ -472,12 +400,12 @@ window.DASHBOARD_DATA = {
       "is_new": false
     },
     {
-      "id": "97275309f49583d9",
+      "id": "afce25b39562f9b8",
       "company_id": "notion",
       "date": "2026-07-09",
-      "date_raw": "July 9, 2026",
+      "date_raw": "2026-07-09",
       "title": "Share Notion Workers across your team",
-      "description": "You can now share your Notion Workers. Build and iterate on Workers with your team. Or share one so teammates can connect it to their own Custom Agents. Picture a Salesforce Worker, built by a single teammate, now powering agents across your sales and marketing teams. Can connect lets teammates use your Worker, while Full access lets them improve it or bring it to a new problem. Get started from the Developer Portal via Settings → Connections → Go to developer portal , or visit app.notion.com/developers .",
+      "description": "You can now  share your Notion Workers. Build and iterate on Workers with your team. Or share one so teammates can connect it to their own Custom Agents. Picture a Salesforce Worker, built by a single teammate, now powering agents across your sales and marketing teams. Can connect  lets teammates use your Worker, while  Full access  lets them improve it or bring it to a new problem. Get started from the Developer Portal via  Settings  →  Connections  →  Go to developer portal , or visit  .",
       "url": "https://www.notion.com/releases/2026-07-09",
       "category": "New Feature",
       "category_matched": "you can now",
@@ -496,12 +424,12 @@ window.DASHBOARD_DATA = {
       "is_new": false
     },
     {
-      "id": "4dbe451bcd6e4f04",
+      "id": "c40727bce17ace01",
       "company_id": "notion",
       "date": "2026-07-08",
-      "date_raw": "July 8, 2026",
+      "date_raw": "2026-07-08",
       "title": "Meet the Notion Agents iOS app",
-      "description": "Your favorite agents now fit in your pocket. Put them to work from anywhere. Prep for your next meeting while you’re still in the elevator. Capture an idea on your walk and let your agents take the next step by the time you get back to your desk. Your ideas don’t wait for the perfect moment. Let your agents handle the rest. Download on the App Store →",
+      "description": "Your favorite agents now fit in your pocket. Put them to work from anywhere. Prep for your next meeting while you’re still in the elevator. Capture an idea on your walk and let your agents take the next step by the time you get back to your desk. Your ideas don’t wait for the perfect moment. Let your agents handle the rest.  →",
       "url": "https://www.notion.com/releases/2026-07-08",
       "category": "Improvement",
       "category_matched": "(default fallback)",
@@ -517,15 +445,15 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2026-07-02-initiative-properties",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "8688b8eeebc79ae4",
+      "id": "709fbf3410ff8e88",
       "company_id": "notion",
       "date": "2026-07-01",
-      "date_raw": "July 1, 2026",
+      "date_raw": "2026-07-01",
       "title": "Notion 3.6: External Agents, HTML blocks, and more",
-      "description": "Your agents shouldn’t be stuck in one-off chats. Now you can bring multiple agents into a single UI with the rest of your team, so you can automate entire workflows end-to-end. And there’s a lot more. AI Meeting Notes now include speaker labels (a top request!), your Notion Agents can read and write more filetypes like Excel and PowerPoint , and you can build interactive HTML blocks, like an ROI calculator. Some of your agents might live in CLIs, IDEs, and separate apps, doing solo work the rest of the team can’t see or build on. Now you can assign them tasks from a board shared with your whole team, @-mention them like teammates, and watch them run. Claude and Cursor are the first two External Agents in Notion . That means you can reimagine entire end-to-end processes with full automation, right alongside the rest of your team’s work. Get started → AI Meeting Notes now identifies speakers in your meetings , based on whose microphone is active. This improves meeting summaries and makes sure follow-ups are assigned to the right teammate. And this is just the beginning; we’ll keep making speaker identification even better! Download the desktop app for the best experience → Notion Agents can now create interactive HTML blocks, and we can’t stop tinkering with them. The best part is that they live in Notion, so anyone on your team can use them or iterate on them. Some examples we love: Build a ROI calculator: Watch your customers’ eyes light up when they see how much they’ll save by using your solution. Customize it with details like their industry or current tool stack. Quiz your teammates: Turn a doc about your latest feature into an interactive quiz your team will remember. Your Agent will identify what matters, create relevant questions, and score results at the end. Map your org chart: Visualize your people database as an org chart so new hires onboard faster and cross-functional work gets done. Do it directly in Notion, with no need to open another tool. Try it out → Your Notion Agents now work with PPTX, XLSX, DOCX, and more. Give your agents context by attaching spreadsheets, decks, Word docs, and PDFs—your agent reads them like any other source. And your agents can create these files for you too: turn a page into a polished PowerPoint, spin a database into an Excel model, or summarize a pile of PDFs into one clean doc. Your legal and finance teams will thank you. Notion 🤝 Microsoft. Another nice one for our Microsoft shops. Connect Outlook Mail and Calendar and your Notion Agents can run your inbox and your schedule for you. Triage incoming email, draft replies in your voice, and send messages; all you have to do is ask. Your agent can find open times, schedule meetings, and keep your calendar in order so you spend less time wrangling logistics and more time on the work that matters. People are loving Notion MCP—usage has 10×’d in the past month. Now your Custom Agents get five more connections out of the box: Mercury, Mixpanel, Miro, Box, and ClickHouse . They join the connections already available (like Figma, GitHub, Zapier), so your agents can pull financial data from Mercury, dig into product analytics in Mixpanel, or update a Miro board, all with no custom setup required. Find and connect every available integration from the new connections tab in your settings. Learn more → Your agents support a fresh lineup of new models, so you can pick the right brain for the job, whether you need speed, deeper reasoning, or a creative spark. Use the latest frontier intelligence from Opus 4.8 or Grok 4.3 , or choose a more cost-efficient model like the new open-weight GLM 5.2 . Your security team now gets more visibility into how AI is being used. The audit log includes Custom Agent activity, so you can see when an agent runs, what it changed, and who triggered it, making it easier to review workflows, troubleshoot issues, and stay compliant. Available on Enterprise. Custom Agents for Slack Enterprise Grid : Custom Agents now work across your full Slack org. Talk to your sales rep or learn more . Notion Workers in the credit dashboard: Find Worker usage in the Notion credits dashboard, so admins can track everything in one place. Learn more → Build Notion Workers on Windows: Windows developers, you’re in. The Notion CLI now installs on Windows through npm, so building and deploying Notion Workers is no longer limited to Mac and Linux. Read the docs → Upload audio to AI Meeting Notes: Bring meetings recorded elsewhere into Notion. Upload an audio file and AI Meeting Notes will transcribe and summarize it like any other meeting. Duplicate custom agents: Found a setup that works? Copy any custom agent in a click and tweak it for a new team or use case—no need to rebuild from scratch. Agents can use your people directory: Now you can give your agents access to your people directory, so they have more context about your team. Learn more →",
+      "description": "Your agents shouldn’t be stuck in one-off chats. Now you can bring multiple agents into a single UI with the rest of your team, so you can automate entire workflows end-to-end. And there’s a lot more. AI Meeting Notes now include  speaker labels  (a top request!), your Notion Agents can read and write more filetypes like  Excel  and  PowerPoint , and you can build  interactive HTML blocks,  like an ROI calculator.  Some of your agents might live in CLIs, IDEs, and separate apps, doing solo work the rest of the team can’t see or build on. Now you can assign them tasks from a board shared with your whole team, @-mention them like teammates, and watch them run. Claude and Cursor are the first two External Agents in Notion . That means you can reimagine entire end-to-end processes with full automation, right alongside the rest of your team’s work. AI Meeting Notes now identifies speakers in your meetings , based on whose microphone is active. This improves meeting summaries and makes sure follow-ups are assigned to the right teammate. And this is just the beginning; we’ll keep making speaker identification even better! Notion Agents can now create interactive  HTML blocks,  and we can’t stop tinkering with them. The best part is that they live in Notion, so anyone on your team can use them or iterate on them. Some examples we love: Your Notion Agents now work with  PPTX, XLSX, DOCX,  and more. Give your agents  context  by attaching spreadsheets, decks, Word docs, and PDFs—your agent reads them like any other source. And your agents can  create  these files for you too: turn a page into a polished PowerPoint, spin a database into an Excel model, or summarize a pile of PDFs into one clean doc. Your legal and finance teams will thank you. Notion 🤝 Microsoft. Another nice one for our Microsoft shops. Connect  Outlook Mail and Calendar  and your Notion Agents can run your inbox and your schedule for you. Triage incoming email, draft replies in your voice, and send messages; all you have to do is ask. Your agent can find open times, schedule meetings, and keep your calendar in order so you spend less time wrangling logistics and more time on the work that matters. People are loving Notion MCP—usage has 10×’d in the past month. Now your Custom Agents get five more connections out of the box:  Mercury, Mixpanel, Miro, Box, and ClickHouse . They join the connections already available (like Figma, GitHub, Zapier), so your agents can pull financial data from Mercury, dig into product analytics in Mixpanel, or update a Miro board, all with no custom setup required. Find and connect every available integration from the new connections tab in your settings. Your agents support a fresh lineup of new models, so you can pick the right brain for the job, whether you need speed, deeper reasoning, or a creative spark. Use the latest frontier intelligence from  Opus 4.8  or  Grok 4.3 , or choose a more cost-efficient model like the new open-weight  GLM 5.2 . Your security team now gets more visibility into how AI is being used. The  audit log  includes Custom Agent activity, so you can see when an agent runs, what it changed, and who triggered it, making it easier to review workflows, troubleshoot issues, and stay compliant. Available on Enterprise.",
       "url": "https://www.notion.com/releases/2026-07-01",
       "category": "New Feature",
       "category_matched": "now you can",
@@ -565,7 +493,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2026-06-18-agent-assisted-project-updates",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "61724f86274b2520",
@@ -589,7 +517,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2026-06-11-coding-sessions",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "7b8e5013cc0cb50f",
@@ -613,7 +541,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2026-06-04-team-documents",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "046065e1a38be6de",
@@ -649,16 +577,16 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2026-05-27-linear-diffs",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "ff472da55049343b",
-      "company_id": "notion",
-      "date": "2026-05-26",
-      "date_raw": "May 26, 2026",
-      "title": "Merge cells in simple tables",
-      "description": "Finally! Merge cells in simple tables. Create headers that span multiple columns or group related rows into structured layouts. Give it a try: select multiple cells → open the cell menu → select Merge cells . See the announcement on X →",
-      "url": "https://www.notion.com/releases/2026-05-26",
+      "id": "131418d6c244e47f",
+      "company_id": "supabase",
+      "date": "2026-05-25",
+      "date_raw": "May 25, 2026",
+      "title": "Feature Preview: Temporary token-based database access",
+      "description": "We are enabling an experimental feature that allows direct, temporary database access using user tokens, such as Personal Access Tokens (PATs). This feature allows giving developers direct database access, as a specific role, without ever disclosing the database password. Project administrators specify the database role a project user is allowed to access the database as, and the time period for which that access is valid. Because the credential (token) is tied directly to a specific user, it will be possible to see who accessed the database, and with which role. Revoking project access from a developer, immediately revokes their ability to log into the database. This setting is only available to project owners and administrators . Database users must be enabled through the feature preview: https://supabase.com/dashboard/org/_/?featurePreviewModal=supabase-ui-jit-db-access By default, Temporary token-based access is disabled and must be enabled on a per project basis. In your project’s database settings, enable Temporary token-based access: https://supabase.com/dashboard/project/_/database/settings Once enabled, you can grant other team members access. This is managed through the Add rule button. Access control is fine grained per database role. A user can be granted access to one or more database roles. Expiry is tied directly to the role and can be scoped down to minutes or a maximum of 90 days. Temporary access is fully supported in branch projects. When enabling temporary access on the main project, temporary access will also be enabled for all existing and future branches. Users access can be scoped to branches only . Temporary access is particularly helpful when dealing with branches, as you don’t need to know or modify any passwords, your Personal Access Token is sufficient for gaining access. Temporary token-based access can be disabled for all users at once through the settings screen. Users will regain their previous access if you re-enable Temporary token-based access. Individual user’s access can be controlled by modifying the rule for that specific user. Once granted access, users can access the database using their Personal Access Token (PAT). Access works through both the Shared Pooler and directly to the database. Users will only be able to access database roles for which they have been granted access. Shared pooler: Direct access: This feature is only available to projects on Postgres 17+. Older Postgres versions are not, and will not, be supported. Temporary token-based access requires a user to be a valid member of the project. At present it is not possible to give access to users that are not part of your project. We are working on adding support for non-project members to be invited. This will allow granting database access to an external contractor, for example, while not making them part of your Supabase project or organization. Temporary token-based access is not available through the dedicated pooler (port 6543 on the database host).",
+      "url": "https://supabase.com/changelog/46346-feature-preview-temporary-token-based-database-access",
       "category": "Improvement",
       "category_matched": "(default fallback)",
       "is_new": false
@@ -676,18 +604,6 @@ window.DASHBOARD_DATA = {
       "is_new": false
     },
     {
-      "id": "131418d6c244e47f",
-      "company_id": "supabase",
-      "date": "2026-05-25",
-      "date_raw": "May 25, 2026",
-      "title": "Feature Preview: Temporary token-based database access",
-      "description": "We are enabling an experimental feature that allows direct, temporary database access using user tokens, such as Personal Access Tokens (PATs). This feature allows giving developers direct database access, as a specific role, without ever disclosing the database password. Project administrators specify the database role a project user is allowed to access the database as, and the time period for which that access is valid. Because the credential (token) is tied directly to a specific user, it will be possible to see who accessed the database, and with which role. Revoking project access from a developer, immediately revokes their ability to log into the database. This setting is only available to project owners and administrators . Database users must be enabled through the feature preview: https://supabase.com/dashboard/org/_/?featurePreviewModal=supabase-ui-jit-db-access By default, Temporary token-based access is disabled and must be enabled on a per project basis. In your project’s database settings, enable Temporary token-based access: https://supabase.com/dashboard/project/_/database/settings Once enabled, you can grant other team members access. This is managed through the Add rule button. Access control is fine grained per database role. A user can be granted access to one or more database roles. Expiry is tied directly to the role and can be scoped down to minutes or a maximum of 90 days. Temporary access is fully supported in branch projects. When enabling temporary access on the main project, temporary access will also be enabled for all existing and future branches. Users access can be scoped to branches only . Temporary access is particularly helpful when dealing with branches, as you don’t need to know or modify any passwords, your Personal Access Token is sufficient for gaining access. Temporary token-based access can be disabled for all users at once through the settings screen. Users will regain their previous access if you re-enable Temporary token-based access. Individual user’s access can be controlled by modifying the rule for that specific user. Once granted access, users can access the database using their Personal Access Token (PAT). Access works through both the Shared Pooler and directly to the database. Users will only be able to access database roles for which they have been granted access. Shared pooler: Direct access: This feature is only available to projects on Postgres 17+. Older Postgres versions are not, and will not, be supported. Temporary token-based access requires a user to be a valid member of the project. At present it is not possible to give access to users that are not part of your project. We are working on adding support for non-project members to be invited. This will allow granting database access to an external contractor, for example, while not making them part of your Supabase project or organization. Temporary token-based access is not available through the dedicated pooler (port 6543 on the database host).",
-      "url": "https://supabase.com/changelog/46346-feature-preview-temporary-token-based-database-access",
-      "category": "Improvement",
-      "category_matched": "(default fallback)",
-      "is_new": false
-    },
-    {
       "id": "f6cbd5b8d1eecb47",
       "company_id": "linear",
       "date": "2026-05-21",
@@ -697,30 +613,6 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2026-05-21-project-slack-channels",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "is_new": true
-    },
-    {
-      "id": "db1b28a5aa36f483",
-      "company_id": "supabase",
-      "date": "2026-05-18",
-      "date_raw": "May 18, 2026",
-      "title": "Self-hosted Supabase: switching Studio from supabase_admin to postgres (breaking change)",
-      "description": "The week of June 15, 2026, the default docker-compose.yml in self-hosted Supabase will switch the database role used by Studio and postgres-meta from supabase_admin to postgres : This aligns self-hosted Supabase with the platform behavior introduced in late 2022 , which removed superuser access from the dashboard SQL editor and shifted ownership of user-created objects to postgres . Self-hosted has been running with the legacy behavior until now. ⚠️ Existing instances that pull this change need to run a one-time ownership migration script for the public schema, or new operations from Studio may fail on objects still owned by supabase_admin . You are affected if all of the following are true: You are not affected if you: If you have an existing self-hosted Supabase instance, follow the Remove superuser access guide : The script only touches the public schema. Supabase-managed schemas ( auth , storage , realtime , etc.) and any custom schemas you've created are left intact. If you have objects in custom schemas that you want migrated, you'll need to reassign their ownership manually. If you'd rather defer this for now, set POSTGRES_USER_READ_WRITE and PG_META_DB_USER back to supabase_admin in your override file. This is a default change, not a removal - but we recommend completing the migration soon to stay aligned with platform behavior.",
-      "url": "https://supabase.com/changelog/46081-self-hosted-supabase-switching-studio-from-supabase-admin-to-postgres-breaking-change",
-      "category": "Breaking Change",
-      "category_matched": "breaking change",
-      "is_new": false
-    },
-    {
-      "id": "6b94d8c8f22d7b34",
-      "company_id": "supabase",
-      "date": "2026-05-18",
-      "date_raw": "May 18, 2026",
-      "title": "Self-hosted Supabase: upgrading from PG 15 to 17 (breaking change)",
-      "description": "The week of June 15, 2026, the default db image in the self-hosted Supabase docker-compose.yml will move from Postgres 15 to Postgres 17. ⚠️ If your database uses timescaledb , plv8 , plcoffee , or plls , you cannot upgrade to the Supabase images of PG 17 - these extensions are no longer included. This affects the default image tag only. Pinning to a specific supabase/postgres 15.x tag will continue to work, and the PG 15 images on Docker Hub will remain available. Existing Postgres 15 data directories will not auto-upgrade. Bringing up the new compose file against a PG 15 volume will fail to start - PG 17 cannot read a PG 15 data directory directly. You are affected if all of the following are true: You are not affected if you: If you have a self-hosted Supabase instance with data to preserve, you have two options. This is the recommended path for existing data. Read the upgrade how-to guide to learn more. Before running the script, create your own backup of ./volumes/db/data and the pgsodium key. The script will perform the following steps (high-level): Rollback to PG 15 is supported - the script keeps the original data directory, and the guide has the exact steps. Pin the PG 15 image in your docker-compose file: This is the lowest-friction option if you're not ready to upgrade. We'll continue publishing PG 15 images, but new features and fixes will land on PG 17 first (and subsequently on PG 18).",
-      "url": "https://supabase.com/changelog/46080-self-hosted-supabase-upgrading-from-pg-15-to-17-breaking-change",
-      "category": "Breaking Change",
-      "category_matched": "breaking change",
       "is_new": false
     },
     {
@@ -736,6 +628,30 @@ window.DASHBOARD_DATA = {
       "is_new": false
     },
     {
+      "id": "6b94d8c8f22d7b34",
+      "company_id": "supabase",
+      "date": "2026-05-18",
+      "date_raw": "May 18, 2026",
+      "title": "Self-hosted Supabase: upgrading from PG 15 to 17 (breaking change)",
+      "description": "The week of June 15, 2026, the default db image in the self-hosted Supabase docker-compose.yml will move from Postgres 15 to Postgres 17. ⚠️ If your database uses timescaledb , plv8 , plcoffee , or plls , you cannot upgrade to the Supabase images of PG 17 - these extensions are no longer included. This affects the default image tag only. Pinning to a specific supabase/postgres 15.x tag will continue to work, and the PG 15 images on Docker Hub will remain available. Existing Postgres 15 data directories will not auto-upgrade. Bringing up the new compose file against a PG 15 volume will fail to start - PG 17 cannot read a PG 15 data directory directly. You are affected if all of the following are true: You are not affected if you: If you have a self-hosted Supabase instance with data to preserve, you have two options. This is the recommended path for existing data. Read the upgrade how-to guide to learn more. Before running the script, create your own backup of ./volumes/db/data and the pgsodium key. The script will perform the following steps (high-level): Rollback to PG 15 is supported - the script keeps the original data directory, and the guide has the exact steps. Pin the PG 15 image in your docker-compose file: This is the lowest-friction option if you're not ready to upgrade. We'll continue publishing PG 15 images, but new features and fixes will land on PG 17 first (and subsequently on PG 18).",
+      "url": "https://supabase.com/changelog/46080-self-hosted-supabase-upgrading-from-pg-15-to-17-breaking-change",
+      "category": "Breaking Change",
+      "category_matched": "breaking change",
+      "is_new": false
+    },
+    {
+      "id": "db1b28a5aa36f483",
+      "company_id": "supabase",
+      "date": "2026-05-18",
+      "date_raw": "May 18, 2026",
+      "title": "Self-hosted Supabase: switching Studio from supabase_admin to postgres (breaking change)",
+      "description": "The week of June 15, 2026, the default docker-compose.yml in self-hosted Supabase will switch the database role used by Studio and postgres-meta from supabase_admin to postgres : This aligns self-hosted Supabase with the platform behavior introduced in late 2022 , which removed superuser access from the dashboard SQL editor and shifted ownership of user-created objects to postgres . Self-hosted has been running with the legacy behavior until now. ⚠️ Existing instances that pull this change need to run a one-time ownership migration script for the public schema, or new operations from Studio may fail on objects still owned by supabase_admin . You are affected if all of the following are true: You are not affected if you: If you have an existing self-hosted Supabase instance, follow the Remove superuser access guide : The script only touches the public schema. Supabase-managed schemas ( auth , storage , realtime , etc.) and any custom schemas you've created are left intact. If you have objects in custom schemas that you want migrated, you'll need to reassign their ownership manually. If you'd rather defer this for now, set POSTGRES_USER_READ_WRITE and PG_META_DB_USER back to supabase_admin in your override file. This is a default change, not a removal - but we recommend completing the migration soon to stay aligned with platform behavior.",
+      "url": "https://supabase.com/changelog/46081-self-hosted-supabase-switching-studio-from-supabase-admin-to-postgres-breaking-change",
+      "category": "Breaking Change",
+      "category_matched": "breaking change",
+      "is_new": false
+    },
+    {
       "id": "893b4dac9f1cc8e1",
       "company_id": "linear",
       "date": "2026-05-14",
@@ -745,7 +661,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2026-05-14-code-intelligence",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "773e1e1e7c3e542d",
@@ -805,7 +721,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2026-04-30-releases",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "8b1baa52d6b12124",
@@ -841,7 +757,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2026-04-23-linear-agent-mcp-support",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "7262aa96bf00a154",
@@ -889,7 +805,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2026-04-16-linear-for-microsoft-teams",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "06c0575d00794481",
@@ -913,7 +829,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2026-04-09-multi-level-sub-teams",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "285280f263860a91",
@@ -925,7 +841,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2026-04-02-web-forms-for-linear-asks",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "336fa9c8e0458642",
@@ -937,7 +853,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2026-03-24-introducing-linear-agent",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3a0e788b49b8c711",
@@ -949,7 +865,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2026-03-12-ui-refresh",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "7d1704d6597355fe",
@@ -985,7 +901,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2026-02-26-deeplink-to-ai-coding-tools",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "f25b5cd4e507d327",
@@ -1009,7 +925,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2026-02-13-advanced-filters-and-share-issues-in-private-teams",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "8bdec355597cc387",
@@ -1033,7 +949,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2026-02-05-linear-mcp-for-product-management",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "b131721a93aa093c",
@@ -1057,7 +973,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2026-01-29-time-in-status",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "d9b0734efa632abd",
@@ -1081,7 +997,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2026-01-22-customize-your-navigation-in-linear-mobile",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "6ef4f281b6195d4c",
@@ -1117,7 +1033,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-12-17-team-owners",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "a43d464ecd063fd1",
@@ -1141,7 +1057,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-12-11-linear-agent-for-intercom-zendesk-gong",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "7a845791375b057b",
@@ -1165,7 +1081,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-12-04-openai-codex-agent",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "b54a92dd6f4757c1",
@@ -1201,7 +1117,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-11-20-form-templates",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "53520f6a229adec3",
@@ -1213,7 +1129,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-11-13-pulse-on-mobile",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "35a9dbc23cef1a0d",
@@ -1261,7 +1177,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-10-28-github-copilot-agent",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "85a489129e47cab4",
@@ -1273,7 +1189,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-10-23-linear-agent-for-slack",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "9f8259ad66d555ce",
@@ -1309,7 +1225,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-10-16-mobile-app-redesign",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "f756134bd9beebe1",
@@ -1333,7 +1249,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-10-09-label-descriptions-and-archiving",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2903bb4c51d14dfc",
@@ -1381,7 +1297,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-10-02-issue-discussion-summaries",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "71285e372dfc22b9",
@@ -1405,7 +1321,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-09-19-auto-apply-triage-suggestions",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "eddd15586bfa3ecc",
@@ -1429,7 +1345,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-09-04-salesforce",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "a9e3dc78bbee80f9",
@@ -1477,7 +1393,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-08-21-cursor-agent",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2524ee8bbe9a3d2c",
@@ -1513,7 +1429,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-08-14-product-intelligence-technology-preview",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "6718debafe5f0703",
@@ -1561,7 +1477,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-07-30-agent-interaction-guidelines-and-sdk",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "59cfbd4d424d3aaa",
@@ -1573,7 +1489,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-07-24-dashboards",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "adee1faae6e48814",
@@ -1609,7 +1525,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-07-17-email-intake-for-asks",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3989092424ce76fd",
@@ -1645,7 +1561,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-07-10-sub-initiatives",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "0d90f894df050a76",
@@ -1681,7 +1597,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-06-12-project-labels",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "f8959f29669432db",
@@ -1693,7 +1609,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-06-05-asks-fields-and-triage-routing",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "958bdbfeb16faf57",
@@ -1717,7 +1633,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-05-20-linear-for-agents",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "d849527bccbe3135",
@@ -1729,7 +1645,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-05-15-custom-feeds-in-pulse",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "b1f352d36431a298",
@@ -1777,7 +1693,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-05-01-mcp",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "45a4538209b9c849",
@@ -1789,18 +1705,6 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-04-30-customer-requests-on-projects",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
-    },
-    {
-      "id": "50e00172ebd8e0a3",
-      "company_id": "supabase",
-      "date": "2025-04-21",
-      "date_raw": "Apr 21, 2025",
-      "title": "Project scoped roles now available in Team plans",
-      "description": "Project scoped roles are now available for all Supabase Team plans. With project scoped roles, you can: Each member in the organization can be assigned a role scoped to the organization or to specific projects. If the member has a role at the organization level, they will have the equivalent permissions for that role across all current and future projects in the organization.  With project scoped permissions, you can assign members to roles scoped to specific projects within your organization.  To get started with project scoped roles visit your organization's team settings page to add users and manage their roles. If you're adding project scoped roles for a new user, you can only select one project when sending the invite. You can assign roles to multiple projects after the user accepts the invite.",
-      "url": "https://supabase.com/changelog/35172-project-scoped-roles-now-available-in-team-plans",
-      "category": "New Feature",
-      "category_matched": "now available",
       "is_new": false
     },
     {
@@ -1816,6 +1720,18 @@ window.DASHBOARD_DATA = {
       "is_new": false
     },
     {
+      "id": "50e00172ebd8e0a3",
+      "company_id": "supabase",
+      "date": "2025-04-21",
+      "date_raw": "Apr 21, 2025",
+      "title": "Project scoped roles now available in Team plans",
+      "description": "Project scoped roles are now available for all Supabase Team plans. With project scoped roles, you can: Each member in the organization can be assigned a role scoped to the organization or to specific projects. If the member has a role at the organization level, they will have the equivalent permissions for that role across all current and future projects in the organization.  With project scoped permissions, you can assign members to roles scoped to specific projects within your organization.  To get started with project scoped roles visit your organization's team settings page to add users and manage their roles. If you're adding project scoped roles for a new user, you can only select one project when sending the invite. You can assign roles to multiple projects after the user accepts the invite.",
+      "url": "https://supabase.com/changelog/35172-project-scoped-roles-now-available-in-team-plans",
+      "category": "New Feature",
+      "category_matched": "now available",
+      "is_new": false
+    },
+    {
       "id": "a550b668de9464f8",
       "company_id": "linear",
       "date": "2025-04-16",
@@ -1825,7 +1741,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-04-16-pulse",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "6231178a4a795291",
@@ -1837,7 +1753,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-04-10-new-search",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "19e8643ef2534cb0",
@@ -1873,7 +1789,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-04-03-collapsed-issue-history",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "dc89431143c9fece",
@@ -1921,7 +1837,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-03-19-collapsible-sections",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "65f283f5d9c207e1",
@@ -1969,7 +1885,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-03-06-sub-teams",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "5ee97b54afb33b7c",
@@ -2053,7 +1969,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-02-13-initiative-updates",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3fea40bccc28ff2f",
@@ -2137,7 +2053,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2025-01-23-pull-request-reviews",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "5590f6309d9c65de",
@@ -2176,18 +2092,6 @@ window.DASHBOARD_DATA = {
       "is_new": false
     },
     {
-      "id": "864de5dd71416d5c",
-      "company_id": "supabase",
-      "date": "2025-01-13",
-      "date_raw": "Jan 13, 2025",
-      "title": "Dashboard Updates [30/12/24 - 13/01/25]",
-      "description": "https://github.com/user-attachments/assets/1f752ebc-a814-4f1c-845f-4659a0dc87d3 The changes here addresses some UX friction whereby depending on the query, the detail panel of the log would be hard to read. We've hence updated the log detail drawing to add better spacing, the option to expand rows, and also use our TimestampInfo tooltip in the UI as well! PR: https://github.com/supabase/supabase/pull/31684 Link: https://supabase.com/dashboard/project/_/logs/explorer  PR: https://github.com/supabase/supabase/pull/31209 Link: https://supabase.com/dashboard/project/_/settings/storage It is now possible to top up your credit balance through your organization's billing settings. Read more about this in our discussions page here PR: https://github.com/supabase/supabase/pull/32680 Link: https://supabase.green/dashboard/org/_/billing Auth Advisors SQL Editor Logs Explorer Edge Functions Cron",
-      "url": "https://supabase.com/changelog/32741-dashboard-updates-30-12-24-13-01-25",
-      "category": "Improvement",
-      "category_matched": "update",
-      "is_new": false
-    },
-    {
       "id": "ab93bd0e3418868b",
       "company_id": "supabase",
       "date": "2025-01-13",
@@ -2197,6 +2101,18 @@ window.DASHBOARD_DATA = {
       "url": "https://supabase.com/changelog/32735-credit-balance-top-up",
       "category": "Improvement",
       "category_matched": "(default fallback)",
+      "is_new": false
+    },
+    {
+      "id": "864de5dd71416d5c",
+      "company_id": "supabase",
+      "date": "2025-01-13",
+      "date_raw": "Jan 13, 2025",
+      "title": "Dashboard Updates [30/12/24 - 13/01/25]",
+      "description": "https://github.com/user-attachments/assets/1f752ebc-a814-4f1c-845f-4659a0dc87d3 The changes here addresses some UX friction whereby depending on the query, the detail panel of the log would be hard to read. We've hence updated the log detail drawing to add better spacing, the option to expand rows, and also use our TimestampInfo tooltip in the UI as well! PR: https://github.com/supabase/supabase/pull/31684 Link: https://supabase.com/dashboard/project/_/logs/explorer  PR: https://github.com/supabase/supabase/pull/31209 Link: https://supabase.com/dashboard/project/_/settings/storage It is now possible to top up your credit balance through your organization's billing settings. Read more about this in our discussions page here PR: https://github.com/supabase/supabase/pull/32680 Link: https://supabase.green/dashboard/org/_/billing Auth Advisors SQL Editor Logs Explorer Edge Functions Cron",
+      "url": "https://supabase.com/changelog/32741-dashboard-updates-30-12-24-13-01-25",
+      "category": "Improvement",
+      "category_matched": "update",
       "is_new": false
     },
     {
@@ -2245,7 +2161,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2024-12-18-personalized-sidebar",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "c6516a3d9fb55bbd",
@@ -2269,7 +2185,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2024-12-09-customer-requests",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "ffe64d55006db571",
@@ -2281,7 +2197,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2024-12-05-recurring-issues",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "bfe7e4ea41e4bc2e",
@@ -2329,7 +2245,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2024-11-13-improvements-for-slas-templates-and-jira-and-github-issues-sync",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "7a86cde53de6d4c8",
@@ -2401,7 +2317,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2024-10-24-new-team-issues-page",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "8d03327e434508ab",
@@ -2437,7 +2353,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2024-10-10-document-subscriptions",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "979c710cf315e319",
@@ -2521,7 +2437,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2024-09-19-introducing-linear-mobile",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "f392997271406b7d",
@@ -2593,7 +2509,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2024-09-06-auto-close-parent-and-sub-issues",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "7c63b1bc9410aa74",
@@ -2641,7 +2557,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2024-08-23-slack-channel-notifications-for-custom-views",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "7a2635937133e511",
@@ -2656,18 +2572,6 @@ window.DASHBOARD_DATA = {
       "is_new": false
     },
     {
-      "id": "5ad2873ec3bea83a",
-      "company_id": "supabase",
-      "date": "2024-08-09",
-      "date_raw": "Aug 9, 2024",
-      "title": "Developer Updates - July 2024",
-      "description": "Claim your ticket for Launch Week 12 kicking off August 12 and read on to learn about a number of new features we have to share with you for the month.  Join us August 12-16 for our next Launch Week event. We will be announcing a number of new features and giving away some great swag! Claim Your Ticket  You can now disable the Data API when creating a new project with a setting under \"Advanced Options\". This option bolsters the security of your data by preventing unintentional access from clients. You can change this behavior on an existing project via the project's API Settings .  Your project's Data API exposes the public schema by default, the most commonly used schema, and can lead to unintentional access to your data. Now, you can dictate which custom schema to expose via the Data API for better security and granular control.  On August 20, 2024, Supabase is changing billing for Storage from daily to hourly for new customers and gradually rolling it out for existing customers shortly thereafter. There are no billing changes for projects who continue to use Storage for the entire month while projects using Branching or Storage for partial months will see a reduction in their bill.  We have increased the number of Edge Functions across all plans at no extra cost and removed usage-based billing to simplify your bill.",
-      "url": "https://supabase.com/changelog/28519-developer-updates-july-2024",
-      "category": "New Feature",
-      "category_matched": "announcing",
-      "is_new": false
-    },
-    {
       "id": "3bf1dd30a89a0f8a",
       "company_id": "supabase",
       "date": "2024-08-09",
@@ -2677,6 +2581,18 @@ window.DASHBOARD_DATA = {
       "url": "https://supabase.com/changelog/28493-let-s-encrypt-cross-signed-chain-will-no-longer-be-used-for-custom-domains-after-september-9-2024",
       "category": "Improvement",
       "category_matched": "(default fallback)",
+      "is_new": false
+    },
+    {
+      "id": "5ad2873ec3bea83a",
+      "company_id": "supabase",
+      "date": "2024-08-09",
+      "date_raw": "Aug 9, 2024",
+      "title": "Developer Updates - July 2024",
+      "description": "Claim your ticket for Launch Week 12 kicking off August 12 and read on to learn about a number of new features we have to share with you for the month.  Join us August 12-16 for our next Launch Week event. We will be announcing a number of new features and giving away some great swag! Claim Your Ticket  You can now disable the Data API when creating a new project with a setting under \"Advanced Options\". This option bolsters the security of your data by preventing unintentional access from clients. You can change this behavior on an existing project via the project's API Settings .  Your project's Data API exposes the public schema by default, the most commonly used schema, and can lead to unintentional access to your data. Now, you can dictate which custom schema to expose via the Data API for better security and granular control.  On August 20, 2024, Supabase is changing billing for Storage from daily to hourly for new customers and gradually rolling it out for existing customers shortly thereafter. There are no billing changes for projects who continue to use Storage for the entire month while projects using Branching or Storage for partial months will see a reduction in their bill.  We have increased the number of Edge Functions across all plans at no extra cost and removed usage-based billing to simplify your bill.",
+      "url": "https://supabase.com/changelog/28519-developer-updates-july-2024",
+      "category": "New Feature",
+      "category_matched": "announcing",
       "is_new": false
     },
     {
@@ -2701,7 +2617,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2024-08-08-project-dependencies",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "96dfe35524d4ccd5",
@@ -2749,7 +2665,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2024-07-25-priority-for-projects-and-micro-adjust",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "8820c272dbdb0640",
@@ -2788,18 +2704,6 @@ window.DASHBOARD_DATA = {
       "is_new": false
     },
     {
-      "id": "b36c9341cfd2ebf8",
-      "company_id": "supabase",
-      "date": "2024-07-15",
-      "date_raw": "Jul 15, 2024",
-      "title": "Supabase Platform Access Control: Organization Permissions Breaking Changes on July 26, 2024",
-      "description": "These breaking changes are rolling out on July 26, 2024 and affects all organizations that have members assigned either the Developer or Read-Only roles. All Supabase organizations invite users and assign them to one of the following roles as part of membership to an organization: Depending on the role, members are authorized to access a specific set of the organization's resources, such as permission to create a new project or change the billing email. We recently re-evaluated the access that the Developer and Read-Only roles have and decided to implement changes to restrict them on a couple of resources to improve your organizations' security. On July 26, 2024, we will turn off certain access that the Developer and Read-Only roles currently have to your organization's resources. The following table is to illustrate the breaking changes that will be going into effect: You can learn more about our Platform Access Control here: https://supabase.com/docs/guides/platform/access-control . If you have any questions or concerns please contact support . Existing integrations will continue to work. ↩ Role's permission to the resource and action will remain the same. ↩ ↩ 2 ↩ 3",
-      "url": "https://supabase.com/changelog/27993-supabase-platform-access-control-organization-permissions-breaking-changes-on-july-26-2024",
-      "category": "Breaking Change",
-      "category_matched": "breaking change",
-      "is_new": false
-    },
-    {
       "id": "08ce3dd79ae7f1a1",
       "company_id": "supabase",
       "date": "2024-07-15",
@@ -2809,6 +2713,18 @@ window.DASHBOARD_DATA = {
       "url": "https://supabase.com/changelog/27988-dashboard-weekly-updates-08-07-24-15-07-24",
       "category": "Improvement",
       "category_matched": "update",
+      "is_new": false
+    },
+    {
+      "id": "b36c9341cfd2ebf8",
+      "company_id": "supabase",
+      "date": "2024-07-15",
+      "date_raw": "Jul 15, 2024",
+      "title": "Supabase Platform Access Control: Organization Permissions Breaking Changes on July 26, 2024",
+      "description": "These breaking changes are rolling out on July 26, 2024 and affects all organizations that have members assigned either the Developer or Read-Only roles. All Supabase organizations invite users and assign them to one of the following roles as part of membership to an organization: Depending on the role, members are authorized to access a specific set of the organization's resources, such as permission to create a new project or change the billing email. We recently re-evaluated the access that the Developer and Read-Only roles have and decided to implement changes to restrict them on a couple of resources to improve your organizations' security. On July 26, 2024, we will turn off certain access that the Developer and Read-Only roles currently have to your organization's resources. The following table is to illustrate the breaking changes that will be going into effect: You can learn more about our Platform Access Control here: https://supabase.com/docs/guides/platform/access-control . If you have any questions or concerns please contact support . Existing integrations will continue to work. ↩ Role's permission to the resource and action will remain the same. ↩ ↩ 2 ↩ 3",
+      "url": "https://supabase.com/changelog/27993-supabase-platform-access-control-organization-permissions-breaking-changes-on-july-26-2024",
+      "category": "Breaking Change",
+      "category_matched": "breaking change",
       "is_new": false
     },
     {
@@ -2845,18 +2761,6 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2024-06-25-introducing-initiatives",
       "category": "New Feature",
       "category_matched": "introducing",
-      "is_new": true
-    },
-    {
-      "id": "f2fd3df3dfda425b",
-      "company_id": "supabase",
-      "date": "2024-06-24",
-      "date_raw": "Jun 24, 2024",
-      "title": "Dashboard Weekly Updates [17/06/24 - 24/06/24]",
-      "description": "One of our bigger papercuts in terms of billing is customers not understand compute pricing and that they cannot launch unlimited projects for $25 in total per month. Customers also get confused with \"Compute Hours\" on their bill. The changes aim to alleviate any \"surprise\" compute charges and serves as kaizen improvement. Changes involved are only applicable to paid plan organizations, as it's irrelevant for free plan organizations. PR: https://github.com/supabase/supabase/pull/27268 Link: https://supabase.com/dashboard/new/_ If you've tried updating a table via the Table Editor without an active sort in place, you'd have noticed that the rows seem to re-sort themselves, specifically the row that you were updating. While this is because rows are returned in an unspecified order without a sort clause from the select query, it certainly must've been a confusing UX. We've alleviated this problem by setting a default sort by clause when reading the table via the Table Editor, which will get overriden once you've set a sort via the UI. PR: https://github.com/supabase/supabase/pull/27097 Link: https://supabase.com/dashboard/project/_/editor General Database SQL Editor Query Performance Org Billing",
-      "url": "https://supabase.com/changelog/27498-dashboard-weekly-updates-17-06-24-24-06-24",
-      "category": "New Feature",
-      "category_matched": "launch",
       "is_new": false
     },
     {
@@ -2872,6 +2776,18 @@ window.DASHBOARD_DATA = {
       "is_new": false
     },
     {
+      "id": "f2fd3df3dfda425b",
+      "company_id": "supabase",
+      "date": "2024-06-24",
+      "date_raw": "Jun 24, 2024",
+      "title": "Dashboard Weekly Updates [17/06/24 - 24/06/24]",
+      "description": "One of our bigger papercuts in terms of billing is customers not understand compute pricing and that they cannot launch unlimited projects for $25 in total per month. Customers also get confused with \"Compute Hours\" on their bill. The changes aim to alleviate any \"surprise\" compute charges and serves as kaizen improvement. Changes involved are only applicable to paid plan organizations, as it's irrelevant for free plan organizations. PR: https://github.com/supabase/supabase/pull/27268 Link: https://supabase.com/dashboard/new/_ If you've tried updating a table via the Table Editor without an active sort in place, you'd have noticed that the rows seem to re-sort themselves, specifically the row that you were updating. While this is because rows are returned in an unspecified order without a sort clause from the select query, it certainly must've been a confusing UX. We've alleviated this problem by setting a default sort by clause when reading the table via the Table Editor, which will get overriden once you've set a sort via the UI. PR: https://github.com/supabase/supabase/pull/27097 Link: https://supabase.com/dashboard/project/_/editor General Database SQL Editor Query Performance Org Billing",
+      "url": "https://supabase.com/changelog/27498-dashboard-weekly-updates-17-06-24-24-06-24",
+      "category": "New Feature",
+      "category_matched": "launch",
+      "is_new": false
+    },
+    {
       "id": "775b9d83c1ce9deb",
       "company_id": "linear",
       "date": "2024-06-20",
@@ -2881,7 +2797,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2024-06-17-a-new-home-for-your-projects",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "0f02805549627122",
@@ -2941,7 +2857,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2024-05-30-passkeys-a-fast-and-secure-way-to-log-in-to-linear",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "35c1d6066190d495",
@@ -2953,7 +2869,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2024-05-23-european-union-data-hosting",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "5645f48299d631b2",
@@ -3025,7 +2941,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2024-05-02-the-next-generation-of-linear-projects",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "4b48143e518c9ce6",
@@ -3049,7 +2965,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2024-04-24-editor-improvements",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "4852142a12c8e53b",
@@ -3076,6 +2992,18 @@ window.DASHBOARD_DATA = {
       "is_new": false
     },
     {
+      "id": "a660afd325215017",
+      "company_id": "supabase",
+      "date": "2024-04-04",
+      "date_raw": "Apr 4, 2024",
+      "title": "Realtime Broadcast and Presence Authorization",
+      "description": "Discussion has been updated with solution chosen. Realtime Authorization for Broadcast and Presence is now available in Public Beta. See the official documentation . This post explains how authorization works for Realtime Broadcast and Realtime Presence. This allows you (the developer) to control access to Realtime Channels. We use Postgres Row Level Security to manage access. Developers create Policies which allow or deny access for your users. Using Studio’s SQL editor you can set RLS rules against the table realtime.messages which will define the rules for your users. Since you are using RLS policies you can do more complex examples. In a scenario where you have a schema with a table for rooms and one that creates an association between rooms and users. We'll use this example schema to be showcase RLS policies limiting Realtime functionality We can build more complex RLS rules using this information: Now to test it we can use a quick deno script by creating a index.ts This will return an error with the message You do not have permissions to read from this Topic But if we change our code to pass along an authenticated user, then we will be able to connect and receive / send messages. Do not forget that RLS policies can use other tables in them so this will give you all the flexibility you need to better fit your use case but be aware of the performance impact of heavy RLS queries or non-indexed fields. On connect, you need to send in the configuration that the channel will be private: true We’re working on the next version actively so we can provide a good developer experience. Please check the latest next version at https://www.npmjs.com/package/@supabase/realtime-js?activeTab=versions This library as changed the configuration settings to add private: true on channel connect to determine if the user will be connecting an RLS checked channel. When you connect with Realtime we set a connection configuration with your JWT, Topic and Headers using the following query: This query is only run when you connect to a topic. We’re also providing a new function to easily fetch the realtime.topic configuration with To achieve RLS checks on your Realtime connection we created a new table in the realtime schema to which you will be able to write RLS rules against it to control your topics extensions.   You won’t see any entries recorded in this table as we rollback the changes made to test out RLS policies to avoid creating clutter in your database.",
+      "url": "https://supabase.com/changelog/22484-realtime-broadcast-and-presence-authorization",
+      "category": "New Feature",
+      "category_matched": "now available",
+      "is_new": false
+    },
+    {
       "id": "54bb2fd6667c895f",
       "company_id": "supabase",
       "date": "2024-04-04",
@@ -3088,18 +3016,6 @@ window.DASHBOARD_DATA = {
       "is_new": false
     },
     {
-      "id": "a660afd325215017",
-      "company_id": "supabase",
-      "date": "2024-04-04",
-      "date_raw": "Apr 4, 2024",
-      "title": "Realtime Broadcast and Presence Authorization",
-      "description": "Discussion has been updated with solution chosen. Realtime Authorization for Broadcast and Presence is now available in Public Beta. See the official documentation . This post explains how authorization works for Realtime Broadcast and Realtime Presence. This allows you (the developer) to control access to Realtime Channels. We use Postgres Row Level Security to manage access. Developers create Policies which allow or deny access for your users. Using Studio’s SQL editor you can set RLS rules against the table realtime.messages which will define the rules for your users. Since you are using RLS policies you can do more complex examples. In a scenario where you have a schema with a table for rooms and one that creates an association between rooms and users. We'll use this example schema to be showcase RLS policies limiting Realtime functionality We can build more complex RLS rules using this information: Now to test it we can use a quick deno script by creating a index.ts This will return an error with the message You do not have permissions to read from this Topic But if we change our code to pass along an authenticated user, then we will be able to connect and receive / send messages. Do not forget that RLS policies can use other tables in them so this will give you all the flexibility you need to better fit your use case but be aware of the performance impact of heavy RLS queries or non-indexed fields. On connect, you need to send in the configuration that the channel will be private: true We’re working on the next version actively so we can provide a good developer experience. Please check the latest next version at https://www.npmjs.com/package/@supabase/realtime-js?activeTab=versions This library as changed the configuration settings to add private: true on channel connect to determine if the user will be connecting an RLS checked channel. When you connect with Realtime we set a connection configuration with your JWT, Topic and Headers using the following query: This query is only run when you connect to a topic. We’re also providing a new function to easily fetch the realtime.topic configuration with To achieve RLS checks on your Realtime connection we created a new table in the realtime schema to which you will be able to write RLS rules against it to control your topics extensions.  You won’t see any entries recorded in this table as we rollback the changes made to test out RLS policies to avoid creating clutter in your database.",
-      "url": "https://supabase.com/changelog/22484-realtime-broadcast-and-presence-authorization",
-      "category": "New Feature",
-      "category_matched": "now available",
-      "is_new": false
-    },
-    {
       "id": "288fdbb04abce715",
       "company_id": "linear",
       "date": "2024-04-03",
@@ -3109,7 +3025,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2024-04-03-swimlanes",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "142331d58f36d2da",
@@ -3121,7 +3037,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2024-03-20-new-linear-ui",
       "category": "Improvement",
       "category_matched": "improve",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "ec02a839494da0cd",
@@ -3157,7 +3073,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2024-03-19-custom-statuses-for-projects",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "d922c3ac96516268",
@@ -3205,7 +3121,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2024-02-29-milestones-on-the-timeline",
       "category": "Bug Fix",
       "category_matched": "resolved",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "7f2285697727a4a2",
@@ -3253,7 +3169,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2024-02-15-create-issues-via-email",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "da4c6f6623995855",
@@ -3289,7 +3205,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2024-02-01-project-update-comments",
       "category": "New Feature",
       "category_matched": "you can now",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3238d1b1247fa751",
@@ -3349,7 +3265,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2024-01-17-project-timeframes",
       "category": "New Feature",
       "category_matched": "you can now",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "8ad3dd3995667b24",
@@ -3445,7 +3361,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2023-12-20-jira-sync",
       "category": "New Feature",
       "category_matched": "added support",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "02ae74d9f9536cf7",
@@ -3469,7 +3385,55 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2023-12-14-github-issues-sync",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
+    },
+    {
+      "id": "925d25086e3fc3ad",
+      "company_id": "supabase",
+      "date": "2023-12-13",
+      "date_raw": "Dec 13, 2023",
+      "title": "Platform updates: April 2023",
+      "description": "Logflare is the hub of analytics streams for Supabase. We are open sourcing it so that you can self-host your own Logging infrastructure. Blog Post Video overview  You can now self-host Edge Functions and run them in local development using our new Edge Runtime. We published a guide showing how to self-host Edge Functions with Fly and what more is coming ⚡ Blog post Video overview  Supabase Storage received many of the most requested features from our users: Resumable Uploads, Quality Filters, Next.js support, and WebP support. Blog post Video overview  On day 4, we introduced SSO with SAML 2.0, PKCE, and Sign in with Apple for iOS. It felt like acronym day, but it was actually Auth day! Blog post Video overview  Supabase Studio got a major upgrade that goes from redesigns to improved developer experience, and new tools. We have the features people have been asking for and new capabilities that will change the way you work. Blog Post Video overview  database.dev fills the same role for PostgreSQL as npm for JavaScript or pip for Python, it enables publishing libraries and applications for repeatable deployment. Our goal is to create an open ecosystem for packaging and discovering SQL. Blog post",
+      "url": "https://supabase.com/changelog/19701-platform-updates-april-2023",
+      "category": "New Feature",
+      "category_matched": "you can now",
+      "is_new": false
+    },
+    {
+      "id": "671b0fc2d3316681",
+      "company_id": "supabase",
+      "date": "2023-12-13",
+      "date_raw": "Dec 13, 2023",
+      "title": "Platform updates: October 2022",
+      "description": "The new versions of our two most popular SDKs have been fully released. It couldn’t have happened without our amazing community, thanks to everyone involved. Now, it’s time to build 🛠 Try supabase-js V2 Try flutter-supabase V1  Next.js is all the rage right now 🔥 Next.js Conf raised the bar for dev conferences. We had the honor of being a Gold Sponsor, so we revamped our Next.js Quickstart guide to include our pre-built Auth UI and Auth Helpers. And Next.js 13 was announced! Making it extremely easy to fetch and cache data from our Serverless API . So we put together an example to try it out .  The Auth team published an in-depth doc explaining how Supabase Auth supports server-side rendering. Includes an explanation of the authentication flow and answers to some of the more common questions. Read the docs .  Do you have 100% code coverage? Probably not, because that’s usually the last thing you think of, but definitely not if you don’t have database tests. We just shipped a framework for Database Tests which makes it incredibly easy to test your database using pgTAP an pg_prove. Read the docs .  Functions now support GET requests! Other HTTP verbs such as PUT, PATCH, and DELETE are supported too. Check this example",
+      "url": "https://supabase.com/changelog/19697-platform-updates-october-2022",
+      "category": "Bug Fix",
+      "category_matched": "patch",
+      "is_new": false
+    },
+    {
+      "id": "12aed1ffd31c6243",
+      "company_id": "supabase",
+      "date": "2023-12-13",
+      "date_raw": "Dec 13, 2023",
+      "title": "Supavisor 1.0",
+      "description": "Supavisor 1.0 is released. Rollout to Supabase hosted projects planned for next week. Notable changes include: See the full changelog: https://github.com/supabase/supavisor/releases/tag/v1.0.0",
+      "url": "https://supabase.com/changelog/19669-supavisor-1-0",
+      "category": "Improvement",
+      "category_matched": "(default fallback)",
+      "is_new": false
+    },
+    {
+      "id": "3152c11cd6338dbe",
+      "company_id": "supabase",
+      "date": "2023-12-13",
+      "date_raw": "Dec 13, 2023",
+      "title": "Platform update January 2023",
+      "description": "The first month of the year was very productive here at Supabase. Here is a highlight of what we shipped during January:   pgvector is a popular PostgreSQL extension for storing embeddings and performing vector similarity search. It was one of the most requested extensions by the AI/ML community and is now available thanks to gregnr . Read the announcement   Greg wasted no time and took pgvector for a spin, he combined it with OpenAI to build Supabase Clippy, a next-generation doc search. The first implementation is a 1-week MVP and fully open source, so you can build on top of it.   We have released extensive reference docs for C# and Python, detailing every object and method. What are you going to build?   Views, Materialized Views, and Foreign Tables are three database objects that provide a powerful way to access and organize and transform data without duplication. Read the docs   WebP is a modern image format that provides superior lossless and lossy compression for images on the web. We are enabling format conversion by default for anyone who has Image Transformations. You can opt out by including format: origin in the transformation parameters. Read the docs - Postgres Extension: Another powerful and time-tested extension, pg_repack, is added to Supabase. [PR] - Auth: Multi-tab session support using the new browser BroadcastChannel API. If a user logs out on one tab, they will now be logged out on all tabs. [PR] - Postgres: Superior speed with lz4 database compression. [PR] - Postgres: Use ICU locales and collations for text attribute ordering in database queries. [PR] - Docs: New guide on scheduling functions with pg_cron. [Guide] - Edge Functions: You can now download source codes of deployed edge functions from the CLI. [Doc]",
+      "url": "https://supabase.com/changelog/19699-platform-update-january-2023",
+      "category": "New Feature",
+      "category_matched": "now available",
+      "is_new": false
     },
     {
       "id": "609411ff695f04c3",
@@ -3484,27 +3448,27 @@ window.DASHBOARD_DATA = {
       "is_new": false
     },
     {
-      "id": "cebe4adabf758d5f",
+      "id": "e0c6476a633bbf47",
       "company_id": "supabase",
       "date": "2023-12-13",
       "date_raw": "Dec 13, 2023",
-      "title": "April Beta 2021",
-      "description": "This month was a \"gardening\" month for Supabase. The team focused on stability, security, and community support. Check out what we were working on below, as well as some incredible Community contributions. This is also available as a blog post and a video demo . We're a developer tool, which means that Dark Mode is extremely popular .  While Dark mode is great, for some people it's not an option. Dark Mode is difficult to use for developers with astigmatisms, or even just working in brightly-lit environments. So today we're shipping Light Mode. Access it in the settings of your Dashboard .  With the help of the community, we started internationalizing our main repository:  We released Storage Api docs built using OpenAPI (swagger).  We open-sourced a server which keeps any Postgres database in sync with Stripe. This is experimental only. We're evaluating other tools such as Singer , which provide a more general solution (but are less \"realtime\"), and we're opening it up here to gather feedback.  One of the most powerful Postgres features is \"recursive CTEs\" which can be used for nested items (comments, pages, friend-graphs). @lawrencecchen has built a full Threaded Comments demo which you can Deploy with a single click . Want to add comments to your blog with Full Text Search ? Just use Postgres.  It looks like @burggraf2 got tired of waiting for us to ship Functions, and decided to build a whole JS ecosystem within his Supabase database. If you want to write PG functions in JS, import remote libraries from the web, and console log to your browser, check out this SupaScript repo . Supabase Github Star Growth  Source: repository.surf/supabase If you want to keep up to date, make sure you subscribe to our YouTube channel or follow us on Twitter . You might have noticed our Dashboard slowly changing (improving), as we migrate the components out to our open source UI Library . This progression is an important step towards offering a UI for Local Development and Self Hosting . We're also working on our Workflows engine . This is quite a large task, but we're making progress and aiming to ship sometime in July. We started hiring .",
-      "url": "https://supabase.com/changelog/19688-april-beta-2021",
-      "category": "Improvement",
-      "category_matched": "(default fallback)",
+      "title": "Platform updates: August 2023",
+      "description": "pgvector v0.5.0 adds Hierarchical Navigable Small World (HNSW), a new type of index that ensures lightning-fast vector searches, especially in high-dimensional spaces and embeddings. Blog post  We are all about open source collaboration, and Hugging Face is one of the open source communities we admire most. That’s why we've added Hugging Face support in our Python Vector Client and Edge Functions (Javascript).  The CLI received some serious upgrades including observability tools, streamlined backups, and enhanced migrations. But that's not all – the big game-changer is the introduction of Supabase branching which we’re rolling out to selected customers.  Supabase Studio brings some huge new features, including AI SQL editor, Schema diagrams, Wrappers UI, and a lot more!  With the release of OAuth2 applications, we've made it easier than ever for our partners to extend the Supabase platform with useful tooling.  The New Supabase x Vercel integration streamlines the process of creating, deploying, and maintaining web applications with several enhancements. Plus, it fully supports the App Router in Next.js ▲ Blog post  Supavisor is a scalable, cloud-native Postgres connection pooler written in Elixir. It has been developed with multi-tenancy in mind, handling millions of connections without significant overhead or latency. We’re rolling it out to every database on our platform.  Launch Week is an event for our community, so it’s a good time to look back at what happened in the last months (spoiler: a lot). Blog post HIPAA and SOC2 Type 2  Supabase is officially SOC2 Type 2 and HIPAA compliant! In this write-up, we offer insights into what you can expect if you’re planning to go through the same process. Blog post Shipping doesn’t stop here at Supabase! We are back in full shipping mode and already thinking about the next LW. These are some of the things we’ve been working on:",
+      "url": "https://supabase.com/changelog/19704-platform-updates-august-2023",
+      "category": "New Feature",
+      "category_matched": "launch",
       "is_new": false
     },
     {
-      "id": "d67121e88d373afe",
+      "id": "6ce6bfc46b4f2b02",
       "company_id": "supabase",
       "date": "2023-12-13",
       "date_raw": "Dec 13, 2023",
-      "title": "Platform updates: October 2023",
-      "description": "We've released @supabase/ssr , which makes it super easy to use cookies for storing user sessions. We’ve updated npx create-next-app -e with-supabase to use @supabase/ssr and made it compatible with Next.js 14. Read the blog post .  pgvector is becoming the vector store of choice for developers. We’ve put it to the test against Pinecone and found that it performs better on cost and query throughput, without sacrificing accuracy. See the full benchmarks  You can now manage Storage buckets with the Supabase CLI: Managing Storage buckets with CLI works best if there are less than 100k objects in your bucket and each of them is smaller than 20MB. Reference docs are here .  Supabase Studio is improved many times per day, here is some of what's new: Check them out .  Secure your Supabase account with Multi-Factor Authentication. You can now add a time-based one-time password (TOTP), managed by apps such as 1Password, Authy, Google Authenticator or Apple's Keychain. Check out the doc",
-      "url": "https://supabase.com/changelog/19705-platform-updates-october-2023",
+      "title": "Platform Update September 2022",
+      "description": "We did something a bit strange during September - we didn't work on features. Quite the opposite. After Launch Week we did three subsequent weeks of Kaizen , a term we use internally to deliver constant and incremental improvement. Each week had a different focus: It's pretty rare for a company to stop feature development altogether, but luckily we're just a bunch of developers so we all know the pain of technical debt. After 5 Launch Weeks, working on testing and backlogs feels like a bit of a relief. We saw a lot of progress across our Open Issues - closing over 250 issues and 50 Pull Requests.   We launched the new Auth UI on Product Hunt! Auth UI is a pre-built React component for authenticating users with Supabase Auth. It supports custom themes and extensible styles to match your brand and aesthetic. Check out the launch.  If you've ever wondered, \"can I run Postgres inside a browser, using an embeddable Linux Virtual Machine?\", wonder no longer. With our friends at Snaplet , we've released an open source Postgres WASM. Read the blog post Comment on Hacker News Visit the repo: Snaplet | Supabase We're making some changes to the way the Dashboard interacts with your database. These changes simplify the database permissions so that it's easier for you to migrate in and out of Supabase, and they reduce the security surface area considerably. The change will be applied automatically in November, or you can run it today via the Dashboard. Review the Security Notice .",
+      "url": "https://supabase.com/changelog/19696-platform-update-september-2022",
       "category": "New Feature",
-      "category_matched": "new:",
+      "category_matched": "launch",
       "is_new": false
     },
     {
@@ -3532,13 +3496,85 @@ window.DASHBOARD_DATA = {
       "is_new": false
     },
     {
-      "id": "12aed1ffd31c6243",
+      "id": "ebb1419ec4f9b63e",
       "company_id": "supabase",
       "date": "2023-12-13",
       "date_raw": "Dec 13, 2023",
-      "title": "Supavisor 1.0",
-      "description": "Supavisor 1.0 is released. Rollout to Supabase hosted projects planned for next week. Notable changes include: See the full changelog: https://github.com/supabase/supavisor/releases/tag/v1.0.0",
-      "url": "https://supabase.com/changelog/19669-supavisor-1-0",
+      "title": "October Beta 2021",
+      "description": "Three new Auth providers, multi-schema support, and we're gearing up for another Launch Week. Let's dive into what's been happening at Supabase during the month of October. This is also available as a blog post and a video demo . Thanks to @HarryET and our friends at MessageBird we have 3 new Auth providers this month: Slack , Spotify , and MessageBird phone logins. Browse data in any database schema using the Schema switcher in the Dashbaord. You can access any schema with your API, after enabling access in the Dashboard. Docs . We have a TON of new guides, with videos too. Learn about PostgreSQL Functions. Docs . https://youtu.be/MJZCCpCYEqk Learn about all the exciting feature of Auth within Supabase. Docs . https://youtu.be/6ow_jW4epf8 Learn more about the power of PostgREST for RESTful APIs. Docs . https://youtu.be/rPAJJFdtPw0  There was a lot of activity this month. Supabase attended the Jamstack conf. Watch us catch up with Matt, the cofounder of Netlify (minute 8). https://youtu.be/phC14xfwvjc And Jon made a guest appearance at this year's amazing Next.js Conf . https://youtu.be/GpXEMB1pDRE We hit 20K stars!! 21,268 to be exact: github.com/supabase/supabase Source: repository.surf/supabase Check out some of our other community stats in our latest Series A Blog Post . We had Launch Week numero uno in March, and the sequel \" Launch Week II: the SQL \" in July. Now we're going even bigger with the third installment: Launch Week III: The Trilogy . Join us on 29th November on our Discord .",
+      "url": "https://supabase.com/changelog/19694-october-beta-2021",
+      "category": "New Feature",
+      "category_matched": "launch",
+      "is_new": false
+    },
+    {
+      "id": "eb5c72d8887b7d79",
+      "company_id": "supabase",
+      "date": "2023-12-13",
+      "date_raw": "Dec 13, 2023",
+      "title": "Platform Updates November 2022",
+      "description": "Launch Week 6 is just around the corner! We’re saving most of November’s updated as a surprise for Launch Week, but we still had time to ship some goodies this month.  Next week, we go all out for LW6. It’s 5 days of shipping, including major features requested by the community. You don’t want to miss a thing, so make sure to claim your free ticket (and you might win some very special SupaSwag). Get your ticket  It’s here! The much-awaited Remix Auth Helpers make server-side auth even easier and with a better experience. Up to date with supabase-js V2 and can be used with Typescript. Read the docs  We launched a new YouTube series, Edgy Edge Functions , where we take a deep look at a new function every week. Plus, we published three new functions examples: Generate OG Images , Build API servers using Oak , and Generate Screenshots using Puppeteer . NextAuth Supabase Adapter. Docs . This allows you to run NextAuth as your authentication server while storing user and session data in a dedicated next_auth schema in your Supabase Database. Complete with support for RLS . Do note that NextAuth is a standalone Authentication server that does not interface with Supabase Auth and therefore provides a different feature set. Fixed two issues with the supabase.auth.signOut function: cookies not clearing properly and session not removed . You can now customize magic links by providing access to the {{ .TokenHash }} . PR Now you can do redirects from your functions. PR Conda support ( conda install -c conda-forge supabase and everything else in py)",
+      "url": "https://supabase.com/changelog/19698-platform-updates-november-2022",
+      "category": "Bug Fix",
+      "category_matched": "fix",
+      "is_new": false
+    },
+    {
+      "id": "d9b81a3dc5f674f3",
+      "company_id": "supabase",
+      "date": "2023-12-13",
+      "date_raw": "Dec 13, 2023",
+      "title": "Platform update September 2023",
+      "description": "You can now broadcast Realtime messages to all your connected users by simply using a REST API call, removing the need to connect to a WebSocket. This will be especially useful with our Edge Functions! Broadcast docs  Less than two months ago, we announced Supavisor, our own Postgres connection pooler that handles millions of connections. It’s now available in all new projects. You can continue using pgbouncer alongside Supavisor, however, it will be deprecated effective January 15th, 2024. Learn more With IPv4 addresses becoming increasingly scarce and cloud providers starting to charge for it, we won’t be assigning IPv4 addresses to Supabase projects from January 15th, 2024. [db.projectref.supabase.co](http://db.projectref.supabase.co) will start resolving to a IPv6 address instead. If you plan on connecting to your database directly, you must ensure that your network can communicate over IPv6. Supavisor will continue to return IPv4 addresses, so you can update your applications to connect to Supavisor instead. Learn more  Introducing the latest addition to our Wrappers lineup: Airtable! You can use it to query data from your Airtable bases and tables directly from Postgres: Read the Airtable Wrapper docs Learn about Wrappers  Supabase Studio is under constant improvement, here is what’s new: Try them out  Added HNSW support inside Vecs, our Python library for pgvector . Vecs automatically creates schemas and collections inside your database, making it one of the easiest ways to get started with pgvector . Read the HNSW docs",
+      "url": "https://supabase.com/changelog/19706-platform-update-september-2023",
+      "category": "Breaking Change",
+      "category_matched": "deprecat",
+      "is_new": false
+    },
+    {
+      "id": "78a16f2d89cb78bc",
+      "company_id": "supabase",
+      "date": "2023-12-13",
+      "date_raw": "Dec 13, 2023",
+      "title": "Platform Update February 2023",
+      "description": "The most popular GraphQL IDE/API explorer is now built into the dashboard! You can now explore and query your GraphQL API produced by pg_graphql . Try it now .  We've updated our Docs search functionality to use pgvector + OpenAI. Still no cease and desist from Microsoft, so you can continue to ask Clippy any Supabase-specific questions 📎💚 Ask Clippy.  Do you use multiple Edge Functions in your project? Then celebrate! Supabase CLI 1.36+ now supports serving multiple Edge Functions at the same time. To enable the feature, just run supabase functions serve in your project. Check the docs.  We rewrote the Postgres Dockerfile with multi-stage builds so that each extension is compiled in its own separate stage. This reduces the size of the image from 1.3GB to 250MB, enabling a much faster boot time. See it yourself  We've improved database role management. You can create, update, and delete database roles through the dashboard. Just one small step towards column-level security Check it out.  API docs got a light touchup and were moved to the table editor. You can now look up API methods and generate & download type files right there ✨ Check it out. Postgres Extensions : We're rolling out some fixes for several Postgres extensions. Check your Dashboard notifications to see if you need to take any actions. Auth : Added full OpenAPI 3.0 spec which provides a comprehensive overview of the API with documentation on each request. PR Database : supabase-js now infers the response type from your query. If the inferred type is incorrect, you can use .returns<MyType>() to override it. Doc Dashboard : Improved database roles management, you can now create, update and delete database roles through the dashboard. Dashboard Dashboard : We've provided a reference panel showing all available paths that can be queried from each respective source that improves the Logs Explorer experience. Dashboard - Edge Functions : upgraded to Deno 1.30.3, that supports TypeScript 4.9.x and introduces satisfies . Thanks to Benjamin Dobell 🙏. PR",
+      "url": "https://supabase.com/changelog/19700-platform-update-february-2023",
+      "category": "Bug Fix",
+      "category_matched": "fix",
+      "is_new": false
+    },
+    {
+      "id": "d7d288290b86c17c",
+      "company_id": "supabase",
+      "date": "2023-12-13",
+      "date_raw": "Dec 13, 2023",
+      "title": "September Beta 2021",
+      "description": "Did you know it's been 2 years since the first commit to Realtime, our real-time engine for Postgres? Before we even existed as a company! We spent this month improving docs and content content, improving UX, and onboarding Developer Advocates !  To kick off Hacktoberfest , another Supabase Hackathon is happening right now . You've got another 7 days to be in to win a limited edition t-shirt. We added support for AbortController in our Javascript library so that you can abort long-running queries. [ Docs ] We've made a number of changes to the Dashboard to expose some great features of PostgreSQL including: We've improved the column Type field so that it supports your custom types . We've made it simple to add a unique constraint. By popular request, you can now view all columns in a table at a glance and edit them in bulk. We updated our grid to support relationships across multiple schemas. We've revamped the Auth docs - The docs are now broken down into Authentication and Authorization , and organized alongside our Deep Dive series. Low Code demo, Using Supabase with Clutch.io - @_dijonmusters ran a session at General Assembly showing how to use these two tools together to create apps using a low code approach. https://youtu.be/5fsKMTeBKKY There was a lot of new content this month. We hit 16.5k followers. Follow us there for advance frontend tips and 👁️⚡👁️ Not far from 20K stars: github.com/supabase/supabase Source: repository.surf/supabase Our Discord is growing fast. Come hangout with 3500+ developers building on Supabase today: discord.supabase.com We're Hiring SREs . We're fully remote and we love Open Source. See open roles . We're warming up for another Launch Week! Last time was \" Launch Week II: the SQL \". We're going to need another month to come up with a good pun again, so we'll aim for November.",
+      "url": "https://supabase.com/changelog/19693-september-beta-2021",
+      "category": "New Feature",
+      "category_matched": "you can now",
+      "is_new": false
+    },
+    {
+      "id": "d67121e88d373afe",
+      "company_id": "supabase",
+      "date": "2023-12-13",
+      "date_raw": "Dec 13, 2023",
+      "title": "Platform updates: October 2023",
+      "description": "We've released @supabase/ssr , which makes it super easy to use cookies for storing user sessions. We’ve updated npx create-next-app -e with-supabase to use @supabase/ssr and made it compatible with Next.js 14. Read the blog post .  pgvector is becoming the vector store of choice for developers. We’ve put it to the test against Pinecone and found that it performs better on cost and query throughput, without sacrificing accuracy. See the full benchmarks  You can now manage Storage buckets with the Supabase CLI: Managing Storage buckets with CLI works best if there are less than 100k objects in your bucket and each of them is smaller than 20MB. Reference docs are here .  Supabase Studio is improved many times per day, here is some of what's new: Check them out .  Secure your Supabase account with Multi-Factor Authentication. You can now add a time-based one-time password (TOTP), managed by apps such as 1Password, Authy, Google Authenticator or Apple's Keychain. Check out the doc",
+      "url": "https://supabase.com/changelog/19705-platform-updates-october-2023",
+      "category": "New Feature",
+      "category_matched": "new:",
+      "is_new": false
+    },
+    {
+      "id": "cebe4adabf758d5f",
+      "company_id": "supabase",
+      "date": "2023-12-13",
+      "date_raw": "Dec 13, 2023",
+      "title": "April Beta 2021",
+      "description": "This month was a \"gardening\" month for Supabase. The team focused on stability, security, and community support. Check out what we were working on below, as well as some incredible Community contributions. This is also available as a blog post and a video demo . We're a developer tool, which means that Dark Mode is extremely popular .  While Dark mode is great, for some people it's not an option. Dark Mode is difficult to use for developers with astigmatisms, or even just working in brightly-lit environments. So today we're shipping Light Mode. Access it in the settings of your Dashboard .  With the help of the community, we started internationalizing our main repository:  We released Storage Api docs built using OpenAPI (swagger).  We open-sourced a server which keeps any Postgres database in sync with Stripe. This is experimental only. We're evaluating other tools such as Singer , which provide a more general solution (but are less \"realtime\"), and we're opening it up here to gather feedback.  One of the most powerful Postgres features is \"recursive CTEs\" which can be used for nested items (comments, pages, friend-graphs). @lawrencecchen has built a full Threaded Comments demo which you can Deploy with a single click . Want to add comments to your blog with Full Text Search ? Just use Postgres.  It looks like @burggraf2 got tired of waiting for us to ship Functions, and decided to build a whole JS ecosystem within his Supabase database. If you want to write PG functions in JS, import remote libraries from the web, and console log to your browser, check out this SupaScript repo . Supabase Github Star Growth  Source: repository.surf/supabase If you want to keep up to date, make sure you subscribe to our YouTube channel or follow us on Twitter . You might have noticed our Dashboard slowly changing (improving), as we migrate the components out to our open source UI Library . This progression is an important step towards offering a UI for Local Development and Self Hosting . We're also working on our Workflows engine . This is quite a large task, but we're making progress and aiming to ship sometime in July. We started hiring .",
+      "url": "https://supabase.com/changelog/19688-april-beta-2021",
       "category": "Improvement",
       "category_matched": "(default fallback)",
       "is_new": false
@@ -3556,42 +3592,6 @@ window.DASHBOARD_DATA = {
       "is_new": false
     },
     {
-      "id": "d7d288290b86c17c",
-      "company_id": "supabase",
-      "date": "2023-12-13",
-      "date_raw": "Dec 13, 2023",
-      "title": "September Beta 2021",
-      "description": "Did you know it's been 2 years since the first commit to Realtime, our real-time engine for Postgres? Before we even existed as a company! We spent this month improving docs and content content, improving UX, and onboarding Developer Advocates !  To kick off Hacktoberfest , another Supabase Hackathon is happening right now . You've got another 7 days to be in to win a limited edition t-shirt. We added support for AbortController in our Javascript library so that you can abort long-running queries. [ Docs ] We've made a number of changes to the Dashboard to expose some great features of PostgreSQL including: We've improved the column Type field so that it supports your custom types . We've made it simple to add a unique constraint. By popular request, you can now view all columns in a table at a glance and edit them in bulk. We updated our grid to support relationships across multiple schemas. We've revamped the Auth docs - The docs are now broken down into Authentication and Authorization , and organized alongside our Deep Dive series. Low Code demo, Using Supabase with Clutch.io - @_dijonmusters ran a session at General Assembly showing how to use these two tools together to create apps using a low code approach. https://youtu.be/5fsKMTeBKKY There was a lot of new content this month. We hit 16.5k followers. Follow us there for advance frontend tips and 👁️⚡👁️ Not far from 20K stars: github.com/supabase/supabase Source: repository.surf/supabase Our Discord is growing fast. Come hangout with 3500+ developers building on Supabase today: discord.supabase.com We're Hiring SREs . We're fully remote and we love Open Source. See open roles . We're warming up for another Launch Week! Last time was \" Launch Week II: the SQL \". We're going to need another month to come up with a good pun again, so we'll aim for November.",
-      "url": "https://supabase.com/changelog/19693-september-beta-2021",
-      "category": "New Feature",
-      "category_matched": "you can now",
-      "is_new": false
-    },
-    {
-      "id": "3152c11cd6338dbe",
-      "company_id": "supabase",
-      "date": "2023-12-13",
-      "date_raw": "Dec 13, 2023",
-      "title": "Platform update January 2023",
-      "description": "The first month of the year was very productive here at Supabase. Here is a highlight of what we shipped during January:  pgvector is a popular PostgreSQL extension for storing embeddings and performing vector similarity search. It was one of the most requested extensions by the AI/ML community and is now available thanks to gregnr . Read the announcement  Greg wasted no time and took pgvector for a spin, he combined it with OpenAI to build Supabase Clippy, a next-generation doc search. The first implementation is a 1-week MVP and fully open source, so you can build on top of it.  We have released extensive reference docs for C# and Python, detailing every object and method. What are you going to build?  Views, Materialized Views, and Foreign Tables are three database objects that provide a powerful way to access and organize and transform data without duplication. Read the docs  WebP is a modern image format that provides superior lossless and lossy compression for images on the web. We are enabling format conversion by default for anyone who has Image Transformations. You can opt out by including format: origin in the transformation parameters. Read the docs - Postgres Extension: Another powerful and time-tested extension, pg_repack, is added to Supabase. [PR] - Auth: Multi-tab session support using the new browser BroadcastChannel API. If a user logs out on one tab, they will now be logged out on all tabs. [PR] - Postgres: Superior speed with lz4 database compression. [PR] - Postgres: Use ICU locales and collations for text attribute ordering in database queries. [PR] - Docs: New guide on scheduling functions with pg_cron. [Guide] - Edge Functions: You can now download source codes of deployed edge functions from the CLI. [Doc]",
-      "url": "https://supabase.com/changelog/19699-platform-update-january-2023",
-      "category": "New Feature",
-      "category_matched": "now available",
-      "is_new": false
-    },
-    {
-      "id": "925d25086e3fc3ad",
-      "company_id": "supabase",
-      "date": "2023-12-13",
-      "date_raw": "Dec 13, 2023",
-      "title": "Platform updates: April 2023",
-      "description": "Logflare is the hub of analytics streams for Supabase. We are open sourcing it so that you can self-host your own Logging infrastructure. Blog Post Video overview  You can now self-host Edge Functions and run them in local development using our new Edge Runtime. We published a guide showing how to self-host Edge Functions with Fly and what more is coming ⚡ Blog post Video overview  Supabase Storage received many of the most requested features from our users: Resumable Uploads, Quality Filters, Next.js support, and WebP support. Blog post Video overview  On day 4, we introduced SSO with SAML 2.0, PKCE, and Sign in with Apple for iOS. It felt like acronym day, but it was actually Auth day! Blog post Video overview  Supabase Studio got a major upgrade that goes from redesigns to improved developer experience, and new tools. We have the features people have been asking for and new capabilities that will change the way you work. Blog Post Video overview  database.dev fills the same role for PostgreSQL as npm for JavaScript or pip for Python, it enables publishing libraries and applications for repeatable deployment. Our goal is to create an open ecosystem for packaging and discovering SQL. Blog post",
-      "url": "https://supabase.com/changelog/19701-platform-updates-april-2023",
-      "category": "New Feature",
-      "category_matched": "you can now",
-      "is_new": false
-    },
-    {
       "id": "a624b8dd1208ad1c",
       "company_id": "supabase",
       "date": "2023-12-13",
@@ -3601,54 +3601,6 @@ window.DASHBOARD_DATA = {
       "url": "https://supabase.com/changelog/19695-platform-updates-30-nov-2021",
       "category": "Breaking Change",
       "category_matched": "breaking change",
-      "is_new": false
-    },
-    {
-      "id": "e0c6476a633bbf47",
-      "company_id": "supabase",
-      "date": "2023-12-13",
-      "date_raw": "Dec 13, 2023",
-      "title": "Platform updates: August 2023",
-      "description": "pgvector v0.5.0 adds Hierarchical Navigable Small World (HNSW), a new type of index that ensures lightning-fast vector searches, especially in high-dimensional spaces and embeddings. Blog post  We are all about open source collaboration, and Hugging Face is one of the open source communities we admire most. That’s why we've added Hugging Face support in our Python Vector Client and Edge Functions (Javascript).  The CLI received some serious upgrades including observability tools, streamlined backups, and enhanced migrations. But that's not all – the big game-changer is the introduction of Supabase branching which we’re rolling out to selected customers.  Supabase Studio brings some huge new features, including AI SQL editor, Schema diagrams, Wrappers UI, and a lot more!  With the release of OAuth2 applications, we've made it easier than ever for our partners to extend the Supabase platform with useful tooling.  The New Supabase x Vercel integration streamlines the process of creating, deploying, and maintaining web applications with several enhancements. Plus, it fully supports the App Router in Next.js ▲ Blog post  Supavisor is a scalable, cloud-native Postgres connection pooler written in Elixir. It has been developed with multi-tenancy in mind, handling millions of connections without significant overhead or latency. We’re rolling it out to every database on our platform.  Launch Week is an event for our community, so it’s a good time to look back at what happened in the last months (spoiler: a lot). Blog post HIPAA and SOC2 Type 2  Supabase is officially SOC2 Type 2 and HIPAA compliant! In this write-up, we offer insights into what you can expect if you’re planning to go through the same process. Blog post Shipping doesn’t stop here at Supabase! We are back in full shipping mode and already thinking about the next LW. These are some of the things we’ve been working on:",
-      "url": "https://supabase.com/changelog/19704-platform-updates-august-2023",
-      "category": "New Feature",
-      "category_matched": "launch",
-      "is_new": false
-    },
-    {
-      "id": "78a16f2d89cb78bc",
-      "company_id": "supabase",
-      "date": "2023-12-13",
-      "date_raw": "Dec 13, 2023",
-      "title": "Platform Update February 2023",
-      "description": "The most popular GraphQL IDE/API explorer is now built into the dashboard! You can now explore and query your GraphQL API produced by pg_graphql . Try it now .  We've updated our Docs search functionality to use pgvector + OpenAI. Still no cease and desist from Microsoft, so you can continue to ask Clippy any Supabase-specific questions 📎💚 Ask Clippy.  Do you use multiple Edge Functions in your project? Then celebrate! Supabase CLI 1.36+ now supports serving multiple Edge Functions at the same time. To enable the feature, just run supabase functions serve in your project. Check the docs.  We rewrote the Postgres Dockerfile with multi-stage builds so that each extension is compiled in its own separate stage. This reduces the size of the image from 1.3GB to 250MB, enabling a much faster boot time. See it yourself  We've improved database role management. You can create, update, and delete database roles through the dashboard. Just one small step towards column-level security Check it out.  API docs got a light touchup and were moved to the table editor. You can now look up API methods and generate & download type files right there ✨ Check it out. Postgres Extensions : We're rolling out some fixes for several Postgres extensions. Check your Dashboard notifications to see if you need to take any actions. Auth : Added full OpenAPI 3.0 spec which provides a comprehensive overview of the API with documentation on each request. PR Database : supabase-js now infers the response type from your query. If the inferred type is incorrect, you can use .returns<MyType>() to override it. Doc Dashboard : Improved database roles management, you can now create, update and delete database roles through the dashboard. Dashboard Dashboard : We've provided a reference panel showing all available paths that can be queried from each respective source that improves the Logs Explorer experience. Dashboard - Edge Functions : upgraded to Deno 1.30.3, that supports TypeScript 4.9.x and introduces satisfies . Thanks to Benjamin Dobell 🙏. PR",
-      "url": "https://supabase.com/changelog/19700-platform-update-february-2023",
-      "category": "Bug Fix",
-      "category_matched": "fix",
-      "is_new": false
-    },
-    {
-      "id": "eb5c72d8887b7d79",
-      "company_id": "supabase",
-      "date": "2023-12-13",
-      "date_raw": "Dec 13, 2023",
-      "title": "Platform Updates November 2022",
-      "description": "Launch Week 6 is just around the corner! We’re saving most of November’s updated as a surprise for Launch Week, but we still had time to ship some goodies this month.  Next week, we go all out for LW6. It’s 5 days of shipping, including major features requested by the community. You don’t want to miss a thing, so make sure to claim your free ticket (and you might win some very special SupaSwag). Get your ticket  It’s here! The much-awaited Remix Auth Helpers make server-side auth even easier and with a better experience. Up to date with supabase-js V2 and can be used with Typescript. Read the docs  We launched a new YouTube series, Edgy Edge Functions , where we take a deep look at a new function every week. Plus, we published three new functions examples: Generate OG Images , Build API servers using Oak , and Generate Screenshots using Puppeteer . NextAuth Supabase Adapter. Docs . This allows you to run NextAuth as your authentication server while storing user and session data in a dedicated next_auth schema in your Supabase Database. Complete with support for RLS . Do note that NextAuth is a standalone Authentication server that does not interface with Supabase Auth and therefore provides a different feature set. Fixed two issues with the supabase.auth.signOut function: cookies not clearing properly and session not removed . You can now customize magic links by providing access to the {{ .TokenHash }} . PR Now you can do redirects from your functions. PR Conda support ( conda install -c conda-forge supabase and everything else in py)",
-      "url": "https://supabase.com/changelog/19698-platform-updates-november-2022",
-      "category": "Bug Fix",
-      "category_matched": "fix",
-      "is_new": false
-    },
-    {
-      "id": "671b0fc2d3316681",
-      "company_id": "supabase",
-      "date": "2023-12-13",
-      "date_raw": "Dec 13, 2023",
-      "title": "Platform updates: October 2022",
-      "description": "The new versions of our two most popular SDKs have been fully released. It couldn’t have happened without our amazing community, thanks to everyone involved. Now, it’s time to build 🛠 Try supabase-js V2 Try flutter-supabase V1  Next.js is all the rage right now 🔥 Next.js Conf raised the bar for dev conferences. We had the honor of being a Gold Sponsor, so we revamped our Next.js Quickstart guide to include our pre-built Auth UI and Auth Helpers. And Next.js 13 was announced! Making it extremely easy to fetch and cache data from our Serverless API . So we put together an example to try it out .  The Auth team published an in-depth doc explaining how Supabase Auth supports server-side rendering. Includes an explanation of the authentication flow and answers to some of the more common questions. Read the docs .  Do you have 100% code coverage? Probably not, because that’s usually the last thing you think of, but definitely not if you don’t have database tests. We just shipped a framework for Database Tests which makes it incredibly easy to test your database using pgTAP an pg_prove. Read the docs .  Functions now support GET requests! Other HTTP verbs such as PUT, PATCH, and DELETE are supported too. Check this example",
-      "url": "https://supabase.com/changelog/19697-platform-updates-october-2022",
-      "category": "Bug Fix",
-      "category_matched": "patch",
       "is_new": false
     },
     {
@@ -3664,30 +3616,6 @@ window.DASHBOARD_DATA = {
       "is_new": false
     },
     {
-      "id": "6ce6bfc46b4f2b02",
-      "company_id": "supabase",
-      "date": "2023-12-13",
-      "date_raw": "Dec 13, 2023",
-      "title": "Platform Update September 2022",
-      "description": "We did something a bit strange during September - we didn't work on features. Quite the opposite. After Launch Week we did three subsequent weeks of Kaizen , a term we use internally to deliver constant and incremental improvement. Each week had a different focus: It's pretty rare for a company to stop feature development altogether, but luckily we're just a bunch of developers so we all know the pain of technical debt. After 5 Launch Weeks, working on testing and backlogs feels like a bit of a relief. We saw a lot of progress across our Open Issues - closing over 250 issues and 50 Pull Requests.   We launched the new Auth UI on Product Hunt! Auth UI is a pre-built React component for authenticating users with Supabase Auth. It supports custom themes and extensible styles to match your brand and aesthetic. Check out the launch.  If you've ever wondered, \"can I run Postgres inside a browser, using an embeddable Linux Virtual Machine?\", wonder no longer. With our friends at Snaplet , we've released an open source Postgres WASM. Read the blog post Comment on Hacker News Visit the repo: Snaplet | Supabase We're making some changes to the way the Dashboard interacts with your database. These changes simplify the database permissions so that it's easier for you to migrate in and out of Supabase, and they reduce the security surface area considerably. The change will be applied automatically in November, or you can run it today via the Dashboard. Review the Security Notice .",
-      "url": "https://supabase.com/changelog/19696-platform-update-september-2022",
-      "category": "New Feature",
-      "category_matched": "launch",
-      "is_new": false
-    },
-    {
-      "id": "ebb1419ec4f9b63e",
-      "company_id": "supabase",
-      "date": "2023-12-13",
-      "date_raw": "Dec 13, 2023",
-      "title": "October Beta 2021",
-      "description": "Three new Auth providers, multi-schema support, and we're gearing up for another Launch Week. Let's dive into what's been happening at Supabase during the month of October. This is also available as a blog post and a video demo . Thanks to @HarryET and our friends at MessageBird we have 3 new Auth providers this month: Slack , Spotify , and MessageBird phone logins. Browse data in any database schema using the Schema switcher in the Dashbaord. You can access any schema with your API, after enabling access in the Dashboard. Docs . We have a TON of new guides, with videos too. Learn about PostgreSQL Functions. Docs . https://youtu.be/MJZCCpCYEqk Learn about all the exciting feature of Auth within Supabase. Docs . https://youtu.be/6ow_jW4epf8 Learn more about the power of PostgREST for RESTful APIs. Docs . https://youtu.be/rPAJJFdtPw0  There was a lot of activity this month. Supabase attended the Jamstack conf. Watch us catch up with Matt, the cofounder of Netlify (minute 8). https://youtu.be/phC14xfwvjc And Jon made a guest appearance at this year's amazing Next.js Conf . https://youtu.be/GpXEMB1pDRE We hit 20K stars!! 21,268 to be exact: github.com/supabase/supabase Source: repository.surf/supabase Check out some of our other community stats in our latest Series A Blog Post . We had Launch Week numero uno in March, and the sequel \" Launch Week II: the SQL \" in July. Now we're going even bigger with the third installment: Launch Week III: The Trilogy . Join us on 29th November on our Discord .",
-      "url": "https://supabase.com/changelog/19694-october-beta-2021",
-      "category": "New Feature",
-      "category_matched": "launch",
-      "is_new": false
-    },
-    {
       "id": "50fc6b495ce1bea5",
       "company_id": "supabase",
       "date": "2023-12-13",
@@ -3700,18 +3628,6 @@ window.DASHBOARD_DATA = {
       "is_new": false
     },
     {
-      "id": "d9b81a3dc5f674f3",
-      "company_id": "supabase",
-      "date": "2023-12-13",
-      "date_raw": "Dec 13, 2023",
-      "title": "Platform update September 2023",
-      "description": "You can now broadcast Realtime messages to all your connected users by simply using a REST API call, removing the need to connect to a WebSocket. This will be especially useful with our Edge Functions! Broadcast docs  Less than two months ago, we announced Supavisor, our own Postgres connection pooler that handles millions of connections. It’s now available in all new projects. You can continue using pgbouncer alongside Supavisor, however, it will be deprecated effective January 15th, 2024. Learn more With IPv4 addresses becoming increasingly scarce and cloud providers starting to charge for it, we won’t be assigning IPv4 addresses to Supabase projects from January 15th, 2024. [db.projectref.supabase.co](http://db.projectref.supabase.co) will start resolving to a IPv6 address instead. If you plan on connecting to your database directly, you must ensure that your network can communicate over IPv6. Supavisor will continue to return IPv4 addresses, so you can update your applications to connect to Supavisor instead. Learn more  Introducing the latest addition to our Wrappers lineup: Airtable! You can use it to query data from your Airtable bases and tables directly from Postgres: Read the Airtable Wrapper docs Learn about Wrappers  Supabase Studio is under constant improvement, here is what’s new: Try them out  Added HNSW support inside Vecs, our Python library for pgvector . Vecs automatically creates schemas and collections inside your database, making it one of the easiest ways to get started with pgvector . Read the HNSW docs",
-      "url": "https://supabase.com/changelog/19706-platform-update-september-2023",
-      "category": "Breaking Change",
-      "category_matched": "deprecat",
-      "is_new": false
-    },
-    {
       "id": "2ab0e7fe30230c40",
       "company_id": "linear",
       "date": "2023-12-06",
@@ -3719,18 +3635,6 @@ window.DASHBOARD_DATA = {
       "title": "Inline comments",
       "description": "<figure><div aria-label=\"Zoom image\" class=\"o2aWCW_wrapper\"><img src=\"https://webassets.linear.app/images/ornj730p/production/950066b57f94d1e40cfe6007702d1525a2af6e9c-3312x1734.png?q=95&amp;auto=format&amp;dpr=2\" alt=\"Text in an editor showing highlighted text indicating a comment as well as another user's cursor, indicating they are also viewing or editing the text\" width=\"3312\" height=\"1734\" loading=\"lazy\" decoding=\"async\" class=\"Sz_9La_root\" data-nimg=\"1\" style=\"border-radius:8px\" data-nosnippet=\"true\" data-loaded=\"false\"></div></figure><p>We’ve made several editor improvements that make it easier to collaborate on work directly in Linear.</p><h2><span id=\"inline-comments\" class=\"j8azeW_iconOnlyParent\">Inline comments<a href=\"#inline-comments\" aria-label=\"Link to this section\" class=\"j8azeW_root I_mUeq_root I_mUeq_variant-none\" rel=\"noopener\"><span class=\"j8azeW_inline wRGcmq_root\">⁠<span class=\"j8azeW_positioner\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" role=\"img\" focusable=\"false\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" class=\"sx-1fwcy2r sx-13jp3wb sx-13wgh6h sx-31pjnn sx-m5nenu sx-1fwcy2r sx-13jp3wb sx-18202ia sx-ge2tmq j8azeW_icon\" style=\"--x---icon-default-color:var(--color-text-tertiary)\" fill=\"var(--color-text-tertiary)\"><path d=\"M9.30558 10.206C9.57224 10.4726 9.59447 10.8912 9.37225 11.1831L9.30558 11.2594L6.84751 13.7175C5.58692 14.9781 3.54311 14.9781 2.28252 13.7175C1.0654 12.5004 1.02344 10.5531 2.15661 9.28564L2.28252 9.15251L4.74059 6.69443C5.0315 6.40353 5.50315 6.40353 5.79405 6.69443C6.06071 6.9611 6.08294 7.37963 5.86072 7.67161L5.79405 7.74789L3.33598 10.206C2.6572 10.8847 2.6572 11.9853 3.33598 12.664C3.98082 13.3089 5.00628 13.3411 5.68918 12.7608L5.79405 12.664L8.25212 10.206C8.54303 9.91506 9.01468 9.91506 9.30558 10.206ZM9.82982 6.17019C10.1207 6.46109 10.1207 6.93274 9.82982 7.22365L7.34921 9.70427C7.0583 9.99518 6.58665 9.99518 6.29575 9.70427C6.00484 9.41337 6.00484 8.94172 6.29575 8.65081L8.77637 6.17019C9.06727 5.87928 9.53892 5.87928 9.82982 6.17019ZM13.7175 2.2825C14.9346 3.49962 14.9766 5.44688 13.8434 6.71436L13.7175 6.84749L11.2594 9.30557C10.9685 9.59647 10.4969 9.59647 10.206 9.30557C9.93931 9.03891 9.91709 8.62037 10.1393 8.32839L10.206 8.25211L12.664 5.79403C13.3428 5.11525 13.3428 4.01474 12.664 3.33596C12.0192 2.69112 10.9938 2.65888 10.3109 3.23923L10.206 3.33596L7.74791 5.79403C7.457 6.08494 6.98535 6.08494 6.69445 5.79403C6.42779 5.52737 6.40556 5.10883 6.62778 4.81686L6.69445 4.74057L9.15252 2.2825C10.4131 1.02191 12.4569 1.02191 13.7175 2.2825Z\"></path></svg></span></span></a></span></h2><p>You can now create comments on project documents. Select any text and press the comment button that appears or use the shortcut <kbd>Cmd</kbd> <kbd>Option</kbd> <kbd>M</kbd>.</p><ul><li>Notifications go to the document creator and anyone mentioned</li><li>Reply to the comment or resolve it with a single click</li><li>Access the full comment history from the header</li></ul><h2><span id=\"collaborative-editing\" class=\"j8azeW_iconOnlyParent\">Collaborative editing<a href=\"#collaborative-editing\" aria-label=\"Link to this section\" class=\"j8azeW_root I_mUeq_root I_mUeq_variant-none\" rel=\"noopener\"><span class=\"j8azeW_inline wRGcmq_root\">⁠<span class=\"j8azeW_positioner\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" role=\"img\" focusable=\"false\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" class=\"sx-1fwcy2r sx-13jp3wb sx-13wgh6h sx-31pjnn sx-m5nenu sx-1fwcy2r sx-13jp3wb sx-18202ia sx-ge2tmq j8azeW_icon\" style=\"--x---icon-default-color:var(--color-text-tertiary)\" fill=\"var(--color-text-tertiary)\"><path d=\"M9.30558 10.206C9.57224 10.4726 9.59447 10.8912 9.37225 11.1831L9.30558 11.2594L6.84751 13.7175C5.58692 14.9781 3.54311 14.9781 2.28252 13.7175C1.0654 12.5004 1.02344 10.5531 2.15661 9.28564L2.28252 9.15251L4.74059 6.69443C5.0315 6.40353 5.50315 6.40353 5.79405 6.69443C6.06071 6.9611 6.08294 7.37963 5.86072 7.67161L5.79405 7.74789L3.33598 10.206C2.6572 10.8847 2.6572 11.9853 3.33598 12.664C3.98082 13.3089 5.00628 13.3411 5.68918 12.7608L5.79405 12.664L8.25212 10.206C8.54303 9.91506 9.01468 9.91506 9.30558 10.206ZM9.82982 6.17019C10.1207 6.46109 10.1207 6.93274 9.82982 7.22365L7.34921 9.70427C7.0583 9.99518 6.58665 9.99518 6.29575 9.70427C6.00484 9.41337 6.00484 8.94172 6.29575 8.65081L8.77637 6.17019C9.06727 5.87928 9.53892 5.87928 9.82982 6.17019ZM13.7175 2.2825C14.9346 3.49962 14.9766 5.44688 13.8434 6.71436L13.7175 6.84749L11.2594 9.30557C10.9685 9.59647 10.4969 9.59647 10.206 9.30557C9.93931 9.03891 9.91709 8.62037 10.1393 8.32839L10.206 8.25211L12.664 5.79403C13.3428 5.11525 13.3428 4.01474 12.664 3.33596C12.0192 2.69112 10.9938 2.65888 10.3109 3.23923L10.206 3.33596L7.74791 5.79403C7.457 6.08494 6.98535 6.08494 6.69445 5.79403C6.42779 5.52737 6.40556 5.10883 6.62778 4.81686L6.69445 4.74057L9.15252 2.2825C10.4131 1.02191 12.4569 1.02191 13.7175 2.2825Z\"></path></svg></span></span></a></span></h2><p>All documents and issue descriptions in Linear can now be edited by multiple people at the same time. You’ll see input cursors whenever someone else is editing or viewing the text. All changes are instantly saved and synced to everyone else in realtime.</p><h2><span id=\"slash-commands\" class=\"j8azeW_iconOnlyParent\">Slash commands<a href=\"#slash-commands\" aria-label=\"Link to this section\" class=\"j8azeW_root I_mUeq_root I_mUeq_variant-none\" rel=\"noopener\"><span class=\"j8azeW_inline wRGcmq_root\">⁠<span class=\"j8azeW_positioner\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" role=\"img\" focusable=\"false\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" class=\"sx-1fwcy2r sx-13jp3wb sx-13wgh6h sx-31pjnn sx-m5nenu sx-1fwcy2r sx-13jp3wb sx-18202ia sx-ge2tmq j8azeW_icon\" style=\"--x---icon-default-color:var(--color-text-tertiary)\" fill=\"var(--color-text-tertiary)\"><path d=\"M9.30558 10.206C9.57224 10.4726 9.59447 10.8912 9.37225 11.1831L9.30558 11.2594L6.84751 13.7175C5.58692 14.9781 3.54311 14.9781 2.28252 13.7175C1.0654 12.5004 1.02344 10.5531 2.15661 9.28564L2.28252 9.15251L4.74059 6.69443C5.0315 6.40353 5.50315 6.40353 5.79405 6.69443C6.06071 6.9611 6.08294 7.37963 5.86072 7.67161L5.79405 7.74789L3.33598 10.206C2.6572 10.8847 2.6572 11.9853 3.33598 12.664C3.98082 13.3089 5.00628 13.3411 5.68918 12.7608L5.79405 12.664L8.25212 10.206C8.54303 9.91506 9.01468 9.91506 9.30558 10.206ZM9.82982 6.17019C10.1207 6.46109 10.1207 6.93274 9.82982 7.22365L7.34921 9.70427C7.0583 9.99518 6.58665 9.99518 6.29575 9.70427C6.00484 9.41337 6.00484 8.94172 6.29575 8.65081L8.77637 6.17019C9.06727 5.87928 9.53892 5.87928 9.82982 6.17019ZM13.7175 2.2825C14.9346 3.49962 14.9766 5.44688 13.8434 6.71436L13.7175 6.84749L11.2594 9.30557C10.9685 9.59647 10.4969 9.59647 10.206 9.30557C9.93931 9.03891 9.91709 8.62037 10.1393 8.32839L10.206 8.25211L12.664 5.79403C13.3428 5.11525 13.3428 4.01474 12.664 3.33596C12.0192 2.69112 10.9938 2.65888 10.3109 3.23923L10.206 3.33596L7.74791 5.79403C7.457 6.08494 6.98535 6.08494 6.69445 5.79403C6.42779 5.52737 6.40556 5.10883 6.62778 4.81686L6.69445 4.74057L9.15252 2.2825C10.4131 1.02191 12.4569 1.02191 13.7175 2.2825Z\"></path></svg></span></span></a></span></h2><p>Type <kbd>/</kbd> into the editor to see a list of actions you can perform, including creating lists or headings and uploading files. This is available when writing issue descriptions, comments, documents, and project updates.</p><div><div data-state=\"closed\" class=\"lAb7VG_root lAb7VG_variant-default\" id=\"collapsible-c94c98a4341b\"><div class=\"lAb7VG_header\"><button type=\"button\" aria-controls=\"radix-_R_qnalqb6lqa_\" aria-expanded=\"false\" data-state=\"closed\" class=\"lAb7VG_trigger hCgVwa_reset-button\"><span class=\"lAb7VG_chevron\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" role=\"img\" focusable=\"false\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" class=\"sx-1fwcy2r sx-13jp3wb sx-13wgh6h sx-31pjnn sx-m5nenu sx-1fwcy2r sx-13jp3wb sx-18202ia sx-ge2tmq\" style=\"--x---icon-default-color:currentColor\" fill=\"currentColor\"><path d=\"M5.46967 11.4697C5.17678 11.7626 5.17678 12.2374 5.46967 12.5303C5.76256 12.8232 6.23744 12.8232 6.53033 12.5303L10.5303 8.53033C10.8207 8.23999 10.8236 7.77014 10.5368 7.47624L6.63419 3.47624C6.34492 3.17976 5.87009 3.17391 5.57361 3.46318C5.27713 3.75244 5.27128 4.22728 5.56054 4.52376L8.94583 7.99351L5.46967 11.4697Z\"></path></svg></span>Improvements &amp; Fixes</button></div><div data-state=\"closed\" id=\"radix-_R_qnalqb6lqa_\" class=\"lAb7VG_content\" tabindex=\"-1\"><div style=\"height:0px\"><div class=\"lAb7VG_contentOpacity lAb7VG_contentOpacity-default\" style=\"opacity:0\"><div class=\"VAt0ja_prose\"><ul><li>We now show more comment replies without collapsing them under the fold</li><li>Resolving the root comment of a thread will now collapse the entire thread</li><li>Improved rounding up for relative dates. Dates within a 2-week range will be shown as days, e.g., “12 days ago.”</li><li>Documents and links in a project are now ordered by the date of their creation, with newly created items positioned at the top</li><li>Status changes triggered by git automations will no longer reset an issue’s sort order</li><li>When a user is assigned as a project lead or a project member, they are automatically subscribed to receiving project update notifications about the project</li><li>Split view is now supported on smaller tablet-sized screens</li><li>You can now create date-based custom view subscriptions</li><li>Added the ability to de-select select items by clicking on the X button in a quick action selection row</li><li>You can now select a specific template to use as the default template for a channel when auto-creating an Ask in that channel</li><li>You can now refresh the list of projects available through Jira Link</li><li>Teams are now soft deleted and can be restored within 7 days after deletion</li><li>We now surface any errors connecting to your PagerDuty schedule directly on the triage screen</li><li>Changed the ‘rename issue’ shortcut to <kbd>Shift</kbd> <kbd>R</kbd> and the ‘reply to comment’ shortcut to <kbd>R</kbd></li><li>[API] Webhook issue payloads now include the issue <code>identifier</code></li><li>Fixed sub-issue assignees when copying the parent issue</li><li>Fixed a problem with hex color changes not saving when editing a project icon</li><li>Fixed a bug where Insights were showing the wrong total number of issues when filtered by parent issue</li><li>Fixed an issue where clicking <kbd>Escape</kbd> to go back to a list view would sometimes cause the loss of your position in the list</li><li>Fixed the placement of the macOS Text Replacement dropdown on desktop</li><li>Fixed an issue where Front “conversation” links could not be added to issues</li><li>Suspended users are no longer shown in the “Open user...” action</li><li>Fixed a crash when entering a large number in time fields</li><li>Connecting project updates Slack notifications for a project now notifies the correct Slack channel of the new connection</li><li>Fixed saving additional filters in custom views</li><li>Fixed a bug that would not maintain sub-issue order when duplicating an issue</li><li>Fixed a bug that would not copy the default team state when making a copy of a team</li><li>Fixed a bug where pressing <kbd>Escape</kbd> twice would not blur the editor after pasting a link</li></ul></div></div></div></div></div></div>",
       "url": "https://linear.app/changelog/2023-12-06-editor-improvements",
-      "category": "Bug Fix",
-      "category_matched": "fix",
-      "is_new": true
-    },
-    {
-      "id": "cc9d3d8e18a6bbf7",
-      "company_id": "supabase",
-      "date": "2023-12-05",
-      "date_raw": "Dec 5, 2023",
-      "title": "Dashboard Weekly Updates [27th - 4th Dec]",
-      "description": "There was issue in the Table Editor when you're editing rows in the side panel, specifically for column types that are rendering the Listbox component, whereby the data rendered in that input field is stale (from the previous row that you opened). This was caused by the Listbox component not re-rendering correctly when the value passed to it has changed and is now fixed. PR: https://github.com/supabase/supabase/pull/19264 Link: https://supabase.com/dashboard/project/_/editor We strongly recommend enabling point in time recovery for your project if you're planning to enable branching. This is to ensure that you can always recover data if you make a \"bad migration\". For example, if you accidentally delete a column or some of your production data. PR: https://github.com/supabase/supabase/pull/19324 Link: https://supabase.com/dashboard/project/_/",
-      "url": "https://supabase.com/changelog/19425-dashboard-weekly-updates-27th-4th-dec",
       "category": "Bug Fix",
       "category_matched": "fix",
       "is_new": false
@@ -3745,6 +3649,18 @@ window.DASHBOARD_DATA = {
       "url": "https://supabase.com/changelog/19438-improved-usage-insights-and-transparency",
       "category": "Improvement",
       "category_matched": "improve",
+      "is_new": false
+    },
+    {
+      "id": "cc9d3d8e18a6bbf7",
+      "company_id": "supabase",
+      "date": "2023-12-05",
+      "date_raw": "Dec 5, 2023",
+      "title": "Dashboard Weekly Updates [27th - 4th Dec]",
+      "description": "There was issue in the Table Editor when you're editing rows in the side panel, specifically for column types that are rendering the Listbox component, whereby the data rendered in that input field is stale (from the previous row that you opened). This was caused by the Listbox component not re-rendering correctly when the value passed to it has changed and is now fixed. PR: https://github.com/supabase/supabase/pull/19264 Link: https://supabase.com/dashboard/project/_/editor We strongly recommend enabling point in time recovery for your project if you're planning to enable branching. This is to ensure that you can always recover data if you make a \"bad migration\". For example, if you accidentally delete a column or some of your production data. PR: https://github.com/supabase/supabase/pull/19324 Link: https://supabase.com/dashboard/project/_/",
+      "url": "https://supabase.com/changelog/19425-dashboard-weekly-updates-27th-4th-dec",
+      "category": "Bug Fix",
+      "category_matched": "fix",
       "is_new": false
     },
     {
@@ -3805,16 +3721,16 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2023-11-15-github-workflow-updates",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "fc8f0debc5756e3c",
+      "id": "bf1a448022f46fb8",
       "company_id": "supabase",
       "date": "2023-11-09",
       "date_raw": "Nov 9, 2023",
-      "title": "Connections to Postgres directly from an edge function are secured with SSL",
-      "description": "If you use Deno Postgres or other Postgres clients to connect to your database instance from a Supabase Edge Function, those connections are now secured with SSL. You don't need to add any extra configurations to your client setup. More details: https://supabase.com/docs/guides/functions/connect-to-postgres#ssl-connections",
-      "url": "https://supabase.com/changelog/18845-connections-to-postgres-directly-from-an-edge-function-are-secured-with-ssl",
+      "title": "Column Encryption is SQL-only now",
+      "description": "Support for column encryption in the table editor has been removed. You can still use it, but you must use SQL. Your data is already encrypted-at-rest, so this is an advanced feature that should be used sparingly. Previously, the Table Editor in the Supabase dashboard supported encrypting newly created columns using pgsodium’s Transparent Column Encryption (TCE).  While this makes it easy to use, we found that the easiness has led to a lot of “mis-use” of Encryption. We’ve decided to remove it from the UI for now because TCE has a few sharp edges and the dashboard makes it too easy to encrypt columns without considering trade-offs . This mis-use led to multiple users frequently running into unrecoverable issues with encryption. A non-exhaustive list of issues which we observed users running into when using TCE through the dashboard includes the following: As of now, you can use TCE in SQL by following the pg_sodium documentation so users who already are using TCE can continue doing so via the SQL editor on the dashboard, while new users will have to learn the nuts and bolts of what they are doing before trying to use the feature.",
+      "url": "https://supabase.com/changelog/18849-column-encryption-is-sql-only-now",
       "category": "Improvement",
       "category_matched": "(default fallback)",
       "is_new": false
@@ -3832,13 +3748,13 @@ window.DASHBOARD_DATA = {
       "is_new": false
     },
     {
-      "id": "bf1a448022f46fb8",
+      "id": "fc8f0debc5756e3c",
       "company_id": "supabase",
       "date": "2023-11-09",
       "date_raw": "Nov 9, 2023",
-      "title": "Column Encryption is SQL-only now",
-      "description": "Support for column encryption in the table editor has been removed. You can still use it, but you must use SQL. Your data is already encrypted-at-rest, so this is an advanced feature that should be used sparingly. Previously, the Table Editor in the Supabase dashboard supported encrypting newly created columns using pgsodium’s Transparent Column Encryption (TCE).  While this makes it easy to use, we found that the easiness has led to a lot of “mis-use” of Encryption. We’ve decided to remove it from the UI for now because TCE has a few sharp edges and the dashboard makes it too easy to encrypt columns without considering trade-offs . This mis-use led to multiple users frequently running into unrecoverable issues with encryption. A non-exhaustive list of issues which we observed users running into when using TCE through the dashboard includes the following: As of now, you can use TCE in SQL by following the pg_sodium documentation so users who already are using TCE can continue doing so via the SQL editor on the dashboard, while new users will have to learn the nuts and bolts of what they are doing before trying to use the feature.",
-      "url": "https://supabase.com/changelog/18849-column-encryption-is-sql-only-now",
+      "title": "Connections to Postgres directly from an edge function are secured with SSL",
+      "description": "If you use Deno Postgres or other Postgres clients to connect to your database instance from a Supabase Edge Function, those connections are now secured with SSL. You don't need to add any extra configurations to your client setup. More details: https://supabase.com/docs/guides/functions/connect-to-postgres#ssl-connections",
+      "url": "https://supabase.com/changelog/18845-connections-to-postgres-directly-from-an-edge-function-are-secured-with-ssl",
       "category": "Improvement",
       "category_matched": "(default fallback)",
       "is_new": false
@@ -3853,7 +3769,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2023-11-08-resolve-comments",
       "category": "New Feature",
       "category_matched": "you can now",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3e4f001691d03ac6",
@@ -3877,7 +3793,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2023-10-25-linear-asks",
       "category": "New Feature",
       "category_matched": "introducing",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "ada962d723cda25a",
@@ -3901,7 +3817,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2023-10-12-triage-responsibility",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "ad7c600b2e8aa240",
@@ -3925,7 +3841,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2023-09-28-resize-images",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "0b3e1e07558f0fb9",
@@ -3937,7 +3853,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2023-09-21-project-templates",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "31a70c0121ad3144",
@@ -3961,7 +3877,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2023-08-30-mentions",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "fc634bb1bda9554f",
@@ -3973,7 +3889,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2023-08-16-project-progress-reports",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "0d6ea8561fb6065a",
@@ -3985,7 +3901,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2023-08-03-similar-issues",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "50d91142f5578e0b",
@@ -3997,7 +3913,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2023-07-20-templates-for-slack-intercom-and-zendesk",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "39a32b89a8656c43",
@@ -4009,7 +3925,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2023-07-06-slack-sync",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "c7f23a672b078346",
@@ -4021,7 +3937,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2023-06-21-figma-plugin-config",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "5367e35647ed41d3",
@@ -4033,7 +3949,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2023-06-15-burn-up-charts",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "96ceca765634e36f",
@@ -4045,7 +3961,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2023-06-01-ai-filters",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "68004a1854af8fd0",
@@ -4057,7 +3973,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2023-05-25-project-views",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "70fc4522200ecea1",
@@ -4069,7 +3985,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2023-05-11-issue-drafts",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "811f073efd989f81",
@@ -4081,7 +3997,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/2023-04-27-improved-drag-and-drop",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "b0ab5ce37216068a",
@@ -4093,19 +4009,7 @@ window.DASHBOARD_DATA = {
       "url": "https://linear.app/changelog/project-milestones",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "is_new": true
-    },
-    {
-      "id": "1f940d9ddc8fe3ae",
-      "company_id": "linear",
-      "date": "2023-03-23",
-      "date_raw": "March 23, 2023",
-      "title": "Linear Insights",
-      "description": "<figure><div aria-label=\"Zoom image\" class=\"o2aWCW_wrapper\"><img src=\"https://webassets.linear.app/images/ornj730p/production/e5f4d5bd456dd559cf541fd9b0b4350fd1df2d5d-3312x1734.jpg?q=95&amp;auto=format&amp;dpr=2\" alt=\"screenshots of the new linear insights panel\" width=\"3312\" height=\"1734\" loading=\"lazy\" decoding=\"async\" class=\"Sz_9La_root\" data-nimg=\"1\" style=\"border-radius:8px\" data-nosnippet=\"true\" data-loaded=\"false\"></div></figure><h2><span id=\"linear-insights\" class=\"j8azeW_iconOnlyParent\">Linear Insights<a href=\"#linear-insights\" aria-label=\"Link to this section\" class=\"j8azeW_root I_mUeq_root I_mUeq_variant-none\" rel=\"noopener\"><span class=\"j8azeW_inline wRGcmq_root\">⁠<span class=\"j8azeW_positioner\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" role=\"img\" focusable=\"false\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" class=\"sx-1fwcy2r sx-13jp3wb sx-13wgh6h sx-31pjnn sx-m5nenu sx-1fwcy2r sx-13jp3wb sx-18202ia sx-ge2tmq j8azeW_icon\" style=\"--x---icon-default-color:var(--color-text-tertiary)\" fill=\"var(--color-text-tertiary)\"><path d=\"M9.30558 10.206C9.57224 10.4726 9.59447 10.8912 9.37225 11.1831L9.30558 11.2594L6.84751 13.7175C5.58692 14.9781 3.54311 14.9781 2.28252 13.7175C1.0654 12.5004 1.02344 10.5531 2.15661 9.28564L2.28252 9.15251L4.74059 6.69443C5.0315 6.40353 5.50315 6.40353 5.79405 6.69443C6.06071 6.9611 6.08294 7.37963 5.86072 7.67161L5.79405 7.74789L3.33598 10.206C2.6572 10.8847 2.6572 11.9853 3.33598 12.664C3.98082 13.3089 5.00628 13.3411 5.68918 12.7608L5.79405 12.664L8.25212 10.206C8.54303 9.91506 9.01468 9.91506 9.30558 10.206ZM9.82982 6.17019C10.1207 6.46109 10.1207 6.93274 9.82982 7.22365L7.34921 9.70427C7.0583 9.99518 6.58665 9.99518 6.29575 9.70427C6.00484 9.41337 6.00484 8.94172 6.29575 8.65081L8.77637 6.17019C9.06727 5.87928 9.53892 5.87928 9.82982 6.17019ZM13.7175 2.2825C14.9346 3.49962 14.9766 5.44688 13.8434 6.71436L13.7175 6.84749L11.2594 9.30557C10.9685 9.59647 10.4969 9.59647 10.206 9.30557C9.93931 9.03891 9.91709 8.62037 10.1393 8.32839L10.206 8.25211L12.664 5.79403C13.3428 5.11525 13.3428 4.01474 12.664 3.33596C12.0192 2.69112 10.9938 2.65888 10.3109 3.23923L10.206 3.33596L7.74791 5.79403C7.457 6.08494 6.98535 6.08494 6.69445 5.79403C6.42779 5.52737 6.40556 5.10883 6.62778 4.81686L6.69445 4.74057L9.15252 2.2825C10.4131 1.02191 12.4569 1.02191 13.7175 2.2825Z\"></path></svg></span></span></a></span></h2><p>Today, we are excited to launch Linear Insights into public beta.</p><p>Insights offers instant analytics for any stream of work. Aggregate, segment and visualize data across your entire workspace. Spot trends, remove blockers, and make better decisions.</p><p>To learn more, head over to <a href=\"https://linear.app/features/insights\" target=\"_blank\" rel=\"noopener noreferrer\">the new Linear Insights website</a>, where you can find exact specifications and interactive use cases.</p><p>Insights is available in public beta to all workspaces on the Linear Plus plan.<br>You can sign-up to a free 30 day trial to see if Insights is right for you.</p><h2><span id=\"improvements-and-fixes\" class=\"j8azeW_iconOnlyParent\">Improvements &amp; Fixes<a href=\"#improvements-and-fixes\" aria-label=\"Link to this section\" class=\"j8azeW_root I_mUeq_root I_mUeq_variant-none\" rel=\"noopener\"><span class=\"j8azeW_inline wRGcmq_root\">⁠<span class=\"j8azeW_positioner\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" role=\"img\" focusable=\"false\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" class=\"sx-1fwcy2r sx-13jp3wb sx-13wgh6h sx-31pjnn sx-m5nenu sx-1fwcy2r sx-13jp3wb sx-18202ia sx-ge2tmq j8azeW_icon\" style=\"--x---icon-default-color:var(--color-text-tertiary)\" fill=\"var(--color-text-tertiary)\"><path d=\"M9.30558 10.206C9.57224 10.4726 9.59447 10.8912 9.37225 11.1831L9.30558 11.2594L6.84751 13.7175C5.58692 14.9781 3.54311 14.9781 2.28252 13.7175C1.0654 12.5004 1.02344 10.5531 2.15661 9.28564L2.28252 9.15251L4.74059 6.69443C5.0315 6.40353 5.50315 6.40353 5.79405 6.69443C6.06071 6.9611 6.08294 7.37963 5.86072 7.67161L5.79405 7.74789L3.33598 10.206C2.6572 10.8847 2.6572 11.9853 3.33598 12.664C3.98082 13.3089 5.00628 13.3411 5.68918 12.7608L5.79405 12.664L8.25212 10.206C8.54303 9.91506 9.01468 9.91506 9.30558 10.206ZM9.82982 6.17019C10.1207 6.46109 10.1207 6.93274 9.82982 7.22365L7.34921 9.70427C7.0583 9.99518 6.58665 9.99518 6.29575 9.70427C6.00484 9.41337 6.00484 8.94172 6.29575 8.65081L8.77637 6.17019C9.06727 5.87928 9.53892 5.87928 9.82982 6.17019ZM13.7175 2.2825C14.9346 3.49962 14.9766 5.44688 13.8434 6.71436L13.7175 6.84749L11.2594 9.30557C10.9685 9.59647 10.4969 9.59647 10.206 9.30557C9.93931 9.03891 9.91709 8.62037 10.1393 8.32839L10.206 8.25211L12.664 5.79403C13.3428 5.11525 13.3428 4.01474 12.664 3.33596C12.0192 2.69112 10.9938 2.65888 10.3109 3.23923L10.206 3.33596L7.74791 5.79403C7.457 6.08494 6.98535 6.08494 6.69445 5.79403C6.42779 5.52737 6.40556 5.10883 6.62778 4.81686L6.69445 4.74057L9.15252 2.2825C10.4131 1.02191 12.4569 1.02191 13.7175 2.2825Z\"></path></svg></span></span></a></span></h2><ul><li>[API] GraphQL responses now include a list of deprecated fields used in the request under </li><li>[API] We are now correctly clearing issue description if empty string is passed to <code>issueUpdate</code> mutation</li><li>Improved the <em>No priority</em> icon to be more easily distinguishable from the <em>High priority</em> icon </li><li>Your last selected quick filter tab will now be remembered even after you close the application</li><li>Added ability to clear recent searches</li><li>Added sorting by project name </li><li> Snoozing and reminder actions will now have titles that better represent the input you typed in</li><li>Tweaked the project health icons</li><li>Clarified copy on error message when attempting to link a Discord message  in a private channel</li><li>[Desktop] It’s now possible to create a new project from <em>File</em> =&gt; <em>New project</em> </li></ul><p></p><ul><li>Fixed a problem with service worker not being registered and and desktop push notifications not working in Firefox</li><li>Fixed a bug where completing or canceling an issue linked to a Front conversation did not always reopen the Front conversation if that setting was toggled on</li><li>Fixed an incorrect page title appearing when editing a template</li><li>Fixed incorrect hover states for workflow icons in the list component</li><li>Removed accidentally exposed developer actions from command menu</li><li>Fixed a bug in Inbox where inputs could lose focus when a new notification came in</li><li>Fixed an issue where the filter buttons clickable area on project page was too big</li><li>Fixed <em>Add a member</em> button not appearing in certain cases</li><li>Fixed a problem where an issue’s project wasn’t immediately set to none when the project was deleted and you were looking at the issue</li><li>The inbox now correctly displays when issues were marked as duplicates rather than indicating that they were canceled</li><li>Fixed order of items in quick filters section</li><li>Fixed a bug where some users were having trouble integrating Linear with Notion.</li></ul>",
-      "url": "https://linear.app/changelog/2023-03-23-linear-insights",
-      "category": "Breaking Change",
-      "category_matched": "deprecat",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "0277c0b62a55398b",
@@ -4122,6 +4026,7 @@ window.DASHBOARD_DATA = {
   ],
   "heatmap": {
     "notion": {
+      "2026-08-19": 1,
       "2026-08-14": 1,
       "2026-08-07": 1,
       "2026-07-31": 1,
@@ -4130,10 +4035,11 @@ window.DASHBOARD_DATA = {
       "2026-07-16": 1,
       "2026-07-09": 1,
       "2026-07-08": 1,
-      "2026-07-01": 1,
-      "2026-05-26": 1
+      "2026-07-01": 1
     },
     "supabase": {
+      "2026-08-21": 1,
+      "2026-08-12": 1,
       "2026-07-30": 1,
       "2026-07-29": 1,
       "2026-07-23": 1,
@@ -4310,6 +4216,7 @@ window.DASHBOARD_DATA = {
       "2022-10-04": 1
     },
     "linear": {
+      "2026-08-20": 1,
       "2026-08-13": 1,
       "2026-07-30": 1,
       "2026-07-23": 1,
@@ -4408,45 +4315,34 @@ window.DASHBOARD_DATA = {
       "2023-05-26": 1,
       "2023-05-11": 1,
       "2023-04-27": 1,
-      "2023-04-05": 1,
-      "2023-03-23": 1
+      "2023-04-05": 1
     },
-    "vercel": {
-      "2026-08-19": 1,
-      "2026-08-18": 1,
+    "figma": {
+      "2026-08-21": 1,
       "2026-08-17": 1,
       "2026-08-14": 1,
       "2026-08-13": 1,
-      "2026-08-12": 1,
       "2026-08-11": 1,
-      "2026-08-10": 1,
-      "2026-08-08": 1,
-      "2026-08-07": 1,
-      "2026-08-06": 1,
       "2026-08-05": 1,
-      "2026-08-04": 1,
       "2026-08-03": 1,
-      "2026-08-02": 1,
-      "2026-07-31": 1,
-      "2026-07-30": 1,
-      "2026-07-29": 1
+      "2026-07-30": 1
     }
   },
   "bar_counts": {
     "notion": 10,
-    "supabase": 212,
+    "supabase": 214,
     "linear": 100,
-    "vercel": 18
+    "figma": 8
   },
   "category_counts": {
-    "Improvement": 111,
-    "New Feature": 75,
-    "Bug Fix": 99,
-    "Breaking Change": 55
+    "Improvement": 110,
+    "New Feature": 68,
+    "Bug Fix": 101,
+    "Breaking Change": 53
   },
   "meta": {
-    "total_entries": 340,
-    "total_new_this_run": 100,
-    "last_run_at": "2026-08-19T20:23:14.317Z"
+    "total_entries": 332,
+    "total_new_this_run": 0,
+    "last_run_at": "2026-08-21T18:00:15.783Z"
   }
 };

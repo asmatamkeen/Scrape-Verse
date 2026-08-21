@@ -2,6 +2,30 @@
   "company": "supabase",
   "entries": [
     {
+      "id": "0f14708cf09aad45",
+      "title": "Read replicas moved to Project Settings → Infrastructure",
+      "date_raw": "Aug 21, 2026",
+      "date": "2026-08-21",
+      "description": "Read replica management now lives on Project Settings → Infrastructure , next to compute and disk. Database → Replication is for Pipelines destinations only. What stays the same: What changes in the Dashboard: See the getting started guide for the updated create path.",
+      "url": "https://supabase.com/changelog/read-replicas-moved-to-infrastructure",
+      "category": "Improvement",
+      "category_matched": "update",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
+    },
+    {
+      "id": "040e582cd6d7a445",
+      "title": "Fixed daily backups occasionally skipped due to a scheduling timeout",
+      "date_raw": "Aug 12, 2026",
+      "date": "2026-08-12",
+      "description": "The job that schedules daily backups checks which projects are due on a strict time budget. Under database replica lag, that check could exceed its budget, and with no retry in place the whole 10-minute scheduling window was silently dropped fleet-wide — any project due in that window missed its backup for the day. Backup scheduling now retries on failure, anchored to its original scheduled window so a retry can't skip or re-scan the wrong projects, reads eligibility from the primary database instead of a replica to avoid the lag that triggered the timeout, and no longer lets a project in an unroutable region crash the whole scheduling run. A companion fix (supabase/platform#36499) addresses the underlying slow query.",
+      "url": "https://supabase.com/changelog/bulk-prepare-retry-on-transient-failure",
+      "category": "Bug Fix",
+      "category_matched": "fix",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
+    },
+    {
       "id": "00d0095b374c0e71",
       "title": "Fixed stale database credentials left behind after a restore",
       "date_raw": "Jul 30, 2026",
@@ -10,7 +34,7 @@
       "url": "https://supabase.com/changelog/restore-credential-resync",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -22,7 +46,7 @@
       "url": "https://supabase.com/changelog/admin-api-metrics-panic-fix",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -34,7 +58,7 @@
       "url": "https://supabase.com/changelog/48235-migration-of-supabase-management-api-logs-all-analytics-endpoint-to-logs-endpoint",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -46,7 +70,7 @@
       "url": "https://supabase.com/changelog/extension-version-pinning-ignored",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -58,7 +82,7 @@
       "url": "https://supabase.com/changelog/pipelines",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -70,7 +94,7 @@
       "url": "https://supabase.com/changelog/48048-self-hosted-supabase-envoy-becomes-the-default-api-gateway-b",
       "category": "Breaking Change",
       "category_matched": "breaking change",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -82,7 +106,7 @@
       "url": "https://supabase.com/changelog/realtime-schema-locked-down-against-modification",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -94,7 +118,7 @@
       "url": "https://supabase.com/changelog/47812-deprecation-notice-supabase-supabase-js-will-require-typescript-5-0",
       "category": "Breaking Change",
       "category_matched": "breaking change",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -106,7 +130,7 @@
       "url": "https://supabase.com/changelog/47796-developer-update-july-2026",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -118,7 +142,7 @@
       "url": "https://supabase.com/changelog/47197-log-connections-is-to-be-turned-off-by-default-for-new-projects-and-existing-free-pro-projects",
       "category": "New Feature",
       "category_matched": "now available",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -130,7 +154,7 @@
       "url": "https://supabase.com/changelog/47093-self-hosted-supabase-api-external-url-to-include-auth-v1",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -142,7 +166,7 @@
       "url": "https://supabase.com/changelog/46834-realtime-broadcast-now-supports-binary-payloads",
       "category": "New Feature",
       "category_matched": "now supports",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -154,7 +178,7 @@
       "url": "https://supabase.com/changelog/46689-developer-update-june-2026",
       "category": "Improvement",
       "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -166,7 +190,7 @@
       "url": "https://supabase.com/changelog/46599-changes-to-email-template-customisation-on-free-tier",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -178,19 +202,7 @@
       "url": "https://supabase.com/changelog/46458-passkeys-for-supabase-auth-beta",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
-      "is_first_run_entry": true
-    },
-    {
-      "id": "52dc0a6816049ba5",
-      "title": "Breaking change in pg_graphql 1.6.0 — GraphQL introspection disabled by default",
-      "date_raw": "May 25, 2026",
-      "date": "2026-05-25",
-      "description": "Edit 2026-06-13: Rollout date pushed from 2026-06-15 to 2026-06-29 to allow additional AMI build verification. No other changes to the rollout plan. Starting with pg_graphql 1.6.0 (shipping in new Supabase projects from 2026-06-29 ), GraphQL introspection is disabled by default . Previously, __schema and __type queries worked without any configuration. From 1.6.0, they return an error unless you explicitly opt in: If your project uses any of the following, you'll need to opt in before relying on introspection: Regular data queries are not affected. accountCollection , insertIntoAccountCollection , etc. continue to work normally regardless of this setting. Run this SQL once per schema you want to expose introspection on: If you already have a comment on your schema (e.g. for inflect_names ), combine the keys: Introspection exposes your full API surface — all types, fields, and relationships — to anyone who can reach the endpoint. Disabling it by default reduces the risk of API enumeration and makes it easier to keep private schemas private.",
-      "url": "https://supabase.com/changelog/46320-breaking-change-in-pg-graphql-1-6-0-graphql-introspection-disabled-by-default",
-      "category": "Breaking Change",
-      "category_matched": "breaking change",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -202,31 +214,19 @@
       "url": "https://supabase.com/changelog/46346-feature-preview-temporary-token-based-database-access",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
-      "id": "db1b28a5aa36f483",
-      "title": "Self-hosted Supabase: switching Studio from supabase_admin to postgres (breaking change)",
-      "date_raw": "May 18, 2026",
-      "date": "2026-05-18",
-      "description": "The week of June 15, 2026, the default docker-compose.yml in self-hosted Supabase will switch the database role used by Studio and postgres-meta from supabase_admin to postgres : This aligns self-hosted Supabase with the platform behavior introduced in late 2022 , which removed superuser access from the dashboard SQL editor and shifted ownership of user-created objects to postgres . Self-hosted has been running with the legacy behavior until now. ⚠️ Existing instances that pull this change need to run a one-time ownership migration script for the public schema, or new operations from Studio may fail on objects still owned by supabase_admin . You are affected if all of the following are true: You are not affected if you: If you have an existing self-hosted Supabase instance, follow the Remove superuser access guide : The script only touches the public schema. Supabase-managed schemas ( auth , storage , realtime , etc.) and any custom schemas you've created are left intact. If you have objects in custom schemas that you want migrated, you'll need to reassign their ownership manually. If you'd rather defer this for now, set POSTGRES_USER_READ_WRITE and PG_META_DB_USER back to supabase_admin in your override file. This is a default change, not a removal - but we recommend completing the migration soon to stay aligned with platform behavior.",
-      "url": "https://supabase.com/changelog/46081-self-hosted-supabase-switching-studio-from-supabase-admin-to-postgres-breaking-change",
+      "id": "52dc0a6816049ba5",
+      "title": "Breaking change in pg_graphql 1.6.0 — GraphQL introspection disabled by default",
+      "date_raw": "May 25, 2026",
+      "date": "2026-05-25",
+      "description": "Edit 2026-06-13: Rollout date pushed from 2026-06-15 to 2026-06-29 to allow additional AMI build verification. No other changes to the rollout plan. Starting with pg_graphql 1.6.0 (shipping in new Supabase projects from 2026-06-29 ), GraphQL introspection is disabled by default . Previously, __schema and __type queries worked without any configuration. From 1.6.0, they return an error unless you explicitly opt in: If your project uses any of the following, you'll need to opt in before relying on introspection: Regular data queries are not affected. accountCollection , insertIntoAccountCollection , etc. continue to work normally regardless of this setting. Run this SQL once per schema you want to expose introspection on: If you already have a comment on your schema (e.g. for inflect_names ), combine the keys: Introspection exposes your full API surface — all types, fields, and relationships — to anyone who can reach the endpoint. Disabling it by default reduces the risk of API enumeration and makes it easier to keep private schemas private.",
+      "url": "https://supabase.com/changelog/46320-breaking-change-in-pg-graphql-1-6-0-graphql-introspection-disabled-by-default",
       "category": "Breaking Change",
       "category_matched": "breaking change",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
-      "is_first_run_entry": true
-    },
-    {
-      "id": "6b94d8c8f22d7b34",
-      "title": "Self-hosted Supabase: upgrading from PG 15 to 17 (breaking change)",
-      "date_raw": "May 18, 2026",
-      "date": "2026-05-18",
-      "description": "The week of June 15, 2026, the default db image in the self-hosted Supabase docker-compose.yml will move from Postgres 15 to Postgres 17. ⚠️ If your database uses timescaledb , plv8 , plcoffee , or plls , you cannot upgrade to the Supabase images of PG 17 - these extensions are no longer included. This affects the default image tag only. Pinning to a specific supabase/postgres 15.x tag will continue to work, and the PG 15 images on Docker Hub will remain available. Existing Postgres 15 data directories will not auto-upgrade. Bringing up the new compose file against a PG 15 volume will fail to start - PG 17 cannot read a PG 15 data directory directly. You are affected if all of the following are true: You are not affected if you: If you have a self-hosted Supabase instance with data to preserve, you have two options. This is the recommended path for existing data. Read the upgrade how-to guide to learn more. Before running the script, create your own backup of ./volumes/db/data and the pgsodium key. The script will perform the following steps (high-level): Rollback to PG 15 is supported - the script keeps the original data directory, and the guide has the exact steps. Pin the PG 15 image in your docker-compose file: This is the lowest-friction option if you're not ready to upgrade. We'll continue publishing PG 15 images, but new features and fixes will land on PG 17 first (and subsequently on PG 18).",
-      "url": "https://supabase.com/changelog/46080-self-hosted-supabase-upgrading-from-pg-15-to-17-breaking-change",
-      "category": "Breaking Change",
-      "category_matched": "breaking change",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -238,7 +238,31 @@
       "url": "https://supabase.com/changelog/46084-self-hosted-supabase-making-analytics-and-vector-opt-in",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
+    },
+    {
+      "id": "6b94d8c8f22d7b34",
+      "title": "Self-hosted Supabase: upgrading from PG 15 to 17 (breaking change)",
+      "date_raw": "May 18, 2026",
+      "date": "2026-05-18",
+      "description": "The week of June 15, 2026, the default db image in the self-hosted Supabase docker-compose.yml will move from Postgres 15 to Postgres 17. ⚠️ If your database uses timescaledb , plv8 , plcoffee , or plls , you cannot upgrade to the Supabase images of PG 17 - these extensions are no longer included. This affects the default image tag only. Pinning to a specific supabase/postgres 15.x tag will continue to work, and the PG 15 images on Docker Hub will remain available. Existing Postgres 15 data directories will not auto-upgrade. Bringing up the new compose file against a PG 15 volume will fail to start - PG 17 cannot read a PG 15 data directory directly. You are affected if all of the following are true: You are not affected if you: If you have a self-hosted Supabase instance with data to preserve, you have two options. This is the recommended path for existing data. Read the upgrade how-to guide to learn more. Before running the script, create your own backup of ./volumes/db/data and the pgsodium key. The script will perform the following steps (high-level): Rollback to PG 15 is supported - the script keeps the original data directory, and the guide has the exact steps. Pin the PG 15 image in your docker-compose file: This is the lowest-friction option if you're not ready to upgrade. We'll continue publishing PG 15 images, but new features and fixes will land on PG 17 first (and subsequently on PG 18).",
+      "url": "https://supabase.com/changelog/46080-self-hosted-supabase-upgrading-from-pg-15-to-17-breaking-change",
+      "category": "Breaking Change",
+      "category_matched": "breaking change",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
+    },
+    {
+      "id": "db1b28a5aa36f483",
+      "title": "Self-hosted Supabase: switching Studio from supabase_admin to postgres (breaking change)",
+      "date_raw": "May 18, 2026",
+      "date": "2026-05-18",
+      "description": "The week of June 15, 2026, the default docker-compose.yml in self-hosted Supabase will switch the database role used by Studio and postgres-meta from supabase_admin to postgres : This aligns self-hosted Supabase with the platform behavior introduced in late 2022 , which removed superuser access from the dashboard SQL editor and shifted ownership of user-created objects to postgres . Self-hosted has been running with the legacy behavior until now. ⚠️ Existing instances that pull this change need to run a one-time ownership migration script for the public schema, or new operations from Studio may fail on objects still owned by supabase_admin . You are affected if all of the following are true: You are not affected if you: If you have an existing self-hosted Supabase instance, follow the Remove superuser access guide : The script only touches the public schema. Supabase-managed schemas ( auth , storage , realtime , etc.) and any custom schemas you've created are left intact. If you have objects in custom schemas that you want migrated, you'll need to reassign their ownership manually. If you'd rather defer this for now, set POSTGRES_USER_READ_WRITE and PG_META_DB_USER back to supabase_admin in your override file. This is a default change, not a removal - but we recommend completing the migration soon to stay aligned with platform behavior.",
+      "url": "https://supabase.com/changelog/46081-self-hosted-supabase-switching-studio-from-supabase-admin-to-postgres-breaking-change",
+      "category": "Breaking Change",
+      "category_matched": "breaking change",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -250,7 +274,7 @@
       "url": "https://supabase.com/changelog/45827-deprecation-notice-support-for-postgres-14-ending-on-1st-july-2026",
       "category": "Breaking Change",
       "category_matched": "breaking change",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -262,7 +286,7 @@
       "url": "https://supabase.com/changelog/45715-deprecation-notice-dropping-support-for-node-js-20",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -274,7 +298,7 @@
       "url": "https://supabase.com/changelog/45702-developer-update-may-2026",
       "category": "Improvement",
       "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -286,7 +310,7 @@
       "url": "https://supabase.com/changelog/45468-breaking-change-oauth-token-endpoint-will-return-http-200-instead-of-201",
       "category": "Breaking Change",
       "category_matched": "breaking change",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -298,7 +322,7 @@
       "url": "https://supabase.com/changelog/45329-breaking-change-tables-not-exposed-to-data-and-graphql-api-automatically",
       "category": "Breaking Change",
       "category_matched": "breaking change",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -310,7 +334,7 @@
       "url": "https://supabase.com/changelog/45233-feature-preview-rls-tester",
       "category": "Improvement",
       "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -322,7 +346,7 @@
       "url": "https://supabase.com/changelog/45071-automatic-postgrest-retries-for-transient-errors",
       "category": "Bug Fix",
       "category_matched": "patch",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -334,7 +358,7 @@
       "url": "https://supabase.com/changelog/44968-upcoming-tax-collection-on-supabase-invoices",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -346,7 +370,7 @@
       "url": "https://supabase.com/changelog/44938-public-alpha-declarative-schema-management-with-pg-delta",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -358,7 +382,7 @@
       "url": "https://supabase.com/changelog/44713-developer-update-april-2026",
       "category": "New Feature",
       "category_matched": "now available",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -370,7 +394,7 @@
       "url": "https://supabase.com/changelog/43644-edge-functions-rate-limits-on-recursive-nested-edge-functions-calls",
       "category": "Improvement",
       "category_matched": "performance",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -382,7 +406,7 @@
       "url": "https://supabase.com/changelog/43465-developer-update-march-2026",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -394,7 +418,7 @@
       "url": "https://supabase.com/changelog/42949-breaking-change-removing-access-to-openapi-spec-via-the-anon-key",
       "category": "Breaking Change",
       "category_matched": "breaking change",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -406,7 +430,7 @@
       "url": "https://supabase.com/changelog/42531-developer-update-february-2026",
       "category": "New Feature",
       "category_matched": "introducing",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -418,7 +442,7 @@
       "url": "https://supabase.com/changelog/42460-queue-table-inserts-edits-and-deletes-on-the-table-editor",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -430,7 +454,7 @@
       "url": "https://supabase.com/changelog/42180-breaking-change-pg-graphql-no-longer-enabled-automatically-within-approx-3-weeks-from-today",
       "category": "Breaking Change",
       "category_matched": "breaking change",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -442,7 +466,7 @@
       "url": "https://supabase.com/changelog/42031-sql-snippets-can-now-be-saved-in-local-studio",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -454,7 +478,7 @@
       "url": "https://supabase.com/changelog/41796-developer-update-january-2026",
       "category": "Improvement",
       "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -466,7 +490,7 @@
       "url": "https://supabase.com/changelog/41288-data-api-upgrade-to-postgrest-v14",
       "category": "Breaking Change",
       "category_matched": "breaking change",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -478,7 +502,7 @@
       "url": "https://supabase.com/changelog/41231-developer-update-december-2025",
       "category": "New Feature",
       "category_matched": "you can now",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -490,7 +514,7 @@
       "url": "https://supabase.com/changelog/40815-public-alpha-manage-vector-buckets-from-the-dashboard",
       "category": "Improvement",
       "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -502,7 +526,7 @@
       "url": "https://supabase.com/changelog/40734-dashboard-updates-101125-251125",
       "category": "Improvement",
       "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -514,7 +538,7 @@
       "url": "https://supabase.com/changelog/40349-notify-users-about-security-sensitive-actions-on-their-accounts",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -526,7 +550,7 @@
       "url": "https://supabase.com/changelog/40116-public-alpha-manage-analytics-buckets-from-the-dashboard",
       "category": "New Feature",
       "category_matched": "launch",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -538,7 +562,7 @@
       "url": "https://supabase.com/changelog/40083-dashboard-updates-201025-031125",
       "category": "New Feature",
       "category_matched": "you can now",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -550,7 +574,7 @@
       "url": "https://supabase.com/changelog/39773-enhanced-type-inference-for-embedded-functions-computed-relationships",
       "category": "Improvement",
       "category_matched": "improve",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -562,7 +586,7 @@
       "url": "https://supabase.com/changelog/39709-dashboard-updates-061025-201025",
       "category": "Improvement",
       "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -574,7 +598,7 @@
       "url": "https://supabase.com/changelog/39434-supabase-remote-mcp-server",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -586,7 +610,7 @@
       "url": "https://supabase.com/changelog/39378-potential-breaking-change-in-pgmq-from-1-4-4-to-1-5-1-and-temporary-halt-on-upgrade-for-existing-projects",
       "category": "Breaking Change",
       "category_matched": "breaking change",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -598,7 +622,7 @@
       "url": "https://supabase.com/changelog/39292-dashboard-updates-220925-061025",
       "category": "Improvement",
       "category_matched": "improve",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -610,7 +634,7 @@
       "url": "https://supabase.com/changelog/39197-supabase-js-client-libs-migration-to-monorepo",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -622,7 +646,7 @@
       "url": "https://supabase.com/changelog/38974-dashboard-updates-080925-220925",
       "category": "Improvement",
       "category_matched": "improve",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -634,7 +658,7 @@
       "url": "https://supabase.com/changelog/38771-changes-to-custom-jwt-and-signing-keys-issue-resolution",
       "category": "Improvement",
       "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -646,7 +670,7 @@
       "url": "https://supabase.com/changelog/38356-dashboard-updates-180825-010925",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -658,7 +682,7 @@
       "url": "https://supabase.com/changelog/38248-personal-access-tokens-expiration-usage-tracking",
       "category": "New Feature",
       "category_matched": "you can now",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -670,7 +694,7 @@
       "url": "https://supabase.com/changelog/38119-3x-cheaper-egress-for-cache-hits",
       "category": "New Feature",
       "category_matched": "launch",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -682,7 +706,7 @@
       "url": "https://supabase.com/changelog/38022-oauth-2-1-server-capabilities-for-supabase-auth",
       "category": "Improvement",
       "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -694,7 +718,7 @@
       "url": "https://supabase.com/changelog/37941-all-regions-now-run-deno-2-1-compatible-release",
       "category": "New Feature",
       "category_matched": "launch",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -706,7 +730,7 @@
       "url": "https://supabase.com/changelog/37869-change-in-realtime-js-affecting-node-js-22",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -718,7 +742,7 @@
       "url": "https://supabase.com/changelog/37798-deprecation-notice-dropping-support-for-python-s-gotrue-and-supafunc",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -730,7 +754,7 @@
       "url": "https://supabase.com/changelog/37655-dashboard-navigation-updates-project-settings",
       "category": "Improvement",
       "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -742,7 +766,7 @@
       "url": "https://supabase.com/changelog/37415-supabase-v17-4-1-062-was-withdrawn",
       "category": "Improvement",
       "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -754,7 +778,7 @@
       "url": "https://supabase.com/changelog/37234-coming-soon-combined-view-for-logs",
       "category": "Improvement",
       "category_matched": "improve",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -766,7 +790,7 @@
       "url": "https://supabase.com/changelog/37217-deprecation-notice-dropping-support-for-node-js-18",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -778,7 +802,7 @@
       "url": "https://supabase.com/changelog/37041-realtime-settings",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -790,7 +814,7 @@
       "url": "https://supabase.com/changelog/36850-update-to-edge-functions-regional-invocations",
       "category": "Improvement",
       "category_matched": "faster",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -802,7 +826,7 @@
       "url": "https://supabase.com/changelog/36814-deno-2-1-preview-hosted-environment",
       "category": "Breaking Change",
       "category_matched": "breaking change",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -814,7 +838,7 @@
       "url": "https://supabase.com/changelog/35851-forthcoming-postgres-17-release-notes",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -826,7 +850,7 @@
       "url": "https://supabase.com/changelog/35636-feature-preview-tabs-for-table-and-sql-editor",
       "category": "New Feature",
       "category_matched": "introducing",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -838,7 +862,7 @@
       "url": "https://supabase.com/changelog/35523-developer-update-april-2025",
       "category": "New Feature",
       "category_matched": "now available",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -850,19 +874,7 @@
       "url": "https://supabase.com/changelog/35495-dashboard-updates-210425-050525",
       "category": "New Feature",
       "category_matched": "you can now",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
-      "is_first_run_entry": true
-    },
-    {
-      "id": "50e00172ebd8e0a3",
-      "title": "Project scoped roles now available in Team plans",
-      "date_raw": "Apr 21, 2025",
-      "date": "2025-04-21",
-      "description": "Project scoped roles are now available for all Supabase Team plans. With project scoped roles, you can: Each member in the organization can be assigned a role scoped to the organization or to specific projects. If the member has a role at the organization level, they will have the equivalent permissions for that role across all current and future projects in the organization.  With project scoped permissions, you can assign members to roles scoped to specific projects within your organization.  To get started with project scoped roles visit your organization's team settings page to add users and manage their roles. If you're adding project scoped roles for a new user, you can only select one project when sending the invite. You can assign roles to multiple projects after the user accepts the invite.",
-      "url": "https://supabase.com/changelog/35172-project-scoped-roles-now-available-in-team-plans",
-      "category": "New Feature",
-      "category_matched": "now available",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -874,7 +886,19 @@
       "url": "https://supabase.com/changelog/35169-dashboard-updates-070425-210425",
       "category": "Improvement",
       "category_matched": "improve",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
+    },
+    {
+      "id": "50e00172ebd8e0a3",
+      "title": "Project scoped roles now available in Team plans",
+      "date_raw": "Apr 21, 2025",
+      "date": "2025-04-21",
+      "description": "Project scoped roles are now available for all Supabase Team plans. With project scoped roles, you can: Each member in the organization can be assigned a role scoped to the organization or to specific projects. If the member has a role at the organization level, they will have the equivalent permissions for that role across all current and future projects in the organization.  With project scoped permissions, you can assign members to roles scoped to specific projects within your organization.  To get started with project scoped roles visit your organization's team settings page to add users and manage their roles. If you're adding project scoped roles for a new user, you can only select one project when sending the invite. You can assign roles to multiple projects after the user accepts the invite.",
+      "url": "https://supabase.com/changelog/35172-project-scoped-roles-now-available-in-team-plans",
+      "category": "New Feature",
+      "category_matched": "now available",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -886,7 +910,7 @@
       "url": "https://supabase.com/changelog/34839-developer-update-march-2025",
       "category": "New Feature",
       "category_matched": "new:",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -898,7 +922,7 @@
       "url": "https://supabase.com/changelog/34794-dashboard-updates-240225-070425",
       "category": "New Feature",
       "category_matched": "introducing",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -910,7 +934,7 @@
       "url": "https://supabase.com/changelog/34634-supabase-management-api-get-logs-restrictions",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -922,7 +946,7 @@
       "url": "https://supabase.com/changelog/34494-upcoming-change-improved-experimental-routing-for-read-replica-load-balancers",
       "category": "Improvement",
       "category_matched": "improve",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -934,7 +958,7 @@
       "url": "https://supabase.com/changelog/34404-dedicated-pooler-with-pgbouncer",
       "category": "New Feature",
       "category_matched": "announcing",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -946,7 +970,7 @@
       "url": "https://supabase.com/changelog/34270-restricting-access-on-auth-storage-and-realtime-schemas-on-april-21-2025",
       "category": "Bug Fix",
       "category_matched": "patch",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -958,7 +982,7 @@
       "url": "https://supabase.com/changelog/34067-developer-update-february-2025",
       "category": "Improvement",
       "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -970,7 +994,7 @@
       "url": "https://supabase.com/changelog/34054-deno-2-1-preview-local-only",
       "category": "Bug Fix",
       "category_matched": "regression",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -982,7 +1006,7 @@
       "url": "https://supabase.com/changelog/33959-greatly-increased-third-party-auth-mau-quota-for-free-and-paid-plans",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -994,7 +1018,7 @@
       "url": "https://supabase.com/changelog/33835-dashboard-updates-10-02-25-24-02-25",
       "category": "New Feature",
       "category_matched": "introducing",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1006,7 +1030,7 @@
       "url": "https://supabase.com/changelog/33720-deploy-and-update-edge-functions-using-the-management-api",
       "category": "Improvement",
       "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1018,7 +1042,7 @@
       "url": "https://supabase.com/changelog/33690-feature-preview-inline-editor",
       "category": "New Feature",
       "category_matched": "introducing",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1030,7 +1054,7 @@
       "url": "https://supabase.com/changelog/33670-upcoming-breaking-change-to-dashboard-navigation",
       "category": "Breaking Change",
       "category_matched": "breaking change",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1042,7 +1066,7 @@
       "url": "https://supabase.com/changelog/33613-deploy-edge-functions-from-cli-without-needing-docker-import-files-outside-of-supabase-directory",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1054,7 +1078,7 @@
       "url": "https://supabase.com/changelog/33511-dashboard-updates-27-01-25-10-02-25",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1066,7 +1090,7 @@
       "url": "https://supabase.com/changelog/33416-developer-update-january-2025",
       "category": "Improvement",
       "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1078,7 +1102,7 @@
       "url": "https://supabase.com/changelog/33413-deprecation-of-fly-io-postgres-managed-by-supabase-on-april-11-2025",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1090,7 +1114,7 @@
       "url": "https://supabase.com/changelog/33144-dashboard-updates-13-01-25-27-01-25",
       "category": "Improvement",
       "category_matched": "faster",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1102,7 +1126,7 @@
       "url": "https://supabase.com/changelog/33121-relaxing-database-size-limit-on-free-plan-0-5-gb-database-size-per-project",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1114,7 +1138,7 @@
       "url": "https://supabase.com/changelog/33035-developer-update-december-2024",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1126,7 +1150,7 @@
       "url": "https://supabase.com/changelog/32925-enhanced-type-inference-for-json-fields-in-supabase-js",
       "category": "Improvement",
       "category_matched": "enhance",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1138,7 +1162,7 @@
       "url": "https://supabase.com/changelog/32815-add-static-files-to-edge-functions",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1150,19 +1174,7 @@
       "url": "https://supabase.com/changelog/32755-supabase-connection-pooler-deprecating-session-mode-on-port-6543-on-february-28-2025",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
-      "is_first_run_entry": true
-    },
-    {
-      "id": "864de5dd71416d5c",
-      "title": "Dashboard Updates [30/12/24 - 13/01/25]",
-      "date_raw": "Jan 13, 2025",
-      "date": "2025-01-13",
-      "description": "https://github.com/user-attachments/assets/1f752ebc-a814-4f1c-845f-4659a0dc87d3 The changes here addresses some UX friction whereby depending on the query, the detail panel of the log would be hard to read. We've hence updated the log detail drawing to add better spacing, the option to expand rows, and also use our TimestampInfo tooltip in the UI as well! PR: https://github.com/supabase/supabase/pull/31684 Link: https://supabase.com/dashboard/project/_/logs/explorer  PR: https://github.com/supabase/supabase/pull/31209 Link: https://supabase.com/dashboard/project/_/settings/storage It is now possible to top up your credit balance through your organization's billing settings. Read more about this in our discussions page here PR: https://github.com/supabase/supabase/pull/32680 Link: https://supabase.green/dashboard/org/_/billing Auth Advisors SQL Editor Logs Explorer Edge Functions Cron",
-      "url": "https://supabase.com/changelog/32741-dashboard-updates-30-12-24-13-01-25",
-      "category": "Improvement",
-      "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1174,7 +1186,19 @@
       "url": "https://supabase.com/changelog/32735-credit-balance-top-up",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
+    },
+    {
+      "id": "864de5dd71416d5c",
+      "title": "Dashboard Updates [30/12/24 - 13/01/25]",
+      "date_raw": "Jan 13, 2025",
+      "date": "2025-01-13",
+      "description": "https://github.com/user-attachments/assets/1f752ebc-a814-4f1c-845f-4659a0dc87d3 The changes here addresses some UX friction whereby depending on the query, the detail panel of the log would be hard to read. We've hence updated the log detail drawing to add better spacing, the option to expand rows, and also use our TimestampInfo tooltip in the UI as well! PR: https://github.com/supabase/supabase/pull/31684 Link: https://supabase.com/dashboard/project/_/logs/explorer  PR: https://github.com/supabase/supabase/pull/31209 Link: https://supabase.com/dashboard/project/_/settings/storage It is now possible to top up your credit balance through your organization's billing settings. Read more about this in our discussions page here PR: https://github.com/supabase/supabase/pull/32680 Link: https://supabase.green/dashboard/org/_/billing Auth Advisors SQL Editor Logs Explorer Edge Functions Cron",
+      "url": "https://supabase.com/changelog/32741-dashboard-updates-30-12-24-13-01-25",
+      "category": "Improvement",
+      "category_matched": "update",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1186,7 +1210,7 @@
       "url": "https://supabase.com/changelog/32677-type-validation-for-query-filter-values-in-supabase-js",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1198,7 +1222,7 @@
       "url": "https://supabase.com/changelog/32635-use-a-custom-npm-registry-for-edge-function-dependencies",
       "category": "New Feature",
       "category_matched": "now supports",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1210,7 +1234,7 @@
       "url": "https://supabase.com/changelog/31318-dashboard-updates-09-12-24-23-12-24",
       "category": "New Feature",
       "category_matched": "you can now",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1222,7 +1246,7 @@
       "url": "https://supabase.com/changelog/31041-dashboard-updates-18-11-24-09-12-24",
       "category": "New Feature",
       "category_matched": "you can now",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1234,7 +1258,7 @@
       "url": "https://supabase.com/changelog/30772-slack-v1-oauth-provider-deprecated-in-favour-of-slack-oidc",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1246,7 +1270,7 @@
       "url": "https://supabase.com/changelog/30606-removal-of-app-settings-jwt-secret-from-the-database",
       "category": "Improvement",
       "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1258,7 +1282,7 @@
       "url": "https://supabase.com/changelog/30526-dashboard-updates-04-11-24-18-11-24",
       "category": "Improvement",
       "category_matched": "improve",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1270,7 +1294,7 @@
       "url": "https://supabase.com/changelog/30324-supabase-js-release-candidate-2-46-2-rc-3-incoming-types-inferences-for-postgrest-fixes-and-feedbacks",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1282,7 +1306,7 @@
       "url": "https://supabase.com/changelog/30307-write-edge-functions-in-pure-javascript-instead-of-using-typescript",
       "category": "Improvement",
       "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1294,7 +1318,7 @@
       "url": "https://supabase.com/changelog/30291-use-deno-json-configuration-file-in-edge-functions",
       "category": "New Feature",
       "category_matched": "you can now",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1306,7 +1330,7 @@
       "url": "https://supabase.com/changelog/30264-dashboard-updates-21-10-24-04-11-24",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1318,7 +1342,7 @@
       "url": "https://supabase.com/changelog/30179-import-npm-packages-from-private-registries-in-edge-functions",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1330,7 +1354,7 @@
       "url": "https://supabase.com/changelog/30005-dashboard-updates-07-10-24-21-10-24",
       "category": "Improvement",
       "category_matched": "improve",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1342,7 +1366,7 @@
       "url": "https://supabase.com/changelog/29828-developer-update-september-2024",
       "category": "Improvement",
       "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1354,7 +1378,7 @@
       "url": "https://supabase.com/changelog/29798-improved-docs-information-architecture",
       "category": "Improvement",
       "category_matched": "improve",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1366,7 +1390,7 @@
       "url": "https://supabase.com/changelog/29710-dashboard-updates-23-09-24-07-10-24",
       "category": "Improvement",
       "category_matched": "improve",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1378,7 +1402,7 @@
       "url": "https://supabase.com/changelog/29633-xhtml-responses-are-only-allowed-with-a-custom-domain-enabled",
       "category": "New Feature",
       "category_matched": "you can now",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1390,7 +1414,7 @@
       "url": "https://supabase.com/changelog/29494-supabase-platform-access-control-project-permissions-breaking-changes-on-october-15-2024",
       "category": "Breaking Change",
       "category_matched": "breaking change",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1402,7 +1426,7 @@
       "url": "https://supabase.com/changelog/29447-dashboard-weekly-updates-16-09-24-23-09-24",
       "category": "Improvement",
       "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1414,7 +1438,7 @@
       "url": "https://supabase.com/changelog/29434-projects-on-xl-and-larger-compute-add-ons-can-now-create-up-to-5-read-replicas",
       "category": "New Feature",
       "category_matched": "launch",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1426,7 +1450,7 @@
       "url": "https://supabase.com/changelog/29370-supabase-auth-changes-to-default-email-provider",
       "category": "Breaking Change",
       "category_matched": "breaking change",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1438,7 +1462,7 @@
       "url": "https://supabase.com/changelog/29331-developer-update-august-2024",
       "category": "New Feature",
       "category_matched": "you can now",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1450,7 +1474,7 @@
       "url": "https://supabase.com/changelog/29289-supabase-auth-asymmetric-keys-support-in-2025",
       "category": "New Feature",
       "category_matched": "introducing",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1462,7 +1486,7 @@
       "url": "https://supabase.com/changelog/29239-dashboard-weekly-updates-02-09-24-09-09-24",
       "category": "Improvement",
       "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1474,7 +1498,7 @@
       "url": "https://supabase.com/changelog/29189-edge-functions-are-now-deno-1-45-compatible",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1486,7 +1510,7 @@
       "url": "https://supabase.com/changelog/29030-dashboard-weekly-updates-26-08-24-02-09-24",
       "category": "New Feature",
       "category_matched": "you can now",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1498,7 +1522,7 @@
       "url": "https://supabase.com/changelog/29004-dashboard-weekly-updates-26-08-24-30-08-24",
       "category": "Improvement",
       "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1510,7 +1534,7 @@
       "url": "https://supabase.com/changelog/28849-moving-to-hourly-usage-based-billing-for-databases-based-on-disk-consumption",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1522,19 +1546,7 @@
       "url": "https://supabase.com/changelog/28738-threshold-for-transitioning-projects-to-physical-backups-lowered-to-15gb",
       "category": "New Feature",
       "category_matched": "introducing",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
-      "is_first_run_entry": true
-    },
-    {
-      "id": "5ad2873ec3bea83a",
-      "title": "Developer Updates - July 2024",
-      "date_raw": "Aug 9, 2024",
-      "date": "2024-08-09",
-      "description": "Claim your ticket for Launch Week 12 kicking off August 12 and read on to learn about a number of new features we have to share with you for the month.  Join us August 12-16 for our next Launch Week event. We will be announcing a number of new features and giving away some great swag! Claim Your Ticket  You can now disable the Data API when creating a new project with a setting under \"Advanced Options\". This option bolsters the security of your data by preventing unintentional access from clients. You can change this behavior on an existing project via the project's API Settings .  Your project's Data API exposes the public schema by default, the most commonly used schema, and can lead to unintentional access to your data. Now, you can dictate which custom schema to expose via the Data API for better security and granular control.  On August 20, 2024, Supabase is changing billing for Storage from daily to hourly for new customers and gradually rolling it out for existing customers shortly thereafter. There are no billing changes for projects who continue to use Storage for the entire month while projects using Branching or Storage for partial months will see a reduction in their bill.  We have increased the number of Edge Functions across all plans at no extra cost and removed usage-based billing to simplify your bill.",
-      "url": "https://supabase.com/changelog/28519-developer-updates-july-2024",
-      "category": "New Feature",
-      "category_matched": "announcing",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1546,7 +1558,19 @@
       "url": "https://supabase.com/changelog/28493-let-s-encrypt-cross-signed-chain-will-no-longer-be-used-for-custom-domains-after-september-9-2024",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
+    },
+    {
+      "id": "5ad2873ec3bea83a",
+      "title": "Developer Updates - July 2024",
+      "date_raw": "Aug 9, 2024",
+      "date": "2024-08-09",
+      "description": "Claim your ticket for Launch Week 12 kicking off August 12 and read on to learn about a number of new features we have to share with you for the month.  Join us August 12-16 for our next Launch Week event. We will be announcing a number of new features and giving away some great swag! Claim Your Ticket  You can now disable the Data API when creating a new project with a setting under \"Advanced Options\". This option bolsters the security of your data by preventing unintentional access from clients. You can change this behavior on an existing project via the project's API Settings .  Your project's Data API exposes the public schema by default, the most commonly used schema, and can lead to unintentional access to your data. Now, you can dictate which custom schema to expose via the Data API for better security and granular control.  On August 20, 2024, Supabase is changing billing for Storage from daily to hourly for new customers and gradually rolling it out for existing customers shortly thereafter. There are no billing changes for projects who continue to use Storage for the entire month while projects using Branching or Storage for partial months will see a reduction in their bill.  We have increased the number of Edge Functions across all plans at no extra cost and removed usage-based billing to simplify your bill.",
+      "url": "https://supabase.com/changelog/28519-developer-updates-july-2024",
+      "category": "New Feature",
+      "category_matched": "announcing",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1558,7 +1582,7 @@
       "url": "https://supabase.com/changelog/28480-improved-invoices-and-more-timely-usage-data",
       "category": "Improvement",
       "category_matched": "improve",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1570,7 +1594,7 @@
       "url": "https://supabase.com/changelog/28438-moving-to-hourly-usage-based-billing-for-ipv4-custom-domain-and-point-in-time-recovery",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1582,7 +1606,7 @@
       "url": "https://supabase.com/changelog/28339-moving-to-hourly-billing-for-storage-size",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1594,7 +1618,7 @@
       "url": "https://supabase.com/changelog/28267-wrappers-wasm-fdw-is-on-public-alpha",
       "category": "Improvement",
       "category_matched": "improve",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1606,7 +1630,7 @@
       "url": "https://supabase.com/changelog/28154-developer-updates-june-2024",
       "category": "Breaking Change",
       "category_matched": "breaking change",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1618,7 +1642,7 @@
       "url": "https://supabase.com/changelog/28118-digicert-no-longer-being-used-as-the-ca-for-supabase-http-apis",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1630,19 +1654,7 @@
       "url": "https://supabase.com/changelog/28062-edge-functions-deploy-more-functions-at-no-extra-cost",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
-      "is_first_run_entry": true
-    },
-    {
-      "id": "b36c9341cfd2ebf8",
-      "title": "Supabase Platform Access Control: Organization Permissions Breaking Changes on July 26, 2024",
-      "date_raw": "Jul 15, 2024",
-      "date": "2024-07-15",
-      "description": "These breaking changes are rolling out on July 26, 2024 and affects all organizations that have members assigned either the Developer or Read-Only roles. All Supabase organizations invite users and assign them to one of the following roles as part of membership to an organization: Depending on the role, members are authorized to access a specific set of the organization's resources, such as permission to create a new project or change the billing email. We recently re-evaluated the access that the Developer and Read-Only roles have and decided to implement changes to restrict them on a couple of resources to improve your organizations' security. On July 26, 2024, we will turn off certain access that the Developer and Read-Only roles currently have to your organization's resources. The following table is to illustrate the breaking changes that will be going into effect: You can learn more about our Platform Access Control here: https://supabase.com/docs/guides/platform/access-control . If you have any questions or concerns please contact support . Existing integrations will continue to work. ↩ Role's permission to the resource and action will remain the same. ↩ ↩ 2 ↩ 3",
-      "url": "https://supabase.com/changelog/27993-supabase-platform-access-control-organization-permissions-breaking-changes-on-july-26-2024",
-      "category": "Breaking Change",
-      "category_matched": "breaking change",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1654,7 +1666,19 @@
       "url": "https://supabase.com/changelog/27988-dashboard-weekly-updates-08-07-24-15-07-24",
       "category": "Improvement",
       "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
+    },
+    {
+      "id": "b36c9341cfd2ebf8",
+      "title": "Supabase Platform Access Control: Organization Permissions Breaking Changes on July 26, 2024",
+      "date_raw": "Jul 15, 2024",
+      "date": "2024-07-15",
+      "description": "These breaking changes are rolling out on July 26, 2024 and affects all organizations that have members assigned either the Developer or Read-Only roles. All Supabase organizations invite users and assign them to one of the following roles as part of membership to an organization: Depending on the role, members are authorized to access a specific set of the organization's resources, such as permission to create a new project or change the billing email. We recently re-evaluated the access that the Developer and Read-Only roles have and decided to implement changes to restrict them on a couple of resources to improve your organizations' security. On July 26, 2024, we will turn off certain access that the Developer and Read-Only roles currently have to your organization's resources. The following table is to illustrate the breaking changes that will be going into effect: You can learn more about our Platform Access Control here: https://supabase.com/docs/guides/platform/access-control . If you have any questions or concerns please contact support . Existing integrations will continue to work. ↩ Role's permission to the resource and action will remain the same. ↩ ↩ 2 ↩ 3",
+      "url": "https://supabase.com/changelog/27993-supabase-platform-access-control-organization-permissions-breaking-changes-on-july-26-2024",
+      "category": "Breaking Change",
+      "category_matched": "breaking change",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1666,7 +1690,7 @@
       "url": "https://supabase.com/changelog/27946-postgres-13-deprecation-notice",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1678,19 +1702,7 @@
       "url": "https://supabase.com/changelog/27876-dashboard-weekly-updates-01-07-24-08-07-24",
       "category": "New Feature",
       "category_matched": "you can now",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
-      "is_first_run_entry": true
-    },
-    {
-      "id": "f2fd3df3dfda425b",
-      "title": "Dashboard Weekly Updates [17/06/24 - 24/06/24]",
-      "date_raw": "Jun 24, 2024",
-      "date": "2024-06-24",
-      "description": "One of our bigger papercuts in terms of billing is customers not understand compute pricing and that they cannot launch unlimited projects for $25 in total per month. Customers also get confused with \"Compute Hours\" on their bill. The changes aim to alleviate any \"surprise\" compute charges and serves as kaizen improvement. Changes involved are only applicable to paid plan organizations, as it's irrelevant for free plan organizations. PR: https://github.com/supabase/supabase/pull/27268 Link: https://supabase.com/dashboard/new/_ If you've tried updating a table via the Table Editor without an active sort in place, you'd have noticed that the rows seem to re-sort themselves, specifically the row that you were updating. While this is because rows are returned in an unspecified order without a sort clause from the select query, it certainly must've been a confusing UX. We've alleviated this problem by setting a default sort by clause when reading the table via the Table Editor, which will get overriden once you've set a sort via the UI. PR: https://github.com/supabase/supabase/pull/27097 Link: https://supabase.com/dashboard/project/_/editor General Database SQL Editor Query Performance Org Billing",
-      "url": "https://supabase.com/changelog/27498-dashboard-weekly-updates-17-06-24-24-06-24",
-      "category": "New Feature",
-      "category_matched": "launch",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1702,7 +1714,19 @@
       "url": "https://supabase.com/changelog/27497-paused-free-plan-projects-are-restorable-for-90-days",
       "category": "Improvement",
       "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
+    },
+    {
+      "id": "f2fd3df3dfda425b",
+      "title": "Dashboard Weekly Updates [17/06/24 - 24/06/24]",
+      "date_raw": "Jun 24, 2024",
+      "date": "2024-06-24",
+      "description": "One of our bigger papercuts in terms of billing is customers not understand compute pricing and that they cannot launch unlimited projects for $25 in total per month. Customers also get confused with \"Compute Hours\" on their bill. The changes aim to alleviate any \"surprise\" compute charges and serves as kaizen improvement. Changes involved are only applicable to paid plan organizations, as it's irrelevant for free plan organizations. PR: https://github.com/supabase/supabase/pull/27268 Link: https://supabase.com/dashboard/new/_ If you've tried updating a table via the Table Editor without an active sort in place, you'd have noticed that the rows seem to re-sort themselves, specifically the row that you were updating. While this is because rows are returned in an unspecified order without a sort clause from the select query, it certainly must've been a confusing UX. We've alleviated this problem by setting a default sort by clause when reading the table via the Table Editor, which will get overriden once you've set a sort via the UI. PR: https://github.com/supabase/supabase/pull/27097 Link: https://supabase.com/dashboard/project/_/editor General Database SQL Editor Query Performance Org Billing",
+      "url": "https://supabase.com/changelog/27498-dashboard-weekly-updates-17-06-24-24-06-24",
+      "category": "New Feature",
+      "category_matched": "launch",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1714,7 +1738,7 @@
       "url": "https://supabase.com/changelog/27338-developer-updates-may-2024",
       "category": "New Feature",
       "category_matched": "now supports",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1726,7 +1750,7 @@
       "url": "https://supabase.com/changelog/27349-edge-functions-are-now-deno-1-43-compatible",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1738,7 +1762,7 @@
       "url": "https://supabase.com/changelog/27166-dashboard-weekly-updates-03-06-24-10-06-24",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1750,7 +1774,7 @@
       "url": "https://supabase.com/changelog/27037-supabase-ssr-updates-and-roadmap-towards-v1-0-0",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1762,7 +1786,7 @@
       "url": "https://supabase.com/changelog/26650-log-drains-private-alpha",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1774,7 +1798,7 @@
       "url": "https://supabase.com/changelog/26421-updated-deployment-instructions-for-supabase-grafana-monitoring-application",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1786,7 +1810,7 @@
       "url": "https://supabase.com/changelog/26327-dashboard-weekly-updates-06-05-24-13-05-24",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1798,7 +1822,7 @@
       "url": "https://supabase.com/changelog/25860-developer-updates-april-2024",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1810,7 +1834,7 @@
       "url": "https://supabase.com/changelog/25842-jsr-modules-are-supported-in-edge-functions-edge-runtime",
       "category": "New Feature",
       "category_matched": "you can now",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1822,7 +1846,7 @@
       "url": "https://supabase.com/changelog/23433-dashboard-weekly-updates-22-04-24-29-04-24",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1834,7 +1858,7 @@
       "url": "https://supabase.com/changelog/23139-dashboard-weekly-updates-15-04-24-22-04-24",
       "category": "New Feature",
       "category_matched": "now supports",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1846,7 +1870,19 @@
       "url": "https://supabase.com/changelog/22525-platform-updates-march-2024",
       "category": "New Feature",
       "category_matched": "introducing",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
+    },
+    {
+      "id": "a660afd325215017",
+      "title": "Realtime Broadcast and Presence Authorization",
+      "date_raw": "Apr 4, 2024",
+      "date": "2024-04-04",
+      "description": "Discussion has been updated with solution chosen. Realtime Authorization for Broadcast and Presence is now available in Public Beta. See the official documentation . This post explains how authorization works for Realtime Broadcast and Realtime Presence. This allows you (the developer) to control access to Realtime Channels. We use Postgres Row Level Security to manage access. Developers create Policies which allow or deny access for your users. Using Studio’s SQL editor you can set RLS rules against the table realtime.messages which will define the rules for your users. Since you are using RLS policies you can do more complex examples. In a scenario where you have a schema with a table for rooms and one that creates an association between rooms and users. We'll use this example schema to be showcase RLS policies limiting Realtime functionality We can build more complex RLS rules using this information: Now to test it we can use a quick deno script by creating a index.ts This will return an error with the message You do not have permissions to read from this Topic But if we change our code to pass along an authenticated user, then we will be able to connect and receive / send messages. Do not forget that RLS policies can use other tables in them so this will give you all the flexibility you need to better fit your use case but be aware of the performance impact of heavy RLS queries or non-indexed fields. On connect, you need to send in the configuration that the channel will be private: true We’re working on the next version actively so we can provide a good developer experience. Please check the latest next version at https://www.npmjs.com/package/@supabase/realtime-js?activeTab=versions This library as changed the configuration settings to add private: true on channel connect to determine if the user will be connecting an RLS checked channel. When you connect with Realtime we set a connection configuration with your JWT, Topic and Headers using the following query: This query is only run when you connect to a topic. We’re also providing a new function to easily fetch the realtime.topic configuration with To achieve RLS checks on your Realtime connection we created a new table in the realtime schema to which you will be able to write RLS rules against it to control your topics extensions.   You won’t see any entries recorded in this table as we rollback the changes made to test out RLS policies to avoid creating clutter in your database.",
+      "url": "https://supabase.com/changelog/22484-realtime-broadcast-and-presence-authorization",
+      "category": "New Feature",
+      "category_matched": "now available",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1858,19 +1894,7 @@
       "url": "https://supabase.com/changelog/22457-increased-supavisor-client-connection-limits-across-paid-plans",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
-      "is_first_run_entry": true
-    },
-    {
-      "id": "a660afd325215017",
-      "title": "Realtime Broadcast and Presence Authorization",
-      "date_raw": "Apr 4, 2024",
-      "date": "2024-04-04",
-      "description": "Discussion has been updated with solution chosen. Realtime Authorization for Broadcast and Presence is now available in Public Beta. See the official documentation . This post explains how authorization works for Realtime Broadcast and Realtime Presence. This allows you (the developer) to control access to Realtime Channels. We use Postgres Row Level Security to manage access. Developers create Policies which allow or deny access for your users. Using Studio’s SQL editor you can set RLS rules against the table realtime.messages which will define the rules for your users. Since you are using RLS policies you can do more complex examples. In a scenario where you have a schema with a table for rooms and one that creates an association between rooms and users. We'll use this example schema to be showcase RLS policies limiting Realtime functionality We can build more complex RLS rules using this information: Now to test it we can use a quick deno script by creating a index.ts This will return an error with the message You do not have permissions to read from this Topic But if we change our code to pass along an authenticated user, then we will be able to connect and receive / send messages. Do not forget that RLS policies can use other tables in them so this will give you all the flexibility you need to better fit your use case but be aware of the performance impact of heavy RLS queries or non-indexed fields. On connect, you need to send in the configuration that the channel will be private: true We’re working on the next version actively so we can provide a good developer experience. Please check the latest next version at https://www.npmjs.com/package/@supabase/realtime-js?activeTab=versions This library as changed the configuration settings to add private: true on channel connect to determine if the user will be connecting an RLS checked channel. When you connect with Realtime we set a connection configuration with your JWT, Topic and Headers using the following query: This query is only run when you connect to a topic. We’re also providing a new function to easily fetch the realtime.topic configuration with To achieve RLS checks on your Realtime connection we created a new table in the realtime schema to which you will be able to write RLS rules against it to control your topics extensions.  You won’t see any entries recorded in this table as we rollback the changes made to test out RLS policies to avoid creating clutter in your database.",
-      "url": "https://supabase.com/changelog/22484-realtime-broadcast-and-presence-authorization",
-      "category": "New Feature",
-      "category_matched": "now available",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1882,7 +1906,7 @@
       "url": "https://supabase.com/changelog/22222-dashboard-weekly-updates-18-03-24-25-03-24",
       "category": "Improvement",
       "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1894,7 +1918,7 @@
       "url": "https://supabase.com/changelog/22135-migration-to-v2-platform-architecture",
       "category": "Improvement",
       "category_matched": "optimi",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1906,7 +1930,7 @@
       "url": "https://supabase.com/changelog/21974-dashboard-weekly-updates-04-03-24-11-03-24",
       "category": "Improvement",
       "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1918,7 +1942,7 @@
       "url": "https://supabase.com/changelog/21823-platform-updates-february-2024",
       "category": "Improvement",
       "category_matched": "performance",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1930,7 +1954,7 @@
       "url": "https://supabase.com/changelog/21732-dashboard-weekly-updates-26-02-24-04-03-24",
       "category": "New Feature",
       "category_matched": "you can now",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1942,7 +1966,7 @@
       "url": "https://supabase.com/changelog/21563-dashboard-weekly-updates-19-02-24-26-02-24",
       "category": "New Feature",
       "category_matched": "launch",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1954,7 +1978,7 @@
       "url": "https://supabase.com/changelog/21386-paid-organizations-can-now-launch-projects-on-bigger-compute-immediately",
       "category": "New Feature",
       "category_matched": "launch",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1966,7 +1990,7 @@
       "url": "https://supabase.com/changelog/21366-dashboard-weekly-updates-12-02-24-19-02-24",
       "category": "Improvement",
       "category_matched": "improve",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1978,7 +2002,7 @@
       "url": "https://supabase.com/changelog/21219-dashboard-weekly-updates-05-02-24-12-02-24",
       "category": "New Feature",
       "category_matched": "you can now",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -1990,7 +2014,7 @@
       "url": "https://supabase.com/changelog/21042-platform-updates-january-2024",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -2002,7 +2026,7 @@
       "url": "https://supabase.com/changelog/20863-dashboard-weekly-updates-22-01-24-29-01-24",
       "category": "Improvement",
       "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -2014,7 +2038,7 @@
       "url": "https://supabase.com/changelog/20622-dashboard-weekly-updates-15-01-24-22-01-24",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -2026,7 +2050,7 @@
       "url": "https://supabase.com/changelog/20522-supavisor-starts-enforcing-network-restrictions",
       "category": "Improvement",
       "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -2038,7 +2062,7 @@
       "url": "https://supabase.com/changelog/20512-ipv4-addon-for-projects-available",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -2050,7 +2074,7 @@
       "url": "https://supabase.com/changelog/20430-dashboard-weekly-updates-08-01-24-15-01-24",
       "category": "New Feature",
       "category_matched": "you can now",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -2062,7 +2086,7 @@
       "url": "https://supabase.com/changelog/20358-supavisor-1-1-6",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -2074,7 +2098,7 @@
       "url": "https://supabase.com/changelog/20346-platform-updates-december-2023",
       "category": "New Feature",
       "category_matched": "launch",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -2086,7 +2110,7 @@
       "url": "https://supabase.com/changelog/20313-supavisor-1-1-5",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -2098,7 +2122,7 @@
       "url": "https://supabase.com/changelog/20231-dashboard-weekly-updates-01-01-24-01-08-24",
       "category": "Improvement",
       "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -2110,7 +2134,7 @@
       "url": "https://supabase.com/changelog/20195-supavisor-v1-1-2-allow-list-and-client-heartbeat-interval",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -2122,7 +2146,7 @@
       "url": "https://supabase.com/changelog/20122-threshold-for-transitioning-projects-to-physical-backups-lowered-to-40gb",
       "category": "New Feature",
       "category_matched": "introducing",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -2134,115 +2158,7 @@
       "url": "https://supabase.com/changelog/19827-dashboard-weekly-updates-11th-dec-18th-dec",
       "category": "New Feature",
       "category_matched": "launch",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
-      "is_first_run_entry": true
-    },
-    {
-      "id": "609411ff695f04c3",
-      "title": "May Beta 2021 [d]",
-      "date_raw": "Dec 13, 2023",
-      "date": "2023-12-13",
-      "description": "Apple & Twitter Logins, Supabase Grid, Go & Swift Libraries. Lots of great stuff to try out this month. This is also available as a blog post and a video demo . Did you know: if you ship an app to the App Store with any third-party logins, you're required to enable Apple logins as well? Now you can with Supabase Auth.  You can also use Twitter as an OAuth provider with Supabase Auth. Twitter has a very archaic OAuth implementation, so this one took a while.  We shipped a new Policy Editor for managing Row Level Security on your Storage. We provide some templates to simplify the process for new developers.  We are still working on Open Sourcing our Dashboard, and took another step closer by publicly releasing a new Supabase Grid . It's not ready to use outside of the Supabase ecosystem, but over time we hope to make it usable with any Postgres Database.  There are a huge number of Supabase developers in Japan and China, and at their request we've launched Tokyo as a region.  You can now retrieve your data as Comma Separated Values. Thanks to @andreivreja for the awesome PR .  The community started developing the Go libraries. postgrest-go is completed, @Yusuf_Papurcu and @muratmirgun are working on the remaining libraries.  The community started developing the Swift libraries too. @satishbabariya is making huge progress on storage-swift , gotrue-swift , realtime-swift , and supabase-swift .  We started a weekly 1-hour live stream where we build in public. If you want to keep up to date, make sure you subscribe to our YouTube channel or follow us on Twitter . We're planning another Launch Week at the end of July. We'll probably have a quiet month of shipping.",
-      "url": "https://supabase.com/changelog/19689-may-beta-2021-d",
-      "category": "New Feature",
-      "category_matched": "you can now",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
-      "is_first_run_entry": true
-    },
-    {
-      "id": "cebe4adabf758d5f",
-      "title": "April Beta 2021",
-      "date_raw": "Dec 13, 2023",
-      "date": "2023-12-13",
-      "description": "This month was a \"gardening\" month for Supabase. The team focused on stability, security, and community support. Check out what we were working on below, as well as some incredible Community contributions. This is also available as a blog post and a video demo . We're a developer tool, which means that Dark Mode is extremely popular .  While Dark mode is great, for some people it's not an option. Dark Mode is difficult to use for developers with astigmatisms, or even just working in brightly-lit environments. So today we're shipping Light Mode. Access it in the settings of your Dashboard .  With the help of the community, we started internationalizing our main repository:  We released Storage Api docs built using OpenAPI (swagger).  We open-sourced a server which keeps any Postgres database in sync with Stripe. This is experimental only. We're evaluating other tools such as Singer , which provide a more general solution (but are less \"realtime\"), and we're opening it up here to gather feedback.  One of the most powerful Postgres features is \"recursive CTEs\" which can be used for nested items (comments, pages, friend-graphs). @lawrencecchen has built a full Threaded Comments demo which you can Deploy with a single click . Want to add comments to your blog with Full Text Search ? Just use Postgres.  It looks like @burggraf2 got tired of waiting for us to ship Functions, and decided to build a whole JS ecosystem within his Supabase database. If you want to write PG functions in JS, import remote libraries from the web, and console log to your browser, check out this SupaScript repo . Supabase Github Star Growth  Source: repository.surf/supabase If you want to keep up to date, make sure you subscribe to our YouTube channel or follow us on Twitter . You might have noticed our Dashboard slowly changing (improving), as we migrate the components out to our open source UI Library . This progression is an important step towards offering a UI for Local Development and Self Hosting . We're also working on our Workflows engine . This is quite a large task, but we're making progress and aiming to ship sometime in July. We started hiring .",
-      "url": "https://supabase.com/changelog/19688-april-beta-2021",
-      "category": "Improvement",
-      "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
-      "is_first_run_entry": true
-    },
-    {
-      "id": "d67121e88d373afe",
-      "title": "Platform updates: October 2023",
-      "date_raw": "Dec 13, 2023",
-      "date": "2023-12-13",
-      "description": "We've released @supabase/ssr , which makes it super easy to use cookies for storing user sessions. We’ve updated npx create-next-app -e with-supabase to use @supabase/ssr and made it compatible with Next.js 14. Read the blog post .  pgvector is becoming the vector store of choice for developers. We’ve put it to the test against Pinecone and found that it performs better on cost and query throughput, without sacrificing accuracy. See the full benchmarks  You can now manage Storage buckets with the Supabase CLI: Managing Storage buckets with CLI works best if there are less than 100k objects in your bucket and each of them is smaller than 20MB. Reference docs are here .  Supabase Studio is improved many times per day, here is some of what's new: Check them out .  Secure your Supabase account with Multi-Factor Authentication. You can now add a time-based one-time password (TOTP), managed by apps such as 1Password, Authy, Google Authenticator or Apple's Keychain. Check out the doc",
-      "url": "https://supabase.com/changelog/19705-platform-updates-october-2023",
-      "category": "New Feature",
-      "category_matched": "new:",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
-      "is_first_run_entry": true
-    },
-    {
-      "id": "b4c86335a1e542f8",
-      "title": "June Beta 2021",
-      "date_raw": "Dec 13, 2023",
-      "date": "2023-12-13",
-      "description": "Supabase is gearing up for another Launch Week on July the 26th. Until then, here's a few new things to try. This is also available as a blog post and a video demo . Vercel just released their new integrations, which means you can now deploy a Postgres database on Supabase directly from your Vercel account. Check it out! vercel.com/integrations/supabase  Building a community? There's almost no better tool than Discord (we're even trialling it ourselves). If you're building a community product, Discord logins are the perfect option.  We spent the month building up a new Guides section in our Docs. Here are a few highlights: Ever wanted to build a Search Engine? We just released a guide which shows you how to implement Full Text Search using Postgres .  We released step-by-step guides to help you set up OAuth with Apple , Bitbucket , Facebook , GitHub , GitLab , Google , and Twitter .  Did you know that you can use Javascript inside your Postgres database? Here's how, with the plv8 extension .  Want to share all your favourite memes? Now it's even easier with Public Storage Buckets. Simply mark a bucket as \"Public\" and the content will be accessible without a login. Supabase Storage now supports upsert . Shoutout to @ankitjena for this Pull Request .  When things go wrong, sometime the best thing you can do is reboot. We released a restart button in the Dashboard, the first of many debugging tools we'll be releasing over the next few months.  We added a new Table Policy Editor which makes Row Level Security even easier. We even included a few templates to get you started.  We run a weekly 1-hour live stream where we build in public. If you want to keep up to date, make sure you subscribe to our YouTube channel or follow us on Twitter .",
-      "url": "https://supabase.com/changelog/19690-june-beta-2021",
-      "category": "New Feature",
-      "category_matched": "now supports",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
-      "is_first_run_entry": true
-    },
-    {
-      "id": "af1181bfa2814939",
-      "title": "Platform updates June 2023",
-      "date_raw": "Dec 13, 2023",
-      "date": "2023-12-13",
-      "description": "Supabase Auth now has full native support for Sign in with Apple and Google, which means it can now be used with one-tap sign in methods like Sign in with Apple JS, Sign in with Google for Web, or even in Chrome extensions. Learn more  It’s been a busy month for the Supabase CLI. We have added a tonne of new features: See all updates  We have made huge improvements to the billing tooling inside Supabase Studio, including: New subscription page | New usage page  Added the popular social platform Kakao as new social provider. Allow your users to effortlessly sign in using their Kakao accounts and make authentication a breeze while expanding your app's reach to a wider audience. Login with Kakao",
-      "url": "https://supabase.com/changelog/19703-platform-updates-june-2023",
-      "category": "Improvement",
-      "category_matched": "improve",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
-      "is_first_run_entry": true
-    },
-    {
-      "id": "12aed1ffd31c6243",
-      "title": "Supavisor 1.0",
-      "date_raw": "Dec 13, 2023",
-      "date": "2023-12-13",
-      "description": "Supavisor 1.0 is released. Rollout to Supabase hosted projects planned for next week. Notable changes include: See the full changelog: https://github.com/supabase/supavisor/releases/tag/v1.0.0",
-      "url": "https://supabase.com/changelog/19669-supavisor-1-0",
-      "category": "Improvement",
-      "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
-      "is_first_run_entry": true
-    },
-    {
-      "id": "21306b0dcf3063e2",
-      "title": "August Beta 2021",
-      "date_raw": "Dec 13, 2023",
-      "date": "2023-12-13",
-      "description": "We've raised $30M and shipped a bunch of features. Let's dive into what's been happening at Supabase during the month of August. This is also available as a blog post and a video demo . We raised our Series A. We'll use the funds to do more of the same - ship features and hire open source developers. We'll release more details soon. Read more on TechCrunch .  If you've been waiting for Row Level Security to land in Postgres subscriptions , then you're going to love our new repo: Write Ahead Log Realtime Unified Security (WALRUS) . The name might be a bit forced, but the security design is deliberate. It's not in production yet, but we're making the repo public for comments using an RFC process .  If you're using SMS login in Auth v2 , you can now customize the SMS which is sent to your users. Read more in the docs .  Thanks entirely to @dshukertjr , we now have in-depth reference Dart documentation for CRUD, Auth, Realtime and more!  We added another region for those wanting to host their data and APIs in Seoul. We now have 12 regions to choose from  You can now create columns while creating your table. We've also added improvements for composite primary keys and foreign key creation.  Our previous importer would choke on CSV files which were too large. Not any more!  We now provide a handy copy utility for various database connection strings because we were so tired of looking them up on Stack Overflow.  RLS can be a bit foreign for developers getting started with Postgres. This video by @_dijonmusters demystifies it. If you find the video a useful medium for learning, consider subscribing to our channel . https://www.youtube.com/watch?v=Ow_Uzedfohk We held a one-week async Hackathon. Check out all the winners - it was truly impressive what people were able to build in just 7 days.  The Supabase team didn't want to miss out on the fun so we held our own hackathon. It was a good way to dog-food. Some notable projects include  We hit 18,000 stars on GitHub, and got to the top of GitHub trending for Typescript.  repository.surf/supabase If you want to keep up to date, make sure you subscribe to our YouTube channel or follow us on Twitter . Last December we moved from Alpha to Beta , with a focus on Security, Performance, and Reliability. After a couple of Launch Weeks pushing out new and sexy features, we have decided it's time to focus on these again. By the time we're done, Supabase will be production-ready for all use cases.",
-      "url": "https://supabase.com/changelog/19692-august-beta-2021",
-      "category": "New Feature",
-      "category_matched": "you can now",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
-      "is_first_run_entry": true
-    },
-    {
-      "id": "d7d288290b86c17c",
-      "title": "September Beta 2021",
-      "date_raw": "Dec 13, 2023",
-      "date": "2023-12-13",
-      "description": "Did you know it's been 2 years since the first commit to Realtime, our real-time engine for Postgres? Before we even existed as a company! We spent this month improving docs and content content, improving UX, and onboarding Developer Advocates !  To kick off Hacktoberfest , another Supabase Hackathon is happening right now . You've got another 7 days to be in to win a limited edition t-shirt. We added support for AbortController in our Javascript library so that you can abort long-running queries. [ Docs ] We've made a number of changes to the Dashboard to expose some great features of PostgreSQL including: We've improved the column Type field so that it supports your custom types . We've made it simple to add a unique constraint. By popular request, you can now view all columns in a table at a glance and edit them in bulk. We updated our grid to support relationships across multiple schemas. We've revamped the Auth docs - The docs are now broken down into Authentication and Authorization , and organized alongside our Deep Dive series. Low Code demo, Using Supabase with Clutch.io - @_dijonmusters ran a session at General Assembly showing how to use these two tools together to create apps using a low code approach. https://youtu.be/5fsKMTeBKKY There was a lot of new content this month. We hit 16.5k followers. Follow us there for advance frontend tips and 👁️⚡👁️ Not far from 20K stars: github.com/supabase/supabase Source: repository.surf/supabase Our Discord is growing fast. Come hangout with 3500+ developers building on Supabase today: discord.supabase.com We're Hiring SREs . We're fully remote and we love Open Source. See open roles . We're warming up for another Launch Week! Last time was \" Launch Week II: the SQL \". We're going to need another month to come up with a good pun again, so we'll aim for November.",
-      "url": "https://supabase.com/changelog/19693-september-beta-2021",
-      "category": "New Feature",
-      "category_matched": "you can now",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
-      "is_first_run_entry": true
-    },
-    {
-      "id": "3152c11cd6338dbe",
-      "title": "Platform update January 2023",
-      "date_raw": "Dec 13, 2023",
-      "date": "2023-12-13",
-      "description": "The first month of the year was very productive here at Supabase. Here is a highlight of what we shipped during January:  pgvector is a popular PostgreSQL extension for storing embeddings and performing vector similarity search. It was one of the most requested extensions by the AI/ML community and is now available thanks to gregnr . Read the announcement  Greg wasted no time and took pgvector for a spin, he combined it with OpenAI to build Supabase Clippy, a next-generation doc search. The first implementation is a 1-week MVP and fully open source, so you can build on top of it.  We have released extensive reference docs for C# and Python, detailing every object and method. What are you going to build?  Views, Materialized Views, and Foreign Tables are three database objects that provide a powerful way to access and organize and transform data without duplication. Read the docs  WebP is a modern image format that provides superior lossless and lossy compression for images on the web. We are enabling format conversion by default for anyone who has Image Transformations. You can opt out by including format: origin in the transformation parameters. Read the docs - Postgres Extension: Another powerful and time-tested extension, pg_repack, is added to Supabase. [PR] - Auth: Multi-tab session support using the new browser BroadcastChannel API. If a user logs out on one tab, they will now be logged out on all tabs. [PR] - Postgres: Superior speed with lz4 database compression. [PR] - Postgres: Use ICU locales and collations for text attribute ordering in database queries. [PR] - Docs: New guide on scheduling functions with pg_cron. [Guide] - Edge Functions: You can now download source codes of deployed edge functions from the CLI. [Doc]",
-      "url": "https://supabase.com/changelog/19699-platform-update-january-2023",
-      "category": "New Feature",
-      "category_matched": "now available",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -2254,55 +2170,7 @@
       "url": "https://supabase.com/changelog/19701-platform-updates-april-2023",
       "category": "New Feature",
       "category_matched": "you can now",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
-      "is_first_run_entry": true
-    },
-    {
-      "id": "a624b8dd1208ad1c",
-      "title": "Platform updates: 30 Nov 2021",
-      "date_raw": "Dec 13, 2023",
-      "date": "2023-12-13",
-      "description": "The PostgREST release notes document some changes to the way GUC variables are handled here . Supabase has created a config flag in the Dashboard to ensure that this will not be a breaking change. These changes are required before you can upgrade to PostgreSQL 14+, or use Realtime RLS. Supabase has already updated all the default auth functions ( auth.uid() , auth.role() and auth.email() ), however we have no way of updating functions which we have not written ourselves. You need to update all functions that are using the legacy GUC naming convention ( current_setting('request.jwt.claims.XXX', true) ) to use the new convention ( current_setting('request.jwt.claims', true)::json->>'XXX' ). After you have made this change, you can safely For example, Supabase rewrote the auth.role() functions like this, to handle both legacy and new:",
-      "url": "https://supabase.com/changelog/19695-platform-updates-30-nov-2021",
-      "category": "Breaking Change",
-      "category_matched": "breaking change",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
-      "is_first_run_entry": true
-    },
-    {
-      "id": "e0c6476a633bbf47",
-      "title": "Platform updates: August 2023",
-      "date_raw": "Dec 13, 2023",
-      "date": "2023-12-13",
-      "description": "pgvector v0.5.0 adds Hierarchical Navigable Small World (HNSW), a new type of index that ensures lightning-fast vector searches, especially in high-dimensional spaces and embeddings. Blog post  We are all about open source collaboration, and Hugging Face is one of the open source communities we admire most. That’s why we've added Hugging Face support in our Python Vector Client and Edge Functions (Javascript).  The CLI received some serious upgrades including observability tools, streamlined backups, and enhanced migrations. But that's not all – the big game-changer is the introduction of Supabase branching which we’re rolling out to selected customers.  Supabase Studio brings some huge new features, including AI SQL editor, Schema diagrams, Wrappers UI, and a lot more!  With the release of OAuth2 applications, we've made it easier than ever for our partners to extend the Supabase platform with useful tooling.  The New Supabase x Vercel integration streamlines the process of creating, deploying, and maintaining web applications with several enhancements. Plus, it fully supports the App Router in Next.js ▲ Blog post  Supavisor is a scalable, cloud-native Postgres connection pooler written in Elixir. It has been developed with multi-tenancy in mind, handling millions of connections without significant overhead or latency. We’re rolling it out to every database on our platform.  Launch Week is an event for our community, so it’s a good time to look back at what happened in the last months (spoiler: a lot). Blog post HIPAA and SOC2 Type 2  Supabase is officially SOC2 Type 2 and HIPAA compliant! In this write-up, we offer insights into what you can expect if you’re planning to go through the same process. Blog post Shipping doesn’t stop here at Supabase! We are back in full shipping mode and already thinking about the next LW. These are some of the things we’ve been working on:",
-      "url": "https://supabase.com/changelog/19704-platform-updates-august-2023",
-      "category": "New Feature",
-      "category_matched": "launch",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
-      "is_first_run_entry": true
-    },
-    {
-      "id": "78a16f2d89cb78bc",
-      "title": "Platform Update February 2023",
-      "date_raw": "Dec 13, 2023",
-      "date": "2023-12-13",
-      "description": "The most popular GraphQL IDE/API explorer is now built into the dashboard! You can now explore and query your GraphQL API produced by pg_graphql . Try it now .  We've updated our Docs search functionality to use pgvector + OpenAI. Still no cease and desist from Microsoft, so you can continue to ask Clippy any Supabase-specific questions 📎💚 Ask Clippy.  Do you use multiple Edge Functions in your project? Then celebrate! Supabase CLI 1.36+ now supports serving multiple Edge Functions at the same time. To enable the feature, just run supabase functions serve in your project. Check the docs.  We rewrote the Postgres Dockerfile with multi-stage builds so that each extension is compiled in its own separate stage. This reduces the size of the image from 1.3GB to 250MB, enabling a much faster boot time. See it yourself  We've improved database role management. You can create, update, and delete database roles through the dashboard. Just one small step towards column-level security Check it out.  API docs got a light touchup and were moved to the table editor. You can now look up API methods and generate & download type files right there ✨ Check it out. Postgres Extensions : We're rolling out some fixes for several Postgres extensions. Check your Dashboard notifications to see if you need to take any actions. Auth : Added full OpenAPI 3.0 spec which provides a comprehensive overview of the API with documentation on each request. PR Database : supabase-js now infers the response type from your query. If the inferred type is incorrect, you can use .returns<MyType>() to override it. Doc Dashboard : Improved database roles management, you can now create, update and delete database roles through the dashboard. Dashboard Dashboard : We've provided a reference panel showing all available paths that can be queried from each respective source that improves the Logs Explorer experience. Dashboard - Edge Functions : upgraded to Deno 1.30.3, that supports TypeScript 4.9.x and introduces satisfies . Thanks to Benjamin Dobell 🙏. PR",
-      "url": "https://supabase.com/changelog/19700-platform-update-february-2023",
-      "category": "Bug Fix",
-      "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
-      "is_first_run_entry": true
-    },
-    {
-      "id": "eb5c72d8887b7d79",
-      "title": "Platform Updates November 2022",
-      "date_raw": "Dec 13, 2023",
-      "date": "2023-12-13",
-      "description": "Launch Week 6 is just around the corner! We’re saving most of November’s updated as a surprise for Launch Week, but we still had time to ship some goodies this month.  Next week, we go all out for LW6. It’s 5 days of shipping, including major features requested by the community. You don’t want to miss a thing, so make sure to claim your free ticket (and you might win some very special SupaSwag). Get your ticket  It’s here! The much-awaited Remix Auth Helpers make server-side auth even easier and with a better experience. Up to date with supabase-js V2 and can be used with Typescript. Read the docs  We launched a new YouTube series, Edgy Edge Functions , where we take a deep look at a new function every week. Plus, we published three new functions examples: Generate OG Images , Build API servers using Oak , and Generate Screenshots using Puppeteer . NextAuth Supabase Adapter. Docs . This allows you to run NextAuth as your authentication server while storing user and session data in a dedicated next_auth schema in your Supabase Database. Complete with support for RLS . Do note that NextAuth is a standalone Authentication server that does not interface with Supabase Auth and therefore provides a different feature set. Fixed two issues with the supabase.auth.signOut function: cookies not clearing properly and session not removed . You can now customize magic links by providing access to the {{ .TokenHash }} . PR Now you can do redirects from your functions. PR Conda support ( conda install -c conda-forge supabase and everything else in py)",
-      "url": "https://supabase.com/changelog/19698-platform-updates-november-2022",
-      "category": "Bug Fix",
-      "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -2314,19 +2182,55 @@
       "url": "https://supabase.com/changelog/19697-platform-updates-october-2022",
       "category": "Bug Fix",
       "category_matched": "patch",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
-      "id": "3e687d800b3dab0c",
-      "title": "July Beta 2021",
+      "id": "12aed1ffd31c6243",
+      "title": "Supavisor 1.0",
       "date_raw": "Dec 13, 2023",
       "date": "2023-12-13",
-      "description": "Supabase is gearing up for another Launch Week on July the 26th. Until then, here's a few new things to try. This is also available as a blog post and a video demo . Following the success of our first Launch Week in March, we finished the July with \" Launch Week II: The SQL \". The community has been sieving through a slew of bad puns and retro memes to discover the new feature announcements.  Your users can now log in with SMS based mobile auth! We have a Twilio integration ( Guide Here ) and will be adding more providers soon. Other Auth updating include, Twitch logins, and the ability to generate invite, recovery, confirmation, and magic links via the API, for people who want more control over the email templating flow. Read the blog post here .  Storage updates include Media Streaming, Public Buckets, Directory Uploads, and a Performance Improvements. Streaming Media in particular opens up a whole new host of potential use cases, learn more about the updates here .  We made some major new additions to the dashboard including usage statistics, a new project home, and tons of database insights. Check the post here on what you get and how we built it.  You'll find us hanging out regularly in the #hangout channel. We even \"live-fixed\" some production errors in there on Monday night (which occurred literally 1 hour before our first announcement of the week! Typical!). We're fast approaching 1,500 members so come and join the action! discord.supabase.com  All new Supabase projects will be launched with PostgreSQL 13.3, and we're working on a migration path for old projects. This gives you looooaads of new stuff out the box .  We worked with our friends at PostgREST to make some huge improvements . For those of you who don't know, every Supabase instance comes with a dedicated PostgREST server by default, which provides the auto-generated CRUD API that we wrap with supabase-js .  Our community driven libs for the fasted growing mobile and web framework are now in beta. Learn more by following the Quickstart guide .  We're running a week long hackathon starting NOW. There are some legit prizes, and you can win in a bunch of different categories. Check the full instructions here on how to participate. Submissions close next Friday at midnight PST.  We made an announcement on the progress of functions, and even shipped a few preliminary components, try them out and give us feedback as we continue to move towards this next major milestone. Read the latest updates here .  Get your hands on some Supabase Swag , hand packed and mailed by our team based in Singapore.  Supabase Github Star Growth  If you want to keep up to date, make sure you subscribe to our YouTube channel or follow us on Twitter . Security, stability, performance ... and Functions.",
-      "url": "https://supabase.com/changelog/19691-july-beta-2021",
-      "category": "Bug Fix",
-      "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "description": "Supavisor 1.0 is released. Rollout to Supabase hosted projects planned for next week. Notable changes include: See the full changelog: https://github.com/supabase/supavisor/releases/tag/v1.0.0",
+      "url": "https://supabase.com/changelog/19669-supavisor-1-0",
+      "category": "Improvement",
+      "category_matched": "(default fallback)",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
+    },
+    {
+      "id": "3152c11cd6338dbe",
+      "title": "Platform update January 2023",
+      "date_raw": "Dec 13, 2023",
+      "date": "2023-12-13",
+      "description": "The first month of the year was very productive here at Supabase. Here is a highlight of what we shipped during January:   pgvector is a popular PostgreSQL extension for storing embeddings and performing vector similarity search. It was one of the most requested extensions by the AI/ML community and is now available thanks to gregnr . Read the announcement   Greg wasted no time and took pgvector for a spin, he combined it with OpenAI to build Supabase Clippy, a next-generation doc search. The first implementation is a 1-week MVP and fully open source, so you can build on top of it.   We have released extensive reference docs for C# and Python, detailing every object and method. What are you going to build?   Views, Materialized Views, and Foreign Tables are three database objects that provide a powerful way to access and organize and transform data without duplication. Read the docs   WebP is a modern image format that provides superior lossless and lossy compression for images on the web. We are enabling format conversion by default for anyone who has Image Transformations. You can opt out by including format: origin in the transformation parameters. Read the docs - Postgres Extension: Another powerful and time-tested extension, pg_repack, is added to Supabase. [PR] - Auth: Multi-tab session support using the new browser BroadcastChannel API. If a user logs out on one tab, they will now be logged out on all tabs. [PR] - Postgres: Superior speed with lz4 database compression. [PR] - Postgres: Use ICU locales and collations for text attribute ordering in database queries. [PR] - Docs: New guide on scheduling functions with pg_cron. [Guide] - Edge Functions: You can now download source codes of deployed edge functions from the CLI. [Doc]",
+      "url": "https://supabase.com/changelog/19699-platform-update-january-2023",
+      "category": "New Feature",
+      "category_matched": "now available",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
+    },
+    {
+      "id": "609411ff695f04c3",
+      "title": "May Beta 2021 [d]",
+      "date_raw": "Dec 13, 2023",
+      "date": "2023-12-13",
+      "description": "Apple & Twitter Logins, Supabase Grid, Go & Swift Libraries. Lots of great stuff to try out this month. This is also available as a blog post and a video demo . Did you know: if you ship an app to the App Store with any third-party logins, you're required to enable Apple logins as well? Now you can with Supabase Auth.  You can also use Twitter as an OAuth provider with Supabase Auth. Twitter has a very archaic OAuth implementation, so this one took a while.  We shipped a new Policy Editor for managing Row Level Security on your Storage. We provide some templates to simplify the process for new developers.  We are still working on Open Sourcing our Dashboard, and took another step closer by publicly releasing a new Supabase Grid . It's not ready to use outside of the Supabase ecosystem, but over time we hope to make it usable with any Postgres Database.  There are a huge number of Supabase developers in Japan and China, and at their request we've launched Tokyo as a region.  You can now retrieve your data as Comma Separated Values. Thanks to @andreivreja for the awesome PR .  The community started developing the Go libraries. postgrest-go is completed, @Yusuf_Papurcu and @muratmirgun are working on the remaining libraries.  The community started developing the Swift libraries too. @satishbabariya is making huge progress on storage-swift , gotrue-swift , realtime-swift , and supabase-swift .  We started a weekly 1-hour live stream where we build in public. If you want to keep up to date, make sure you subscribe to our YouTube channel or follow us on Twitter . We're planning another Launch Week at the end of July. We'll probably have a quiet month of shipping.",
+      "url": "https://supabase.com/changelog/19689-may-beta-2021-d",
+      "category": "New Feature",
+      "category_matched": "you can now",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
+    },
+    {
+      "id": "e0c6476a633bbf47",
+      "title": "Platform updates: August 2023",
+      "date_raw": "Dec 13, 2023",
+      "date": "2023-12-13",
+      "description": "pgvector v0.5.0 adds Hierarchical Navigable Small World (HNSW), a new type of index that ensures lightning-fast vector searches, especially in high-dimensional spaces and embeddings. Blog post  We are all about open source collaboration, and Hugging Face is one of the open source communities we admire most. That’s why we've added Hugging Face support in our Python Vector Client and Edge Functions (Javascript).  The CLI received some serious upgrades including observability tools, streamlined backups, and enhanced migrations. But that's not all – the big game-changer is the introduction of Supabase branching which we’re rolling out to selected customers.  Supabase Studio brings some huge new features, including AI SQL editor, Schema diagrams, Wrappers UI, and a lot more!  With the release of OAuth2 applications, we've made it easier than ever for our partners to extend the Supabase platform with useful tooling.  The New Supabase x Vercel integration streamlines the process of creating, deploying, and maintaining web applications with several enhancements. Plus, it fully supports the App Router in Next.js ▲ Blog post  Supavisor is a scalable, cloud-native Postgres connection pooler written in Elixir. It has been developed with multi-tenancy in mind, handling millions of connections without significant overhead or latency. We’re rolling it out to every database on our platform.  Launch Week is an event for our community, so it’s a good time to look back at what happened in the last months (spoiler: a lot). Blog post HIPAA and SOC2 Type 2  Supabase is officially SOC2 Type 2 and HIPAA compliant! In this write-up, we offer insights into what you can expect if you’re planning to go through the same process. Blog post Shipping doesn’t stop here at Supabase! We are back in full shipping mode and already thinking about the next LW. These are some of the things we’ve been working on:",
+      "url": "https://supabase.com/changelog/19704-platform-updates-august-2023",
+      "category": "New Feature",
+      "category_matched": "launch",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -2338,7 +2242,31 @@
       "url": "https://supabase.com/changelog/19696-platform-update-september-2022",
       "category": "New Feature",
       "category_matched": "launch",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
+    },
+    {
+      "id": "b4c86335a1e542f8",
+      "title": "June Beta 2021",
+      "date_raw": "Dec 13, 2023",
+      "date": "2023-12-13",
+      "description": "Supabase is gearing up for another Launch Week on July the 26th. Until then, here's a few new things to try. This is also available as a blog post and a video demo . Vercel just released their new integrations, which means you can now deploy a Postgres database on Supabase directly from your Vercel account. Check it out! vercel.com/integrations/supabase  Building a community? There's almost no better tool than Discord (we're even trialling it ourselves). If you're building a community product, Discord logins are the perfect option.  We spent the month building up a new Guides section in our Docs. Here are a few highlights: Ever wanted to build a Search Engine? We just released a guide which shows you how to implement Full Text Search using Postgres .  We released step-by-step guides to help you set up OAuth with Apple , Bitbucket , Facebook , GitHub , GitLab , Google , and Twitter .  Did you know that you can use Javascript inside your Postgres database? Here's how, with the plv8 extension .  Want to share all your favourite memes? Now it's even easier with Public Storage Buckets. Simply mark a bucket as \"Public\" and the content will be accessible without a login. Supabase Storage now supports upsert . Shoutout to @ankitjena for this Pull Request .  When things go wrong, sometime the best thing you can do is reboot. We released a restart button in the Dashboard, the first of many debugging tools we'll be releasing over the next few months.  We added a new Table Policy Editor which makes Row Level Security even easier. We even included a few templates to get you started.  We run a weekly 1-hour live stream where we build in public. If you want to keep up to date, make sure you subscribe to our YouTube channel or follow us on Twitter .",
+      "url": "https://supabase.com/changelog/19690-june-beta-2021",
+      "category": "New Feature",
+      "category_matched": "now supports",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
+    },
+    {
+      "id": "af1181bfa2814939",
+      "title": "Platform updates June 2023",
+      "date_raw": "Dec 13, 2023",
+      "date": "2023-12-13",
+      "description": "Supabase Auth now has full native support for Sign in with Apple and Google, which means it can now be used with one-tap sign in methods like Sign in with Apple JS, Sign in with Google for Web, or even in Chrome extensions. Learn more  It’s been a busy month for the Supabase CLI. We have added a tonne of new features: See all updates  We have made huge improvements to the billing tooling inside Supabase Studio, including: New subscription page | New usage page  Added the popular social platform Kakao as new social provider. Allow your users to effortlessly sign in using their Kakao accounts and make authentication a breeze while expanding your app's reach to a wider audience. Login with Kakao",
+      "url": "https://supabase.com/changelog/19703-platform-updates-june-2023",
+      "category": "Improvement",
+      "category_matched": "improve",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -2350,19 +2278,19 @@
       "url": "https://supabase.com/changelog/19694-october-beta-2021",
       "category": "New Feature",
       "category_matched": "launch",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
-      "id": "50fc6b495ce1bea5",
-      "title": "Platform updates: May 2023",
+      "id": "eb5c72d8887b7d79",
+      "title": "Platform Updates November 2022",
       "date_raw": "Dec 13, 2023",
       "date": "2023-12-13",
-      "description": "Storing vector embeddings in Postgres with 'pgvector' is becoming increasingly popular for AI applications, so we're building out a collection of tools to store, index, and query embeddings at scale. Supabase Vector Vault is a Postgres extension and accompanying Supabase UI that makes it safe and easy to store encrypted secrets and other data in your database. Learn how to use Vault We have updated the Next.js Auth Helpers package to make it available across the client and server of the App Router. They also now implement server-side auth by default with PKCE - meaning the entire auth flow is now possible server-side. Updated docs Video course As we plan the next few months of Dashboard development, we're reaching out to users to see all the different ways people use the Dashboard in their work. Last month, we opened up a public RFC for the Dashboard SQL Editor . It's been amazing to see how people use this tool to build their projects. If you're a heavy user of the SQL Editor, we'd love to get your feedback. We also started doing user interviews to understand how users use the Dashboard. Our goal is to build the best possible Dashboard for all of our users, and you can help! Reach out to Terry you would like to share your experience. [Auth] You can now use Turnstile as a Captcha provider. Doc [Auth] How to send a password reauthentication nonce. Doc [Dashboard] Supabase Wrappers UI that supports pulling data in from Firebase, Stripe, S3, and Clickhouse. Create a Wrapper [Edge Functions] Support for deploying all Edge Functions via CLI. Doc [Edge Functions] Custom domains and vanity domains support for Edge Functions. PR [Storage] Image Transformation is now out of Beta. Doc [Postgres Extensions] pg_cron 1.5.2 (new projects only) now supports sub-minute schedules. PR",
-      "url": "https://supabase.com/changelog/19702-platform-updates-may-2023",
-      "category": "New Feature",
-      "category_matched": "now supports",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "description": "Launch Week 6 is just around the corner! We’re saving most of November’s updated as a surprise for Launch Week, but we still had time to ship some goodies this month.  Next week, we go all out for LW6. It’s 5 days of shipping, including major features requested by the community. You don’t want to miss a thing, so make sure to claim your free ticket (and you might win some very special SupaSwag). Get your ticket  It’s here! The much-awaited Remix Auth Helpers make server-side auth even easier and with a better experience. Up to date with supabase-js V2 and can be used with Typescript. Read the docs  We launched a new YouTube series, Edgy Edge Functions , where we take a deep look at a new function every week. Plus, we published three new functions examples: Generate OG Images , Build API servers using Oak , and Generate Screenshots using Puppeteer . NextAuth Supabase Adapter. Docs . This allows you to run NextAuth as your authentication server while storing user and session data in a dedicated next_auth schema in your Supabase Database. Complete with support for RLS . Do note that NextAuth is a standalone Authentication server that does not interface with Supabase Auth and therefore provides a different feature set. Fixed two issues with the supabase.auth.signOut function: cookies not clearing properly and session not removed . You can now customize magic links by providing access to the {{ .TokenHash }} . PR Now you can do redirects from your functions. PR Conda support ( conda install -c conda-forge supabase and everything else in py)",
+      "url": "https://supabase.com/changelog/19698-platform-updates-november-2022",
+      "category": "Bug Fix",
+      "category_matched": "fix",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -2374,19 +2302,103 @@
       "url": "https://supabase.com/changelog/19706-platform-update-september-2023",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
-      "id": "cc9d3d8e18a6bbf7",
-      "title": "Dashboard Weekly Updates [27th - 4th Dec]",
-      "date_raw": "Dec 5, 2023",
-      "date": "2023-12-05",
-      "description": "There was issue in the Table Editor when you're editing rows in the side panel, specifically for column types that are rendering the Listbox component, whereby the data rendered in that input field is stale (from the previous row that you opened). This was caused by the Listbox component not re-rendering correctly when the value passed to it has changed and is now fixed. PR: https://github.com/supabase/supabase/pull/19264 Link: https://supabase.com/dashboard/project/_/editor We strongly recommend enabling point in time recovery for your project if you're planning to enable branching. This is to ensure that you can always recover data if you make a \"bad migration\". For example, if you accidentally delete a column or some of your production data. PR: https://github.com/supabase/supabase/pull/19324 Link: https://supabase.com/dashboard/project/_/",
-      "url": "https://supabase.com/changelog/19425-dashboard-weekly-updates-27th-4th-dec",
+      "id": "78a16f2d89cb78bc",
+      "title": "Platform Update February 2023",
+      "date_raw": "Dec 13, 2023",
+      "date": "2023-12-13",
+      "description": "The most popular GraphQL IDE/API explorer is now built into the dashboard! You can now explore and query your GraphQL API produced by pg_graphql . Try it now .  We've updated our Docs search functionality to use pgvector + OpenAI. Still no cease and desist from Microsoft, so you can continue to ask Clippy any Supabase-specific questions 📎💚 Ask Clippy.  Do you use multiple Edge Functions in your project? Then celebrate! Supabase CLI 1.36+ now supports serving multiple Edge Functions at the same time. To enable the feature, just run supabase functions serve in your project. Check the docs.  We rewrote the Postgres Dockerfile with multi-stage builds so that each extension is compiled in its own separate stage. This reduces the size of the image from 1.3GB to 250MB, enabling a much faster boot time. See it yourself  We've improved database role management. You can create, update, and delete database roles through the dashboard. Just one small step towards column-level security Check it out.  API docs got a light touchup and were moved to the table editor. You can now look up API methods and generate & download type files right there ✨ Check it out. Postgres Extensions : We're rolling out some fixes for several Postgres extensions. Check your Dashboard notifications to see if you need to take any actions. Auth : Added full OpenAPI 3.0 spec which provides a comprehensive overview of the API with documentation on each request. PR Database : supabase-js now infers the response type from your query. If the inferred type is incorrect, you can use .returns<MyType>() to override it. Doc Dashboard : Improved database roles management, you can now create, update and delete database roles through the dashboard. Dashboard Dashboard : We've provided a reference panel showing all available paths that can be queried from each respective source that improves the Logs Explorer experience. Dashboard - Edge Functions : upgraded to Deno 1.30.3, that supports TypeScript 4.9.x and introduces satisfies . Thanks to Benjamin Dobell 🙏. PR",
+      "url": "https://supabase.com/changelog/19700-platform-update-february-2023",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
+    },
+    {
+      "id": "d7d288290b86c17c",
+      "title": "September Beta 2021",
+      "date_raw": "Dec 13, 2023",
+      "date": "2023-12-13",
+      "description": "Did you know it's been 2 years since the first commit to Realtime, our real-time engine for Postgres? Before we even existed as a company! We spent this month improving docs and content content, improving UX, and onboarding Developer Advocates !  To kick off Hacktoberfest , another Supabase Hackathon is happening right now . You've got another 7 days to be in to win a limited edition t-shirt. We added support for AbortController in our Javascript library so that you can abort long-running queries. [ Docs ] We've made a number of changes to the Dashboard to expose some great features of PostgreSQL including: We've improved the column Type field so that it supports your custom types . We've made it simple to add a unique constraint. By popular request, you can now view all columns in a table at a glance and edit them in bulk. We updated our grid to support relationships across multiple schemas. We've revamped the Auth docs - The docs are now broken down into Authentication and Authorization , and organized alongside our Deep Dive series. Low Code demo, Using Supabase with Clutch.io - @_dijonmusters ran a session at General Assembly showing how to use these two tools together to create apps using a low code approach. https://youtu.be/5fsKMTeBKKY There was a lot of new content this month. We hit 16.5k followers. Follow us there for advance frontend tips and 👁️⚡👁️ Not far from 20K stars: github.com/supabase/supabase Source: repository.surf/supabase Our Discord is growing fast. Come hangout with 3500+ developers building on Supabase today: discord.supabase.com We're Hiring SREs . We're fully remote and we love Open Source. See open roles . We're warming up for another Launch Week! Last time was \" Launch Week II: the SQL \". We're going to need another month to come up with a good pun again, so we'll aim for November.",
+      "url": "https://supabase.com/changelog/19693-september-beta-2021",
+      "category": "New Feature",
+      "category_matched": "you can now",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
+    },
+    {
+      "id": "d67121e88d373afe",
+      "title": "Platform updates: October 2023",
+      "date_raw": "Dec 13, 2023",
+      "date": "2023-12-13",
+      "description": "We've released @supabase/ssr , which makes it super easy to use cookies for storing user sessions. We’ve updated npx create-next-app -e with-supabase to use @supabase/ssr and made it compatible with Next.js 14. Read the blog post .  pgvector is becoming the vector store of choice for developers. We’ve put it to the test against Pinecone and found that it performs better on cost and query throughput, without sacrificing accuracy. See the full benchmarks  You can now manage Storage buckets with the Supabase CLI: Managing Storage buckets with CLI works best if there are less than 100k objects in your bucket and each of them is smaller than 20MB. Reference docs are here .  Supabase Studio is improved many times per day, here is some of what's new: Check them out .  Secure your Supabase account with Multi-Factor Authentication. You can now add a time-based one-time password (TOTP), managed by apps such as 1Password, Authy, Google Authenticator or Apple's Keychain. Check out the doc",
+      "url": "https://supabase.com/changelog/19705-platform-updates-october-2023",
+      "category": "New Feature",
+      "category_matched": "new:",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
+    },
+    {
+      "id": "cebe4adabf758d5f",
+      "title": "April Beta 2021",
+      "date_raw": "Dec 13, 2023",
+      "date": "2023-12-13",
+      "description": "This month was a \"gardening\" month for Supabase. The team focused on stability, security, and community support. Check out what we were working on below, as well as some incredible Community contributions. This is also available as a blog post and a video demo . We're a developer tool, which means that Dark Mode is extremely popular .  While Dark mode is great, for some people it's not an option. Dark Mode is difficult to use for developers with astigmatisms, or even just working in brightly-lit environments. So today we're shipping Light Mode. Access it in the settings of your Dashboard .  With the help of the community, we started internationalizing our main repository:  We released Storage Api docs built using OpenAPI (swagger).  We open-sourced a server which keeps any Postgres database in sync with Stripe. This is experimental only. We're evaluating other tools such as Singer , which provide a more general solution (but are less \"realtime\"), and we're opening it up here to gather feedback.  One of the most powerful Postgres features is \"recursive CTEs\" which can be used for nested items (comments, pages, friend-graphs). @lawrencecchen has built a full Threaded Comments demo which you can Deploy with a single click . Want to add comments to your blog with Full Text Search ? Just use Postgres.  It looks like @burggraf2 got tired of waiting for us to ship Functions, and decided to build a whole JS ecosystem within his Supabase database. If you want to write PG functions in JS, import remote libraries from the web, and console log to your browser, check out this SupaScript repo . Supabase Github Star Growth  Source: repository.surf/supabase If you want to keep up to date, make sure you subscribe to our YouTube channel or follow us on Twitter . You might have noticed our Dashboard slowly changing (improving), as we migrate the components out to our open source UI Library . This progression is an important step towards offering a UI for Local Development and Self Hosting . We're also working on our Workflows engine . This is quite a large task, but we're making progress and aiming to ship sometime in July. We started hiring .",
+      "url": "https://supabase.com/changelog/19688-april-beta-2021",
+      "category": "Improvement",
+      "category_matched": "(default fallback)",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
+    },
+    {
+      "id": "21306b0dcf3063e2",
+      "title": "August Beta 2021",
+      "date_raw": "Dec 13, 2023",
+      "date": "2023-12-13",
+      "description": "We've raised $30M and shipped a bunch of features. Let's dive into what's been happening at Supabase during the month of August. This is also available as a blog post and a video demo . We raised our Series A. We'll use the funds to do more of the same - ship features and hire open source developers. We'll release more details soon. Read more on TechCrunch .  If you've been waiting for Row Level Security to land in Postgres subscriptions , then you're going to love our new repo: Write Ahead Log Realtime Unified Security (WALRUS) . The name might be a bit forced, but the security design is deliberate. It's not in production yet, but we're making the repo public for comments using an RFC process .  If you're using SMS login in Auth v2 , you can now customize the SMS which is sent to your users. Read more in the docs .  Thanks entirely to @dshukertjr , we now have in-depth reference Dart documentation for CRUD, Auth, Realtime and more!  We added another region for those wanting to host their data and APIs in Seoul. We now have 12 regions to choose from  You can now create columns while creating your table. We've also added improvements for composite primary keys and foreign key creation.  Our previous importer would choke on CSV files which were too large. Not any more!  We now provide a handy copy utility for various database connection strings because we were so tired of looking them up on Stack Overflow.  RLS can be a bit foreign for developers getting started with Postgres. This video by @_dijonmusters demystifies it. If you find the video a useful medium for learning, consider subscribing to our channel . https://www.youtube.com/watch?v=Ow_Uzedfohk We held a one-week async Hackathon. Check out all the winners - it was truly impressive what people were able to build in just 7 days.  The Supabase team didn't want to miss out on the fun so we held our own hackathon. It was a good way to dog-food. Some notable projects include  We hit 18,000 stars on GitHub, and got to the top of GitHub trending for Typescript.  repository.surf/supabase If you want to keep up to date, make sure you subscribe to our YouTube channel or follow us on Twitter . Last December we moved from Alpha to Beta , with a focus on Security, Performance, and Reliability. After a couple of Launch Weeks pushing out new and sexy features, we have decided it's time to focus on these again. By the time we're done, Supabase will be production-ready for all use cases.",
+      "url": "https://supabase.com/changelog/19692-august-beta-2021",
+      "category": "New Feature",
+      "category_matched": "you can now",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
+    },
+    {
+      "id": "a624b8dd1208ad1c",
+      "title": "Platform updates: 30 Nov 2021",
+      "date_raw": "Dec 13, 2023",
+      "date": "2023-12-13",
+      "description": "The PostgREST release notes document some changes to the way GUC variables are handled here . Supabase has created a config flag in the Dashboard to ensure that this will not be a breaking change. These changes are required before you can upgrade to PostgreSQL 14+, or use Realtime RLS. Supabase has already updated all the default auth functions ( auth.uid() , auth.role() and auth.email() ), however we have no way of updating functions which we have not written ourselves. You need to update all functions that are using the legacy GUC naming convention ( current_setting('request.jwt.claims.XXX', true) ) to use the new convention ( current_setting('request.jwt.claims', true)::json->>'XXX' ). After you have made this change, you can safely For example, Supabase rewrote the auth.role() functions like this, to handle both legacy and new:",
+      "url": "https://supabase.com/changelog/19695-platform-updates-30-nov-2021",
+      "category": "Breaking Change",
+      "category_matched": "breaking change",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
+    },
+    {
+      "id": "3e687d800b3dab0c",
+      "title": "July Beta 2021",
+      "date_raw": "Dec 13, 2023",
+      "date": "2023-12-13",
+      "description": "Supabase is gearing up for another Launch Week on July the 26th. Until then, here's a few new things to try. This is also available as a blog post and a video demo . Following the success of our first Launch Week in March, we finished the July with \" Launch Week II: The SQL \". The community has been sieving through a slew of bad puns and retro memes to discover the new feature announcements.  Your users can now log in with SMS based mobile auth! We have a Twilio integration ( Guide Here ) and will be adding more providers soon. Other Auth updating include, Twitch logins, and the ability to generate invite, recovery, confirmation, and magic links via the API, for people who want more control over the email templating flow. Read the blog post here .  Storage updates include Media Streaming, Public Buckets, Directory Uploads, and a Performance Improvements. Streaming Media in particular opens up a whole new host of potential use cases, learn more about the updates here .  We made some major new additions to the dashboard including usage statistics, a new project home, and tons of database insights. Check the post here on what you get and how we built it.  You'll find us hanging out regularly in the #hangout channel. We even \"live-fixed\" some production errors in there on Monday night (which occurred literally 1 hour before our first announcement of the week! Typical!). We're fast approaching 1,500 members so come and join the action! discord.supabase.com  All new Supabase projects will be launched with PostgreSQL 13.3, and we're working on a migration path for old projects. This gives you looooaads of new stuff out the box .  We worked with our friends at PostgREST to make some huge improvements . For those of you who don't know, every Supabase instance comes with a dedicated PostgREST server by default, which provides the auto-generated CRUD API that we wrap with supabase-js .  Our community driven libs for the fasted growing mobile and web framework are now in beta. Learn more by following the Quickstart guide .  We're running a week long hackathon starting NOW. There are some legit prizes, and you can win in a bunch of different categories. Check the full instructions here on how to participate. Submissions close next Friday at midnight PST.  We made an announcement on the progress of functions, and even shipped a few preliminary components, try them out and give us feedback as we continue to move towards this next major milestone. Read the latest updates here .  Get your hands on some Supabase Swag , hand packed and mailed by our team based in Singapore.  Supabase Github Star Growth  If you want to keep up to date, make sure you subscribe to our YouTube channel or follow us on Twitter . Security, stability, performance ... and Functions.",
+      "url": "https://supabase.com/changelog/19691-july-beta-2021",
+      "category": "Bug Fix",
+      "category_matched": "fix",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
+    },
+    {
+      "id": "50fc6b495ce1bea5",
+      "title": "Platform updates: May 2023",
+      "date_raw": "Dec 13, 2023",
+      "date": "2023-12-13",
+      "description": "Storing vector embeddings in Postgres with 'pgvector' is becoming increasingly popular for AI applications, so we're building out a collection of tools to store, index, and query embeddings at scale. Supabase Vector Vault is a Postgres extension and accompanying Supabase UI that makes it safe and easy to store encrypted secrets and other data in your database. Learn how to use Vault We have updated the Next.js Auth Helpers package to make it available across the client and server of the App Router. They also now implement server-side auth by default with PKCE - meaning the entire auth flow is now possible server-side. Updated docs Video course As we plan the next few months of Dashboard development, we're reaching out to users to see all the different ways people use the Dashboard in their work. Last month, we opened up a public RFC for the Dashboard SQL Editor . It's been amazing to see how people use this tool to build their projects. If you're a heavy user of the SQL Editor, we'd love to get your feedback. We also started doing user interviews to understand how users use the Dashboard. Our goal is to build the best possible Dashboard for all of our users, and you can help! Reach out to Terry you would like to share your experience. [Auth] You can now use Turnstile as a Captcha provider. Doc [Auth] How to send a password reauthentication nonce. Doc [Dashboard] Supabase Wrappers UI that supports pulling data in from Firebase, Stripe, S3, and Clickhouse. Create a Wrapper [Edge Functions] Support for deploying all Edge Functions via CLI. Doc [Edge Functions] Custom domains and vanity domains support for Edge Functions. PR [Storage] Image Transformation is now out of Beta. Doc [Postgres Extensions] pg_cron 1.5.2 (new projects only) now supports sub-minute schedules. PR",
+      "url": "https://supabase.com/changelog/19702-platform-updates-may-2023",
+      "category": "New Feature",
+      "category_matched": "now supports",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -2398,7 +2410,19 @@
       "url": "https://supabase.com/changelog/19438-improved-usage-insights-and-transparency",
       "category": "Improvement",
       "category_matched": "improve",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
+    },
+    {
+      "id": "cc9d3d8e18a6bbf7",
+      "title": "Dashboard Weekly Updates [27th - 4th Dec]",
+      "date_raw": "Dec 5, 2023",
+      "date": "2023-12-05",
+      "description": "There was issue in the Table Editor when you're editing rows in the side panel, specifically for column types that are rendering the Listbox component, whereby the data rendered in that input field is stale (from the previous row that you opened). This was caused by the Listbox component not re-rendering correctly when the value passed to it has changed and is now fixed. PR: https://github.com/supabase/supabase/pull/19264 Link: https://supabase.com/dashboard/project/_/editor We strongly recommend enabling point in time recovery for your project if you're planning to enable branching. This is to ensure that you can always recover data if you make a \"bad migration\". For example, if you accidentally delete a column or some of your production data. PR: https://github.com/supabase/supabase/pull/19324 Link: https://supabase.com/dashboard/project/_/",
+      "url": "https://supabase.com/changelog/19425-dashboard-weekly-updates-27th-4th-dec",
+      "category": "Bug Fix",
+      "category_matched": "fix",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -2410,7 +2434,7 @@
       "url": "https://supabase.com/changelog/19298-directly-updating-rows-in-the-cron-job-table-is-no-longer-allowed",
       "category": "Improvement",
       "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -2422,7 +2446,7 @@
       "url": "https://supabase.com/changelog/19254-dashboard-weekly-updates-20th-nov-27th-nov",
       "category": "Improvement",
       "category_matched": "update",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -2434,7 +2458,7 @@
       "url": "https://supabase.com/changelog/19204-linkedin-oauth-provider-deprecated-in-favour-of-linkedin-oidc-provider",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -2446,31 +2470,7 @@
       "url": "https://supabase.com/changelog/18972-edge-functions-secrets-should-now-get-updated-upon-resetting-db-password-or-jwt-secret",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
-      "is_first_run_entry": true
-    },
-    {
-      "id": "fc8f0debc5756e3c",
-      "title": "Connections to Postgres directly from an edge function are secured with SSL",
-      "date_raw": "Nov 9, 2023",
-      "date": "2023-11-09",
-      "description": "If you use Deno Postgres or other Postgres clients to connect to your database instance from a Supabase Edge Function, those connections are now secured with SSL. You don't need to add any extra configurations to your client setup. More details: https://supabase.com/docs/guides/functions/connect-to-postgres#ssl-connections",
-      "url": "https://supabase.com/changelog/18845-connections-to-postgres-directly-from-an-edge-function-are-secured-with-ssl",
-      "category": "Improvement",
-      "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
-      "is_first_run_entry": true
-    },
-    {
-      "id": "2d7dd6c853cb466b",
-      "title": "Improved Realtime reliability when migrations fail for a project",
-      "date_raw": "Nov 9, 2023",
-      "date": "2023-11-09",
-      "description": "Realtime runs migrations for tables under the realtime schema when it connects to databases. Sometimes this fails. These changes handle Realtime migration failures better. https://github.com/supabase/realtime/compare/v2.25.22...v2.25.27 🙏 @filipecabaco",
-      "url": "https://supabase.com/changelog/18861-improved-realtime-reliability-when-migrations-fail-for-a-project",
-      "category": "Improvement",
-      "category_matched": "improve",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -2482,7 +2482,31 @@
       "url": "https://supabase.com/changelog/18849-column-encryption-is-sql-only-now",
       "category": "Improvement",
       "category_matched": "(default fallback)",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
+    },
+    {
+      "id": "2d7dd6c853cb466b",
+      "title": "Improved Realtime reliability when migrations fail for a project",
+      "date_raw": "Nov 9, 2023",
+      "date": "2023-11-09",
+      "description": "Realtime runs migrations for tables under the realtime schema when it connects to databases. Sometimes this fails. These changes handle Realtime migration failures better. https://github.com/supabase/realtime/compare/v2.25.22...v2.25.27 🙏 @filipecabaco",
+      "url": "https://supabase.com/changelog/18861-improved-realtime-reliability-when-migrations-fail-for-a-project",
+      "category": "Improvement",
+      "category_matched": "improve",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
+      "is_first_run_entry": true
+    },
+    {
+      "id": "fc8f0debc5756e3c",
+      "title": "Connections to Postgres directly from an edge function are secured with SSL",
+      "date_raw": "Nov 9, 2023",
+      "date": "2023-11-09",
+      "description": "If you use Deno Postgres or other Postgres clients to connect to your database instance from a Supabase Edge Function, those connections are now secured with SSL. You don't need to add any extra configurations to your client setup. More details: https://supabase.com/docs/guides/functions/connect-to-postgres#ssl-connections",
+      "url": "https://supabase.com/changelog/18845-connections-to-postgres-directly-from-an-edge-function-are-secured-with-ssl",
+      "category": "Improvement",
+      "category_matched": "(default fallback)",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -2494,7 +2518,7 @@
       "url": "https://supabase.com/changelog/18654-large-databases-now-use-daily-physical-backups",
       "category": "New Feature",
       "category_matched": "introducing",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -2506,7 +2530,7 @@
       "url": "https://supabase.com/changelog/18198-postgres-12-deprecation-notice",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -2518,7 +2542,7 @@
       "url": "https://supabase.com/changelog/17817-pgbouncer-and-ipv4-deprecation",
       "category": "Breaking Change",
       "category_matched": "deprecat",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -2530,7 +2554,7 @@
       "url": "https://supabase.com/changelog/17061-moving-to-org-based-billing",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     },
     {
@@ -2542,10 +2566,10 @@
       "url": "https://supabase.com/changelog/9314-security-patch-notice",
       "category": "Bug Fix",
       "category_matched": "fix",
-      "first_seen_run": "2026-08-19T20:01:17.717Z",
+      "first_seen_run": "2026-08-21T18:00:15.783Z",
       "is_first_run_entry": true
     }
   ],
   "url": "https://supabase.com/changelog",
-  "last_scraped": "2026-08-19T20:20:46.453Z"
+  "last_scraped": "2026-08-21T17:55:47.960Z"
 }
