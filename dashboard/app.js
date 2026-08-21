@@ -6,11 +6,13 @@
 
   const CATEGORY_ORDER = ["New Feature", "Improvement", "Bug Fix", "Breaking Change"];
   const CATEGORY_META = {
-    "New Feature": { cls: "feature", icon: "✦", legendCls: "feat", legendLabel: "Feat", cssVar: "--cat-feature" },
-    "Improvement": { cls: "improvement", icon: "▲", legendCls: "imp", legendLabel: "Imp", cssVar: "--cat-improvement" },
-    "Bug Fix": { cls: "bugfix", icon: "●", legendCls: "fix", legendLabel: "Fix", cssVar: "--cat-bugfix" },
-    "Breaking Change": { cls: "breaking", icon: "✖", legendCls: "break", legendLabel: "Breaking", cssVar: "--cat-breaking" },
+    "New Feature": { cls: "feature", icon: "✦", legendCls: "feat" },
+    "Improvement": { cls: "improvement", icon: "▲", legendCls: "imp" },
+    "Bug Fix": { cls: "bugfix", icon: "●", legendCls: "fix" },
+    "Breaking Change": { cls: "breaking", icon: "✖", legendCls: "break" },
   };
+
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   function escapeHtml(s) {
     return String(s).replace(/[&<>"']/g, (c) => ({
@@ -54,37 +56,43 @@
   // ---------- Header ----------
   function renderHeader() {
     const n = data.companies.length;
-    document.getElementById("systemStatusText").textContent = `${n}/${n} Scrapers Active`;
-    document.getElementById("lastRunTime").textContent = data.generated_at
-      ? `${formatRelative(data.generated_at)} (${new Date(data.generated_at).toLocaleString()})`
-      : "No data yet";
+    document.getElementById("systemStatusText").textContent = `${n}/${n} Active`;
+    const lastUpdated = document.getElementById("lastUpdated");
+    if (data.generated_at) {
+      lastUpdated.textContent = `Updated ${formatRelative(data.generated_at)}`;
+      lastUpdated.title = new Date(data.generated_at).toLocaleString();
+    } else {
+      lastUpdated.textContent = "No data yet";
+    }
+  }
+
+  // ---------- Counters ----------
+  function animateCounter(el) {
+    const target = Number(el.dataset.target) || 0;
+    if (reduceMotion || target === 0) {
+      el.textContent = String(target);
+      return;
+    }
+    const duration = 1200;
+    const start = performance.now();
+    function tick(now) {
+      const t = Math.min(1, (now - start) / duration);
+      const eased = 1 - Math.pow(1 - t, 3);
+      el.textContent = String(Math.round(target * eased));
+      if (t < 1) requestAnimationFrame(tick);
+    }
+    setTimeout(() => requestAnimationFrame(tick), 200);
   }
 
   // ---------- Stat cards ----------
   function renderStats() {
-    document.getElementById("statTotal").textContent = data.meta.total_entries ?? 0;
-    document.getElementById("statNew").textContent = data.meta.total_new_this_run ?? 0;
-    document.getElementById("statCompanies").textContent = data.companies.length;
+    const totalEl = document.getElementById("statTotal");
+    totalEl.dataset.target = data.meta.total_entries ?? 0;
+    animateCounter(totalEl);
 
-    const now = new Date();
-    const thisMonthCount = data.entries.filter((e) => {
-      if (!e.date) return false;
-      const d = new Date(e.date + "T00:00:00");
-      return d.getFullYear() === now.getFullYear() && d.getMonth() === now.getMonth();
-    }).length;
-    document.getElementById("statTotalTrend").textContent = thisMonthCount
-      ? `+${thisMonthCount} this month`
-      : "";
-
-    const companiesWithNew = data.companies.filter((c) => c.new_since_last_run > 0).length;
-    document.getElementById("statNewSub").textContent = companiesWithNew
-      ? `Across ${companiesWithNew} compan${companiesWithNew === 1 ? "y" : "ies"}`
-      : "No new updates this run";
-
-    const avatars = document.getElementById("companyAvatars");
-    avatars.innerHTML = data.companies
-      .map((c) => `<span class="c-tag ${c.id}" title="${escapeHtml(c.name)}">${escapeHtml(c.name[0])}</span>`)
-      .join("");
+    const newEl = document.getElementById("statNew");
+    newEl.dataset.target = data.meta.total_new_this_run ?? 0;
+    animateCounter(newEl);
 
     const total = Object.values(data.category_counts).reduce((a, b) => a + b, 0) || 1;
     const bar = document.getElementById("categoryBreakdownBar");
@@ -93,14 +101,23 @@
       if (!count) return "";
       const meta = CATEGORY_META[cat];
       const pct = ((count / total) * 100).toFixed(1);
-      return `<div class="bar-seg ${meta.legendCls}" style="width:${pct}%" title="${escapeHtml(cat)}: ${count}"></div>`;
+      return `<div class="bar-seg ${meta.legendCls}" data-width="${pct}%" title="${escapeHtml(cat)}: ${count}"></div>`;
     }).join("");
 
     const legend = document.getElementById("categoryLegend");
     legend.innerHTML = CATEGORY_ORDER.map((cat) => {
       const meta = CATEGORY_META[cat];
-      return `<span><i class="dot ${meta.legendCls}"></i> ${meta.legendLabel}</span>`;
+      const label = cat === "Breaking Change" ? "Break" : cat.split(" ")[0];
+      return `<span><i class="dot ${meta.legendCls}"></i> ${label}</span>`;
     }).join("");
+
+    requestAnimationFrame(() => {
+      setTimeout(() => {
+        document.querySelectorAll(".bar-seg[data-width]").forEach((el) => {
+          el.style.width = el.dataset.width;
+        });
+      }, 300);
+    });
   }
 
   // ---------- Heatmap (13 weekly buckets per company) ----------
@@ -130,39 +147,45 @@
     labelsEl.innerHTML = data.companies.map((c) => `<span>${escapeHtml(c.name)}</span>`).join("");
 
     gridEl.innerHTML = "";
-    data.companies.forEach((company) => {
+    data.companies.forEach((company, rowIndex) => {
       const weeks = computeWeeklyBuckets(company.id);
       const max = Math.max(1, ...weeks);
       const row = document.createElement("div");
       row.className = "heatmap-row";
-      weeks.forEach((count) => {
+      weeks.forEach((count, colIndex) => {
         const level = count === 0 ? 0 : Math.max(1, Math.ceil((count / max) * 4));
         const cell = document.createElement("div");
         cell.className = `hm-cell level-${level}`;
         cell.title = `${company.name}: ${count} update${count === 1 ? "" : "s"} that week`;
+        cell.style.animationDelay = reduceMotion ? "0s" : `${colIndex * 0.03 + rowIndex * 0.08}s`;
         row.appendChild(cell);
       });
       gridEl.appendChild(row);
     });
   }
 
-  // ---------- Bar chart (share of total volume) ----------
+  // ---------- Vertical bar chart (per-company volume) ----------
   function renderBarChart() {
     const el = document.getElementById("companyBarChart");
-    const total = data.meta.total_entries || 1;
+    const maxCount = Math.max(1, ...data.companies.map((c) => c.total_entries));
+
     el.innerHTML = data.companies
       .slice()
       .sort((a, b) => b.total_entries - a.total_entries)
-      .map((c) => {
-        const pct = ((c.total_entries / total) * 100).toFixed(0);
-        return `
-          <div class="chart-row">
-            <span class="company-name">${escapeHtml(c.name)}</span>
-            <div class="bar-track"><div class="bar-fill ${c.id}" style="width:${pct}%"></div></div>
-            <span class="count">${c.total_entries}</span>
-          </div>`;
-      })
+      .map((c) => `
+        <div class="vbar-col">
+          <span class="vbar-value counter" data-target="${c.total_entries}">0</span>
+          <div class="vbar-fill ${c.id}" data-height-pct="${(c.total_entries / maxCount) * 100}"></div>
+          <span class="vbar-label ${c.id}-text">${escapeHtml(c.name)}</span>
+        </div>`)
       .join("");
+
+    setTimeout(() => {
+      el.querySelectorAll(".vbar-fill").forEach((bar) => {
+        bar.style.height = `${bar.dataset.heightPct}%`;
+      });
+      el.querySelectorAll(".counter").forEach(animateCounter);
+    }, 300);
   }
 
   // ---------- Filters ----------
@@ -171,7 +194,7 @@
     data.companies.forEach((c) => {
       const btn = document.createElement("button");
       btn.className = "filter-btn";
-      btn.dataset.company = c.id;
+      btn.dataset.filter = c.id;
       btn.innerHTML = `<span class="indicator ${c.id}"></span>${escapeHtml(c.name)}`;
       container.appendChild(btn);
     });
@@ -183,65 +206,66 @@
       btn.classList.add("active");
       renderFeed();
     });
-
-    document.getElementById("categorySelect").addEventListener("change", renderFeed);
-    document.getElementById("newOnlyToggle").addEventListener("change", renderFeed);
   }
 
-  function currentFilters() {
+  function currentFilter() {
     const activeBtn = document.querySelector(".filter-btn.active");
-    return {
-      company: activeBtn ? activeBtn.dataset.company : "all",
-      category: document.getElementById("categorySelect").value,
-      newOnly: document.getElementById("newOnlyToggle").checked,
-    };
+    return activeBtn ? activeBtn.dataset.filter : "all";
+  }
+
+  // ---------- Cursor-tracking glow (metric/analytics cards use px, feed cards use %) ----------
+  function setupCardGlow() {
+    document.addEventListener("mousemove", (e) => {
+      const spotlight = e.target.closest(".spotlight-card");
+      if (spotlight) {
+        const rect = spotlight.getBoundingClientRect();
+        spotlight.style.setProperty("--mouse-x", `${e.clientX - rect.left}px`);
+        spotlight.style.setProperty("--mouse-y", `${e.clientY - rect.top}px`);
+      }
+      const card = e.target.closest(".update-card");
+      if (card) {
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty("--mouse-x", `${((e.clientX - rect.left) / rect.width) * 100}%`);
+        card.style.setProperty("--mouse-y", `${((e.clientY - rect.top) / rect.height) * 100}%`);
+      }
+    });
   }
 
   // ---------- Feed ----------
   function entryCard(entry, companyName) {
     const meta = CATEGORY_META[entry.category] || CATEGORY_META["Improvement"];
-    const titleHtml = entry.url
-      ? `<a href="${entry.url}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">${escapeHtml(entry.title || "(untitled)")}</a>`
-      : escapeHtml(entry.title || "(untitled)");
+    const tag = entry.url ? "a" : "div";
+    const hrefAttr = entry.url ? `href="${entry.url}" target="_blank" rel="noopener"` : "";
 
     return `
-      <article class="update-card ${entry.company_id}${entry.is_new ? " is-new" : ""}">
-        <div>
+      <${tag} class="update-card spotlight-card${entry.is_new ? " is-new" : ""}" data-company="${entry.company_id}" ${hrefAttr}>
+        <div class="card-glow"></div>
+        <div class="card-border-glow ${entry.company_id}"></div>
+        <div class="card-content">
           <div class="card-top">
-            <div class="company-badge ${entry.company_id}">
-              <span class="logo-dot"></span> ${escapeHtml(companyName)}
-            </div>
+            <div class="company-badge"><span class="logo-dot ${entry.company_id}-bg"></span> ${escapeHtml(companyName)}</div>
             <div class="card-meta">
-              <span class="category-tag ${meta.cls}"><span class="icon">${meta.icon}</span> ${escapeHtml(entry.category)}</span>
+              <span class="category-tag ${meta.cls}">${meta.icon} ${escapeHtml(entry.category)}</span>
               ${entry.is_new ? '<span class="new-pill">NEW</span>' : ""}
             </div>
           </div>
-          <h4 class="card-title">${titleHtml}</h4>
+          <h4 class="card-title">${escapeHtml(entry.title || "(untitled)")}</h4>
           <p class="card-desc">${escapeHtml(entry.description || "")}</p>
         </div>
-        <div class="card-footer">
-          <span class="update-date">${escapeHtml(entry.date_raw || formatDateHeading(entry.date))}</span>
-          ${entry.url ? `<a href="${entry.url}" target="_blank" rel="noopener" class="source-link">Source <svg viewBox="0 0 24 24" width="12" height="12" stroke="currentColor" stroke-width="2" fill="none"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>` : ""}
-        </div>
-      </article>`;
+      </${tag}>`;
   }
 
   function renderFeed() {
-    const { company, category, newOnly } = currentFilters();
+    const filter = currentFilter();
     const feed = document.getElementById("changelogFeed");
     const companyName = (id) => (data.companies.find((c) => c.id === id) || {}).name || id;
 
-    const filtered = data.entries.filter((e) => {
-      if (company !== "all" && e.company_id !== company) return false;
-      if (category !== "all" && e.category !== category) return false;
-      if (newOnly && !e.is_new) return false;
-      return true;
-    });
+    const filtered = data.entries.filter((e) => filter === "all" || e.company_id === filter);
 
-    document.getElementById("visibleCount").textContent = filtered.length;
+    document.getElementById("resultsCount").textContent = `${filtered.length} entries synced`;
 
     if (filtered.length === 0) {
-      feed.innerHTML = '<div style="text-align:center;padding:48px 16px;color:var(--text-muted);">No updates match these filters.</div>';
+      feed.innerHTML = '<div class="empty-state">No updates match this filter.</div>';
       return;
     }
 
@@ -262,6 +286,7 @@
           <div class="date-group">
             <div class="date-header">
               <span class="date-title">${formatDateHeading(key)}</span>
+              <div class="line-divider"></div>
               ${newCount ? `<span class="badge-new-count">${newCount} New</span>` : ""}
             </div>
             <div class="cards-grid">${cards}</div>
@@ -276,5 +301,6 @@
   renderHeatmap();
   renderBarChart();
   setupFilterButtons();
+  setupCardGlow();
   renderFeed();
 })();

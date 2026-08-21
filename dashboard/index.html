@@ -3,15 +3,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Changelog Radar — Self-Healing Product Intelligence</title>
+  <title>Changelog Radar — Self-Healing Intelligence</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <!-- Animated Background Elements -->
+  <div class="bg-grid"></div>
+  <div class="bg-mesh">
+    <div class="mesh-blob blob-1"></div>
+    <div class="mesh-blob blob-2"></div>
+  </div>
 
-  <header class="app-header">
+  <!-- Top Header Navigation -->
+  <header class="app-header fade-in">
     <div class="header-container">
       <div class="brand">
         <div class="radar-logo">
@@ -19,18 +26,15 @@
         </div>
         <div>
           <h1>Changelog Radar</h1>
-          <p class="tagline">Automated release tracker powered by self-healing scrapers</p>
+          <p class="tagline">Automated release tracker powered by AI</p>
         </div>
       </div>
 
       <div class="header-meta">
+        <div class="last-updated" id="lastUpdated" title=""></div>
         <div class="system-status">
           <span class="status-ping"></span>
-          <span class="status-text" id="systemStatusText">— Scrapers Active</span>
-        </div>
-        <div class="last-updated">
-          <span class="label">Last Run:</span>
-          <time id="lastRunTime">—</time>
+          <span class="status-text" id="systemStatusText">— Active</span>
         </div>
         <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
           <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
@@ -42,34 +46,34 @@
 
   <main class="dashboard-container">
 
-    <section class="metrics-grid">
-      <div class="metric-card">
+    <!-- Hero / Metrics Overview -->
+    <section class="metrics-grid stagger-in">
+      <div class="metric-card spotlight-card">
+        <div class="card-glow"></div>
         <span class="metric-label">Total Updates Tracked</span>
-        <div class="metric-value" id="statTotal">—</div>
-        <div class="metric-trend positive" id="statTotalTrend"></div>
+        <div class="metric-value counter" id="statTotal" data-target="0">0</div>
       </div>
-      <div class="metric-card highlight">
+      <div class="metric-card spotlight-card highlight glowing">
+        <div class="card-glow"></div>
         <span class="metric-label">New Since Last Run</span>
-        <div class="metric-value" id="statNew">—</div>
-        <div class="metric-sub" id="statNewSub"></div>
+        <div class="metric-value counter" id="statNew" data-target="0">0</div>
       </div>
-      <div class="metric-card">
-        <span class="metric-label">Tracked Targets</span>
-        <div class="metric-value" id="statCompanies">—</div>
-        <div class="company-avatars" id="companyAvatars"></div>
-      </div>
-      <div class="metric-card category-breakdown">
+      <div class="metric-card spotlight-card category-breakdown">
+        <div class="card-glow"></div>
         <span class="metric-label">Category Distribution</span>
         <div class="breakdown-bar" id="categoryBreakdownBar"></div>
         <div class="breakdown-legend" id="categoryLegend"></div>
       </div>
     </section>
 
-    <section class="analytics-grid">
-      <div class="analytics-card heatmap-card">
+    <!-- Analytics Graphs -->
+    <section class="analytics-grid stagger-in" style="animation-delay: 0.1s;">
+
+      <!-- Activity Heatmap -->
+      <div class="analytics-card heatmap-card spotlight-card">
+        <div class="card-glow"></div>
         <div class="card-header">
-          <h3>Shipping Velocity (13-Week Activity)</h3>
-          <span class="meta-info">Updates logged per week</span>
+          <h3>Shipping Velocity <span class="badge">13 Weeks</span></h3>
         </div>
         <div class="heatmap-wrapper">
           <div class="heatmap-labels" id="heatmapLabels"></div>
@@ -77,55 +81,35 @@
         </div>
       </div>
 
-      <div class="analytics-card chart-card">
+      <!-- Volume Chart -->
+      <div class="analytics-card chart-card spotlight-card">
+        <div class="card-glow"></div>
         <div class="card-header">
           <h3>Total Volume Share</h3>
-          <span class="meta-info">Per-company update count</span>
         </div>
-        <div class="bar-chart-container" id="companyBarChart"></div>
+        <div class="vbar-chart" id="companyBarChart"></div>
       </div>
+
     </section>
 
-    <section class="filter-bar">
+    <!-- Filter Control Bar -->
+    <section class="filter-bar stagger-in" style="animation-delay: 0.2s;">
       <div class="filter-group">
-        <label>Company:</label>
+        <label>Filter Feed:</label>
         <div class="button-group" id="companyFilters">
-          <button class="filter-btn active" data-company="all">All</button>
+          <button class="filter-btn active" data-filter="all">All Targets</button>
         </div>
       </div>
-
-      <div class="filter-group">
-        <label>Category:</label>
-        <select id="categorySelect" class="filter-select">
-          <option value="all">All Categories</option>
-          <option value="New Feature">✦ New Feature</option>
-          <option value="Improvement">▲ Improvement</option>
-          <option value="Bug Fix">● Bug Fix</option>
-          <option value="Breaking Change">✖ Breaking Change</option>
-        </select>
-      </div>
-
-      <div class="filter-group toggle-group">
-        <label class="switch-label">
-          <input type="checkbox" id="newOnlyToggle">
-          <span class="switch-slider"></span>
-          <span class="switch-text">New updates only</span>
-        </label>
-      </div>
-
-      <div class="results-count">
-        Showing <strong id="visibleCount">—</strong> entries
-      </div>
+      <div class="pulse-indicator" id="resultsCount">Live Data Synced</div>
     </section>
 
+    <!-- Main Feed Section -->
     <section class="feed-container" id="changelogFeed"></section>
   </main>
 
   <footer class="app-footer">
-    <div class="footer-content">
-      <p>Generated static feed &bull; Built with <strong>Bright Data Scraper Studio</strong> (Self-Healing AI Scraping Infrastructure)</p>
-      <p class="hackathon-tag">Submitted for Bright Data Scrape-Verse Hackathon 2026</p>
-    </div>
+    <p>Generated static feed &bull; Built with <strong>Bright Data Scraper Studio</strong> (Self-Healing AI Scraping Infrastructure)</p>
+    <p class="hackathon-tag">Submitted for Bright Data Scrape-Verse Hackathon 2026</p>
   </footer>
 
   <script src="data.js"></script>
