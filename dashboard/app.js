@@ -140,9 +140,11 @@
   }
 
   const BUCKET_PCT = [0, 30, 55, 80, 100];
-  function bucketFor(count, max) {
+  function bucketFor(count) {
     if (!count) return 0;
-    return Math.max(1, Math.min(4, Math.ceil((count / max) * 4)));
+    if (count === 1) return 2;
+    if (count === 2) return 3;
+    return 4;
   }
 
   function renderHeatmap() {
@@ -152,7 +154,6 @@
 
     data.companies.forEach((company, rowIndex) => {
       const counts = data.heatmap[company.id] || {};
-      const max = Math.max(1, ...days.map((d) => counts[d] || 0));
 
       const group = document.createElement("div");
       group.className = "heatmap-company-group";
@@ -166,7 +167,7 @@
       grid.className = "heatmap-daily-grid";
       days.forEach((day, colIndex) => {
         const count = counts[day] || 0;
-        const level = bucketFor(count, max);
+        const level = bucketFor(count);
         const cell = document.createElement("div");
         cell.className = "hm-cell";
         cell.title = `${company.name} — ${formatDateHeading(day)}: ${count} update${count === 1 ? "" : "s"}`;
