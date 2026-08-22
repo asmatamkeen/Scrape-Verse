@@ -5,10 +5,12 @@ import { readJSON } from "./lib/fsjson.mjs";
 const SITES_PATH = new URL("../config/sites.json", import.meta.url);
 const STATE_PATH = new URL("../data/state.json", import.meta.url);
 const ENTRIES_DIR = new URL("../data/entries/", import.meta.url);
+const HEAL_LOG_PATH = new URL("../data/heal-log.json", import.meta.url);
 const OUT_PATH = new URL("../dashboard/data.js", import.meta.url);
 
 const sites = await readJSON(SITES_PATH);
 const state = await readJSON(STATE_PATH, { lastRunAt: null });
+const healLog = await readJSON(HEAL_LOG_PATH, []);
 
 const companies = [];
 const allEntries = [];
@@ -69,6 +71,7 @@ const data = {
   heatmap,
   bar_counts: barCounts,
   category_counts: categoryCounts,
+  heal_log: healLog,
   meta: {
     total_entries: allEntries.length,
     total_new_this_run: totalNewThisRun,

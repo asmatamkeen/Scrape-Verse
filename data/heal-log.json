@@ -1,0 +1,20 @@
+[
+  {
+    "company_id": "notion",
+    "healed_at": "2026-08-21T17:35:00.000Z",
+    "issue": "Scraper silently started returning zero entries after a real site change, despite the page having live content.",
+    "fix": "bdata scraper heal re-derived the extraction after the page structure changed. Verified with a fresh scrape after healing: 10 real entries returned, including a brand-new one not seen before."
+  },
+  {
+    "company_id": "figma",
+    "healed_at": "2026-08-21T17:47:00.000Z",
+    "issue": "Scraper never returned any data since it was first created for this site.",
+    "fix": "bdata scraper heal fixed the extraction from a cold start. Verified with a fresh scrape after healing: 8 real entries returned, all with correct titles and dates."
+  },
+  {
+    "company_id": "linear",
+    "healed_at": "2026-08-21T20:15:00.000Z",
+    "issue": "Descriptions contained raw HTML markup and embedded video-player control text instead of clean article text (affected ~44% of entries).",
+    "fix": "Healed across two rounds: first pass stripped HTML tags, second pass removed leftover video-player UI text. Verified with a fresh scrape: 0 of 100 entries still contain markup or player junk."
+  }
+]

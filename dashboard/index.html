@@ -67,6 +67,16 @@
     </section>
 
     <!-- Analytics Graphs -->
+    <!-- Self-Healing Log: makes the hackathon's core differentiator visible -->
+    <section class="heal-log-card spotlight-card stagger-in" style="animation-delay: 0.05s;">
+      <div class="card-glow"></div>
+      <div class="card-header">
+        <h3>Self-Healing Log <span class="badge">Live Proof</span></h3>
+        <span class="meta-info">Real scraper breaks, fixed with <code>bdata scraper heal</code></span>
+      </div>
+      <div class="heal-log-list" id="healLogList"></div>
+    </section>
+
     <section class="analytics-grid stagger-in" style="animation-delay: 0.1s;">
 
       <!-- Activity Heatmap -->
@@ -75,10 +85,7 @@
         <div class="card-header">
           <h3>Shipping Velocity <span class="badge">13 Weeks</span></h3>
         </div>
-        <div class="heatmap-wrapper">
-          <div class="heatmap-labels" id="heatmapLabels"></div>
-          <div class="heatmap-grid" id="heatmapGrid"></div>
-        </div>
+        <div class="heatmap-wrapper" id="heatmapWrapper"></div>
       </div>
 
       <!-- Volume Chart -->

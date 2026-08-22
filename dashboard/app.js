@@ -120,47 +120,65 @@
     });
   }
 
-  // ---------- Heatmap (13 weekly buckets per company) ----------
-  function computeWeeklyBuckets(companyId) {
-    const counts = data.heatmap[companyId] || {};
+  // ---------- Heatmap: real GitHub-style daily calendar, one grid per company ----------
+  const HEATMAP_WEEKS = 13;
+
+  function buildHeatmapDays() {
     const today = new Date();
     today.setHours(0, 0, 0, 0);
-    const weeks = [];
-    for (let w = 12; w >= 0; w--) {
-      const weekEnd = new Date(today);
-      weekEnd.setDate(weekEnd.getDate() - w * 7);
-      let sum = 0;
-      for (let d = 0; d < 7; d++) {
-        const day = new Date(weekEnd);
-        day.setDate(day.getDate() - d);
-        const key = day.toISOString().slice(0, 10);
-        sum += counts[key] || 0;
-      }
-      weeks.push(sum);
+    const totalDays = HEATMAP_WEEKS * 7;
+    const start = new Date(today);
+    start.setDate(start.getDate() - (totalDays - 1));
+    start.setDate(start.getDate() - start.getDay()); // roll back to the preceding Sunday
+    const days = [];
+    const cur = new Date(start);
+    while (cur <= today) {
+      days.push(cur.toISOString().slice(0, 10));
+      cur.setDate(cur.getDate() + 1);
     }
-    return weeks;
+    return days;
+  }
+
+  const BUCKET_PCT = [0, 30, 55, 80, 100];
+  function bucketFor(count, max) {
+    if (!count) return 0;
+    return Math.max(1, Math.min(4, Math.ceil((count / max) * 4)));
   }
 
   function renderHeatmap() {
-    const labelsEl = document.getElementById("heatmapLabels");
-    const gridEl = document.getElementById("heatmapGrid");
-    labelsEl.innerHTML = data.companies.map((c) => `<span>${escapeHtml(c.name)}</span>`).join("");
+    const wrapper = document.getElementById("heatmapWrapper");
+    const days = buildHeatmapDays();
+    wrapper.innerHTML = "";
 
-    gridEl.innerHTML = "";
     data.companies.forEach((company, rowIndex) => {
-      const weeks = computeWeeklyBuckets(company.id);
-      const max = Math.max(1, ...weeks);
-      const row = document.createElement("div");
-      row.className = "heatmap-row";
-      weeks.forEach((count, colIndex) => {
-        const level = count === 0 ? 0 : Math.max(1, Math.ceil((count / max) * 4));
+      const counts = data.heatmap[company.id] || {};
+      const max = Math.max(1, ...days.map((d) => counts[d] || 0));
+
+      const group = document.createElement("div");
+      group.className = "heatmap-company-group";
+
+      const header = document.createElement("div");
+      header.className = "heatmap-company-header";
+      header.innerHTML = `<span class="logo-dot ${company.id}-bg"></span> ${escapeHtml(company.name)}`;
+      group.appendChild(header);
+
+      const grid = document.createElement("div");
+      grid.className = "heatmap-daily-grid";
+      days.forEach((day, colIndex) => {
+        const count = counts[day] || 0;
+        const level = bucketFor(count, max);
         const cell = document.createElement("div");
-        cell.className = `hm-cell level-${level}`;
-        cell.title = `${company.name}: ${count} update${count === 1 ? "" : "s"} that week`;
-        cell.style.animationDelay = reduceMotion ? "0s" : `${colIndex * 0.03 + rowIndex * 0.08}s`;
-        row.appendChild(cell);
+        cell.className = "hm-cell";
+        cell.title = `${company.name} — ${formatDateHeading(day)}: ${count} update${count === 1 ? "" : "s"}`;
+        if (level > 0) {
+          cell.style.background = `color-mix(in oklab, var(--c-${company.id}) ${BUCKET_PCT[level]}%, transparent)`;
+          cell.style.borderColor = `color-mix(in oklab, var(--c-${company.id}) ${Math.max(20, BUCKET_PCT[level] - 20)}%, var(--border-color))`;
+        }
+        cell.style.animationDelay = reduceMotion ? "0s" : `${colIndex * 0.008 + rowIndex * 0.06}s`;
+        grid.appendChild(cell);
       });
-      gridEl.appendChild(row);
+      group.appendChild(grid);
+      wrapper.appendChild(group);
     });
   }
 
@@ -186,6 +204,47 @@
       });
       el.querySelectorAll(".counter").forEach(animateCounter);
     }, 300);
+  }
+
+  // ---------- Self-Healing Log ----------
+  function renderHealLog() {
+    const el = document.getElementById("healLogList");
+    const healMap = new Map((data.heal_log || []).map((h) => [h.company_id, h]));
+
+    el.innerHTML = data.companies
+      .slice()
+      .sort((a, b) => {
+        const ah = healMap.has(a.id) ? 0 : 1;
+        const bh = healMap.has(b.id) ? 0 : 1;
+        if (ah !== bh) return ah - bh;
+        const heal = healMap.get(a.id);
+        return heal ? new Date(healMap.get(b.id)?.healed_at || 0) - new Date(heal.healed_at) : 0;
+      })
+      .map((c) => {
+        const heal = healMap.get(c.id);
+        if (heal) {
+          return `
+            <div class="heal-log-row healed">
+              <div class="heal-log-top">
+                <div class="heal-log-company"><span class="logo-dot ${c.id}-bg"></span> ${escapeHtml(c.name)}</div>
+                <div class="heal-log-status">
+                  <span class="heal-badge">⚡ Self-Healed</span>
+                  <span class="heal-time">${escapeHtml(formatRelative(heal.healed_at))}</span>
+                </div>
+              </div>
+              <p class="heal-log-detail broke"><strong>Broke:</strong> ${escapeHtml(heal.issue)}</p>
+              <p class="heal-log-detail fix"><strong>Fixed:</strong> ${escapeHtml(heal.fix)}</p>
+            </div>`;
+        }
+        return `
+          <div class="heal-log-row healthy">
+            <div class="heal-log-top">
+              <div class="heal-log-company"><span class="logo-dot ${c.id}-bg"></span> ${escapeHtml(c.name)}</div>
+              <div class="heal-log-status"><span class="healthy-badge">✓ Healthy</span></div>
+            </div>
+          </div>`;
+      })
+      .join("");
   }
 
   // ---------- Filters ----------
@@ -298,6 +357,7 @@
   setupTheme();
   renderHeader();
   renderStats();
+  renderHealLog();
   renderHeatmap();
   renderBarChart();
   setupFilterButtons();

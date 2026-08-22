@@ -1,0 +1,489 @@
+{
+  "company": "figma",
+  "collector_id": "c_mt37hopf5noxmd7na",
+  "url": "https://www.figma.com/release-notes/",
+  "scraped_at": "2026-08-21T20:25:08.354Z",
+  "raw_count": 10,
+  "raw": [
+    {
+      "release_notes": [
+        {
+          "date": "2026-08-21T00:00:00.000Z",
+          "title": "Responsive spacing across design and CSS",
+          "description": "Auto layout's auto spacing now has two new options, “Around” and “Evenly”, alongside the existing default auto spacing behavior now called “Between”. These match spacing patterns CSS already supports including: → Between: even gaps between items, nothing at the edges. Same existing default functionality, renamed to match CSS terminology. → Around: even gaps between items, with half that gap at each edge. → Evenly: every gap is identical, including the edges."
+        },
+        {
+          "date": "2026-08-17T00:00:00.000Z",
+          "title": "Recommend resources you want users to discover and use",
+          "description": "Admins can now choose which resources (skills, templates, libraries, and Make kits) are recommended to your organization or workspace, so your users work with the right tools from the start. Recommended resources display a checkmark and a tooltip noting \"Recommended by [organization or workspace admin],\" helping users identify the right resources without guessing."
+        },
+        {
+          "date": "2026-08-14T00:00:00.000Z",
+          "title": "Get responsive text across screens with text wrap",
+          "description": "Text wrap makes your text responsive with two new options: Balance and Pretty. Set either on a text layer, a text style, or an individual paragraph in text settings. → Balance : distributes text evenly across lines. → Pretty: avoids a single word stranded alone on the last line."
+        },
+        {
+          "date": "2026-08-13T00:00:00.000Z",
+          "title": "Try skills from the Community and make your own with the Figma agent",
+          "description": "We've added more ways to discover, create, and share skills for the Figma agent. What's new: Agent skills in the Figma Community : Browse through 50+ skills for design workflows—from research and design systems to handoff—in the AI skills library. Add skills to your agent to try them for yourself, or copy and paste markdown files to your agent of choice. Create skills with the agent : Ask the Figma agent to create a skill based on context in a file to package up repeatable workflows. The newly created skill can be invoked with a / in the Figma agent. Publish skills to the Figma Community : Add your skill to the AI skills library on the Figma Community for anyone to try or remix it for their workflows. Read more about authoring your own skills and discover some of our favorite ones published on the Figma Community ."
+        },
+        {
+          "date": "2026-08-11T00:00:00.000Z",
+          "title": "Figma MCP: Run Weave tools, right from your favorite agent.",
+          "description": "Starting today, you can run your Figma Weave tools from clients like ChatGPT, Claude, or Cursor using the Figma MCP server. Describe what you need and the agent finds the tool, runs it, and returns the result in your conversation. This helps you: Stay in the flow by running Weave tools without switching apps. Keep your context, including prompts, images, and brand guidelines. Chat with your agent as results return directly to your conversation. For example, if you’ve built a Brand mockup tool that turns product images into a mockup, just ask your agent: “Run my Brand mockup tool in Figma Weave with these images.” Your agent can find the tool, run it, track its progress, and return the result. You can learn more about Weave tools via Figma MCP server in our article or watch our tutorial . For the full list of supported clients, see the Figma MCP catalog . Coming next: Build new workflows in Figma Weave without leaving your agent."
+        },
+        {
+          "date": "2026-08-05T00:00:00.000Z",
+          "title": "AI credit user limits and credit requests",
+          "description": "Admins now have more control over how AI credits are used in their teams and organizations. Admins can set a \"Custom credit limit\" for individual users to control how many AI credits any one person can use. When users hit the limit, they can send a request to their admin to raise their limit."
+        },
+        {
+          "date": "2026-08-03T00:00:00.000Z",
+          "title": "Get organized with nested folders",
+          "description": "Organize files the way your team actually works with nested folders. Folders replace Projects and can be nested and colorized to add structure that can flex as your work grows. Projects are now folders. All files in Teams now live in folders. All previous references to Projects in the UI have been renamed to Folders. Folder nesting and colors. Nest folders up to 10 layers deep and assign folders colors to create hierarchy. Simpler sharing. Nested folders inherit access from the folder above it, or you can limit access to specific people. Folders are rolling out over the coming weeks to all users on all plans. Learn more in the help center . From treating code as a proposal to turning handoffs into conversations, read the story of how nested folders got built on the Figma blog ."
+        },
+        {
+          "date": "2026-07-30T00:00:00.000Z",
+          "title": "New - The editing panel in Figma Make",
+          "description": "- Shape it yourself with granular control over spacing, type, and layout. Your edits stack in the chat panel, so you can review each one before you apply it. - Point to what you mean with annotations—mark a spot and describe intent that's easier to say than to click, like \"make this section feel calmer,\" and the agent makes the change right there. - See it across screen sizes by switching device frames as you edit, so your design holds up everywhere. - Reach the panel faster from the updated toolbar— Edit and Annotate to the agent are right where you start. Read more about how the new properties panel and annotations bring a more direct way to build in Figma Make. Learn more in the help center."
+        }
+      ],
+      "product_page_url": "https://www.figma.com/release-notes/",
+      "input": {
+        "url": "https://www.figma.com/release-notes/"
+      }
+    },
+    {
+      "release_notes": [
+        {
+          "date": "2026-08-21T00:00:00.000Z",
+          "title": "Responsive spacing across design and CSS",
+          "description": "Auto layout's auto spacing now has two new options, “Around” and “Evenly”, alongside the existing default auto spacing behavior now called “Between”. These match spacing patterns CSS already supports including: → Between: even gaps between items, nothing at the edges. Same existing default functionality, renamed to match CSS terminology. → Around: even gaps between items, with half that gap at each edge. → Evenly: every gap is identical, including the edges."
+        },
+        {
+          "date": "2026-08-17T00:00:00.000Z",
+          "title": "Recommend resources you want users to discover and use",
+          "description": "Admins can now choose which resources (skills, templates, libraries, and Make kits) are recommended to your organization or workspace, so your users work with the right tools from the start. Recommended resources display a checkmark and a tooltip noting \"Recommended by [organization or workspace admin],\" helping users identify the right resources without guessing."
+        },
+        {
+          "date": "2026-08-14T00:00:00.000Z",
+          "title": "Get responsive text across screens with text wrap",
+          "description": "Text wrap makes your text responsive with two new options: Balance and Pretty. Set either on a text layer, a text style, or an individual paragraph in text settings. → Balance : distributes text evenly across lines. → Pretty: avoids a single word stranded alone on the last line."
+        },
+        {
+          "date": "2026-08-13T00:00:00.000Z",
+          "title": "Try skills from the Community and make your own with the Figma agent",
+          "description": "We've added more ways to discover, create, and share skills for the Figma agent. What's new: Agent skills in the Figma Community : Browse through 50+ skills for design workflows—from research and design systems to handoff—in the AI skills library. Add skills to your agent to try them for yourself, or copy and paste markdown files to your agent of choice. Create skills with the agent : Ask the Figma agent to create a skill based on context in a file to package up repeatable workflows. The newly created skill can be invoked with a / in the Figma agent. Publish skills to the Figma Community : Add your skill to the AI skills library on the Figma Community for anyone to try or remix it for their workflows. Read more about authoring your own skills and discover some of our favorite ones published on the Figma Community ."
+        },
+        {
+          "date": "2026-08-11T00:00:00.000Z",
+          "title": "Figma MCP: Run Weave tools, right from your favorite agent.",
+          "description": "Starting today, you can run your Figma Weave tools from clients like ChatGPT, Claude, or Cursor using the Figma MCP server. Describe what you need and the agent finds the tool, runs it, and returns the result in your conversation. This helps you: Stay in the flow by running Weave tools without switching apps. Keep your context, including prompts, images, and brand guidelines. Chat with your agent as results return directly to your conversation. For example, if you’ve built a Brand mockup tool that turns product images into a mockup, just ask your agent: “Run my Brand mockup tool in Figma Weave with these images.” Your agent can find the tool, run it, track its progress, and return the result. You can learn more about Weave tools via Figma MCP server in our article or watch our tutorial . For the full list of supported clients, see the Figma MCP catalog . Coming next: Build new workflows in Figma Weave without leaving your agent."
+        },
+        {
+          "date": "2026-08-05T00:00:00.000Z",
+          "title": "AI credit user limits and credit requests",
+          "description": "Admins now have more control over how AI credits are used in their teams and organizations. Admins can set a \"Custom credit limit\" for individual users to control how many AI credits any one person can use. When users hit the limit, they can send a request to their admin to raise their limit."
+        },
+        {
+          "date": "2026-08-03T00:00:00.000Z",
+          "title": "Get organized with nested folders",
+          "description": "Organize files the way your team actually works with nested folders. Folders replace Projects and can be nested and colorized to add structure that can flex as your work grows. Projects are now folders. All files in Teams now live in folders. All previous references to Projects in the UI have been renamed to Folders. Folder nesting and colors. Nest folders up to 10 layers deep and assign folders colors to create hierarchy. Simpler sharing. Nested folders inherit access from the folder above it, or you can limit access to specific people. Folders are rolling out over the coming weeks to all users on all plans. Learn more in the help center . From treating code as a proposal to turning handoffs into conversations, read the story of how nested folders got built on the Figma blog ."
+        },
+        {
+          "date": "2026-07-30T00:00:00.000Z",
+          "title": "New - The editing panel in Figma Make",
+          "description": "- Shape it yourself with granular control over spacing, type, and layout. Your edits stack in the chat panel, so you can review each one before you apply it. - Point to what you mean with annotations—mark a spot and describe intent that's easier to say than to click, like \"make this section feel calmer,\" and the agent makes the change right there. - See it across screen sizes by switching device frames as you edit, so your design holds up everywhere. - Reach the panel faster from the updated toolbar— Edit and Annotate to the agent are right where you start. Read more about how the new properties panel and annotations bring a more direct way to build in Figma Make. Learn more in the help center."
+        }
+      ],
+      "product_page_url": "https://www.figma.com/release-notes/?page=3",
+      "input": {
+        "url": "https://www.figma.com/release-notes/"
+      }
+    },
+    {
+      "release_notes": [
+        {
+          "date": "2026-08-21T00:00:00.000Z",
+          "title": "Responsive spacing across design and CSS",
+          "description": "Auto layout's auto spacing now has two new options, “Around” and “Evenly”, alongside the existing default auto spacing behavior now called “Between”. These match spacing patterns CSS already supports including: → Between: even gaps between items, nothing at the edges. Same existing default functionality, renamed to match CSS terminology. → Around: even gaps between items, with half that gap at each edge. → Evenly: every gap is identical, including the edges."
+        },
+        {
+          "date": "2026-08-17T00:00:00.000Z",
+          "title": "Recommend resources you want users to discover and use",
+          "description": "Admins can now choose which resources (skills, templates, libraries, and Make kits) are recommended to your organization or workspace, so your users work with the right tools from the start. Recommended resources display a checkmark and a tooltip noting \"Recommended by [organization or workspace admin],\" helping users identify the right resources without guessing."
+        },
+        {
+          "date": "2026-08-14T00:00:00.000Z",
+          "title": "Get responsive text across screens with text wrap",
+          "description": "Text wrap makes your text responsive with two new options: Balance and Pretty. Set either on a text layer, a text style, or an individual paragraph in text settings. → Balance : distributes text evenly across lines. → Pretty: avoids a single word stranded alone on the last line."
+        },
+        {
+          "date": "2026-08-13T00:00:00.000Z",
+          "title": "Try skills from the Community and make your own with the Figma agent",
+          "description": "We've added more ways to discover, create, and share skills for the Figma agent. What's new: Agent skills in the Figma Community : Browse through 50+ skills for design workflows—from research and design systems to handoff—in the AI skills library. Add skills to your agent to try them for yourself, or copy and paste markdown files to your agent of choice. Create skills with the agent : Ask the Figma agent to create a skill based on context in a file to package up repeatable workflows. The newly created skill can be invoked with a / in the Figma agent. Publish skills to the Figma Community : Add your skill to the AI skills library on the Figma Community for anyone to try or remix it for their workflows. Read more about authoring your own skills and discover some of our favorite ones published on the Figma Community ."
+        },
+        {
+          "date": "2026-08-11T00:00:00.000Z",
+          "title": "Figma MCP: Run Weave tools, right from your favorite agent.",
+          "description": "Starting today, you can run your Figma Weave tools from clients like ChatGPT, Claude, or Cursor using the Figma MCP server. Describe what you need and the agent finds the tool, runs it, and returns the result in your conversation. This helps you: Stay in the flow by running Weave tools without switching apps. Keep your context, including prompts, images, and brand guidelines. Chat with your agent as results return directly to your conversation. For example, if you’ve built a Brand mockup tool that turns product images into a mockup, just ask your agent: “Run my Brand mockup tool in Figma Weave with these images.” Your agent can find the tool, run it, track its progress, and return the result. You can learn more about Weave tools via Figma MCP server in our article or watch our tutorial . For the full list of supported clients, see the Figma MCP catalog . Coming next: Build new workflows in Figma Weave without leaving your agent."
+        },
+        {
+          "date": "2026-08-05T00:00:00.000Z",
+          "title": "AI credit user limits and credit requests",
+          "description": "Admins now have more control over how AI credits are used in their teams and organizations. Admins can set a \"Custom credit limit\" for individual users to control how many AI credits any one person can use. When users hit the limit, they can send a request to their admin to raise their limit."
+        },
+        {
+          "date": "2026-08-03T00:00:00.000Z",
+          "title": "Get organized with nested folders",
+          "description": "Organize files the way your team actually works with nested folders. Folders replace Projects and can be nested and colorized to add structure that can flex as your work grows. Projects are now folders. All files in Teams now live in folders. All previous references to Projects in the UI have been renamed to Folders. Folder nesting and colors. Nest folders up to 10 layers deep and assign folders colors to create hierarchy. Simpler sharing. Nested folders inherit access from the folder above it, or you can limit access to specific people. Folders are rolling out over the coming weeks to all users on all plans. Learn more in the help center . From treating code as a proposal to turning handoffs into conversations, read the story of how nested folders got built on the Figma blog ."
+        },
+        {
+          "date": "2026-07-30T00:00:00.000Z",
+          "title": "New - The editing panel in Figma Make",
+          "description": "- Shape it yourself with granular control over spacing, type, and layout. Your edits stack in the chat panel, so you can review each one before you apply it. - Point to what you mean with annotations—mark a spot and describe intent that's easier to say than to click, like \"make this section feel calmer,\" and the agent makes the change right there. - See it across screen sizes by switching device frames as you edit, so your design holds up everywhere. - Reach the panel faster from the updated toolbar— Edit and Annotate to the agent are right where you start. Read more about how the new properties panel and annotations bring a more direct way to build in Figma Make. Learn more in the help center."
+        }
+      ],
+      "product_page_url": "https://www.figma.com/release-notes/?page=2",
+      "input": {
+        "url": "https://www.figma.com/release-notes/"
+      }
+    },
+    {
+      "release_notes": [
+        {
+          "date": "2026-08-21T00:00:00.000Z",
+          "title": "Responsive spacing across design and CSS",
+          "description": "Auto layout's auto spacing now has two new options, “Around” and “Evenly”, alongside the existing default auto spacing behavior now called “Between”. These match spacing patterns CSS already supports including: → Between: even gaps between items, nothing at the edges. Same existing default functionality, renamed to match CSS terminology. → Around: even gaps between items, with half that gap at each edge. → Evenly: every gap is identical, including the edges."
+        },
+        {
+          "date": "2026-08-17T00:00:00.000Z",
+          "title": "Recommend resources you want users to discover and use",
+          "description": "Admins can now choose which resources (skills, templates, libraries, and Make kits) are recommended to your organization or workspace, so your users work with the right tools from the start. Recommended resources display a checkmark and a tooltip noting \"Recommended by [organization or workspace admin],\" helping users identify the right resources without guessing."
+        },
+        {
+          "date": "2026-08-14T00:00:00.000Z",
+          "title": "Get responsive text across screens with text wrap",
+          "description": "Text wrap makes your text responsive with two new options: Balance and Pretty. Set either on a text layer, a text style, or an individual paragraph in text settings. → Balance : distributes text evenly across lines. → Pretty: avoids a single word stranded alone on the last line."
+        },
+        {
+          "date": "2026-08-13T00:00:00.000Z",
+          "title": "Try skills from the Community and make your own with the Figma agent",
+          "description": "We've added more ways to discover, create, and share skills for the Figma agent. What's new: Agent skills in the Figma Community : Browse through 50+ skills for design workflows—from research and design systems to handoff—in the AI skills library. Add skills to your agent to try them for yourself, or copy and paste markdown files to your agent of choice. Create skills with the agent : Ask the Figma agent to create a skill based on context in a file to package up repeatable workflows. The newly created skill can be invoked with a / in the Figma agent. Publish skills to the Figma Community : Add your skill to the AI skills library on the Figma Community for anyone to try or remix it for their workflows. Read more about authoring your own skills and discover some of our favorite ones published on the Figma Community ."
+        },
+        {
+          "date": "2026-08-11T00:00:00.000Z",
+          "title": "Figma MCP: Run Weave tools, right from your favorite agent.",
+          "description": "Starting today, you can run your Figma Weave tools from clients like ChatGPT, Claude, or Cursor using the Figma MCP server. Describe what you need and the agent finds the tool, runs it, and returns the result in your conversation. This helps you: Stay in the flow by running Weave tools without switching apps. Keep your context, including prompts, images, and brand guidelines. Chat with your agent as results return directly to your conversation. For example, if you’ve built a Brand mockup tool that turns product images into a mockup, just ask your agent: “Run my Brand mockup tool in Figma Weave with these images.” Your agent can find the tool, run it, track its progress, and return the result. You can learn more about Weave tools via Figma MCP server in our article or watch our tutorial . For the full list of supported clients, see the Figma MCP catalog . Coming next: Build new workflows in Figma Weave without leaving your agent."
+        },
+        {
+          "date": "2026-08-05T00:00:00.000Z",
+          "title": "AI credit user limits and credit requests",
+          "description": "Admins now have more control over how AI credits are used in their teams and organizations. Admins can set a \"Custom credit limit\" for individual users to control how many AI credits any one person can use. When users hit the limit, they can send a request to their admin to raise their limit."
+        },
+        {
+          "date": "2026-08-03T00:00:00.000Z",
+          "title": "Get organized with nested folders",
+          "description": "Organize files the way your team actually works with nested folders. Folders replace Projects and can be nested and colorized to add structure that can flex as your work grows. Projects are now folders. All files in Teams now live in folders. All previous references to Projects in the UI have been renamed to Folders. Folder nesting and colors. Nest folders up to 10 layers deep and assign folders colors to create hierarchy. Simpler sharing. Nested folders inherit access from the folder above it, or you can limit access to specific people. Folders are rolling out over the coming weeks to all users on all plans. Learn more in the help center . From treating code as a proposal to turning handoffs into conversations, read the story of how nested folders got built on the Figma blog ."
+        },
+        {
+          "date": "2026-07-30T00:00:00.000Z",
+          "title": "New - The editing panel in Figma Make",
+          "description": "- Shape it yourself with granular control over spacing, type, and layout. Your edits stack in the chat panel, so you can review each one before you apply it. - Point to what you mean with annotations—mark a spot and describe intent that's easier to say than to click, like \"make this section feel calmer,\" and the agent makes the change right there. - See it across screen sizes by switching device frames as you edit, so your design holds up everywhere. - Reach the panel faster from the updated toolbar— Edit and Annotate to the agent are right where you start. Read more about how the new properties panel and annotations bring a more direct way to build in Figma Make. Learn more in the help center."
+        }
+      ],
+      "product_page_url": "https://www.figma.com/release-notes/?page=6",
+      "input": {
+        "url": "https://www.figma.com/release-notes/"
+      }
+    },
+    {
+      "release_notes": [
+        {
+          "date": "2026-08-21T00:00:00.000Z",
+          "title": "Responsive spacing across design and CSS",
+          "description": "Auto layout's auto spacing now has two new options, “Around” and “Evenly”, alongside the existing default auto spacing behavior now called “Between”. These match spacing patterns CSS already supports including: → Between: even gaps between items, nothing at the edges. Same existing default functionality, renamed to match CSS terminology. → Around: even gaps between items, with half that gap at each edge. → Evenly: every gap is identical, including the edges."
+        },
+        {
+          "date": "2026-08-17T00:00:00.000Z",
+          "title": "Recommend resources you want users to discover and use",
+          "description": "Admins can now choose which resources (skills, templates, libraries, and Make kits) are recommended to your organization or workspace, so your users work with the right tools from the start. Recommended resources display a checkmark and a tooltip noting \"Recommended by [organization or workspace admin],\" helping users identify the right resources without guessing."
+        },
+        {
+          "date": "2026-08-14T00:00:00.000Z",
+          "title": "Get responsive text across screens with text wrap",
+          "description": "Text wrap makes your text responsive with two new options: Balance and Pretty. Set either on a text layer, a text style, or an individual paragraph in text settings. → Balance : distributes text evenly across lines. → Pretty: avoids a single word stranded alone on the last line."
+        },
+        {
+          "date": "2026-08-13T00:00:00.000Z",
+          "title": "Try skills from the Community and make your own with the Figma agent",
+          "description": "We've added more ways to discover, create, and share skills for the Figma agent. What's new: Agent skills in the Figma Community : Browse through 50+ skills for design workflows—from research and design systems to handoff—in the AI skills library. Add skills to your agent to try them for yourself, or copy and paste markdown files to your agent of choice. Create skills with the agent : Ask the Figma agent to create a skill based on context in a file to package up repeatable workflows. The newly created skill can be invoked with a / in the Figma agent. Publish skills to the Figma Community : Add your skill to the AI skills library on the Figma Community for anyone to try or remix it for their workflows. Read more about authoring your own skills and discover some of our favorite ones published on the Figma Community ."
+        },
+        {
+          "date": "2026-08-11T00:00:00.000Z",
+          "title": "Figma MCP: Run Weave tools, right from your favorite agent.",
+          "description": "Starting today, you can run your Figma Weave tools from clients like ChatGPT, Claude, or Cursor using the Figma MCP server. Describe what you need and the agent finds the tool, runs it, and returns the result in your conversation. This helps you: Stay in the flow by running Weave tools without switching apps. Keep your context, including prompts, images, and brand guidelines. Chat with your agent as results return directly to your conversation. For example, if you’ve built a Brand mockup tool that turns product images into a mockup, just ask your agent: “Run my Brand mockup tool in Figma Weave with these images.” Your agent can find the tool, run it, track its progress, and return the result. You can learn more about Weave tools via Figma MCP server in our article or watch our tutorial . For the full list of supported clients, see the Figma MCP catalog . Coming next: Build new workflows in Figma Weave without leaving your agent."
+        },
+        {
+          "date": "2026-08-05T00:00:00.000Z",
+          "title": "AI credit user limits and credit requests",
+          "description": "Admins now have more control over how AI credits are used in their teams and organizations. Admins can set a \"Custom credit limit\" for individual users to control how many AI credits any one person can use. When users hit the limit, they can send a request to their admin to raise their limit."
+        },
+        {
+          "date": "2026-08-03T00:00:00.000Z",
+          "title": "Get organized with nested folders",
+          "description": "Organize files the way your team actually works with nested folders. Folders replace Projects and can be nested and colorized to add structure that can flex as your work grows. Projects are now folders. All files in Teams now live in folders. All previous references to Projects in the UI have been renamed to Folders. Folder nesting and colors. Nest folders up to 10 layers deep and assign folders colors to create hierarchy. Simpler sharing. Nested folders inherit access from the folder above it, or you can limit access to specific people. Folders are rolling out over the coming weeks to all users on all plans. Learn more in the help center . From treating code as a proposal to turning handoffs into conversations, read the story of how nested folders got built on the Figma blog ."
+        },
+        {
+          "date": "2026-07-30T00:00:00.000Z",
+          "title": "New - The editing panel in Figma Make",
+          "description": "- Shape it yourself with granular control over spacing, type, and layout. Your edits stack in the chat panel, so you can review each one before you apply it. - Point to what you mean with annotations—mark a spot and describe intent that's easier to say than to click, like \"make this section feel calmer,\" and the agent makes the change right there. - See it across screen sizes by switching device frames as you edit, so your design holds up everywhere. - Reach the panel faster from the updated toolbar— Edit and Annotate to the agent are right where you start. Read more about how the new properties panel and annotations bring a more direct way to build in Figma Make. Learn more in the help center."
+        }
+      ],
+      "product_page_url": "https://www.figma.com/release-notes/?page=8",
+      "input": {
+        "url": "https://www.figma.com/release-notes/"
+      }
+    },
+    {
+      "release_notes": [
+        {
+          "date": "2026-08-21T00:00:00.000Z",
+          "title": "Responsive spacing across design and CSS",
+          "description": "Auto layout's auto spacing now has two new options, “Around” and “Evenly”, alongside the existing default auto spacing behavior now called “Between”. These match spacing patterns CSS already supports including: → Between: even gaps between items, nothing at the edges. Same existing default functionality, renamed to match CSS terminology. → Around: even gaps between items, with half that gap at each edge. → Evenly: every gap is identical, including the edges."
+        },
+        {
+          "date": "2026-08-17T00:00:00.000Z",
+          "title": "Recommend resources you want users to discover and use",
+          "description": "Admins can now choose which resources (skills, templates, libraries, and Make kits) are recommended to your organization or workspace, so your users work with the right tools from the start. Recommended resources display a checkmark and a tooltip noting \"Recommended by [organization or workspace admin],\" helping users identify the right resources without guessing."
+        },
+        {
+          "date": "2026-08-14T00:00:00.000Z",
+          "title": "Get responsive text across screens with text wrap",
+          "description": "Text wrap makes your text responsive with two new options: Balance and Pretty. Set either on a text layer, a text style, or an individual paragraph in text settings. → Balance : distributes text evenly across lines. → Pretty: avoids a single word stranded alone on the last line."
+        },
+        {
+          "date": "2026-08-13T00:00:00.000Z",
+          "title": "Try skills from the Community and make your own with the Figma agent",
+          "description": "We've added more ways to discover, create, and share skills for the Figma agent. What's new: Agent skills in the Figma Community : Browse through 50+ skills for design workflows—from research and design systems to handoff—in the AI skills library. Add skills to your agent to try them for yourself, or copy and paste markdown files to your agent of choice. Create skills with the agent : Ask the Figma agent to create a skill based on context in a file to package up repeatable workflows. The newly created skill can be invoked with a / in the Figma agent. Publish skills to the Figma Community : Add your skill to the AI skills library on the Figma Community for anyone to try or remix it for their workflows. Read more about authoring your own skills and discover some of our favorite ones published on the Figma Community ."
+        },
+        {
+          "date": "2026-08-11T00:00:00.000Z",
+          "title": "Figma MCP: Run Weave tools, right from your favorite agent.",
+          "description": "Starting today, you can run your Figma Weave tools from clients like ChatGPT, Claude, or Cursor using the Figma MCP server. Describe what you need and the agent finds the tool, runs it, and returns the result in your conversation. This helps you: Stay in the flow by running Weave tools without switching apps. Keep your context, including prompts, images, and brand guidelines. Chat with your agent as results return directly to your conversation. For example, if you’ve built a Brand mockup tool that turns product images into a mockup, just ask your agent: “Run my Brand mockup tool in Figma Weave with these images.” Your agent can find the tool, run it, track its progress, and return the result. You can learn more about Weave tools via Figma MCP server in our article or watch our tutorial . For the full list of supported clients, see the Figma MCP catalog . Coming next: Build new workflows in Figma Weave without leaving your agent."
+        },
+        {
+          "date": "2026-08-05T00:00:00.000Z",
+          "title": "AI credit user limits and credit requests",
+          "description": "Admins now have more control over how AI credits are used in their teams and organizations. Admins can set a \"Custom credit limit\" for individual users to control how many AI credits any one person can use. When users hit the limit, they can send a request to their admin to raise their limit."
+        },
+        {
+          "date": "2026-08-03T00:00:00.000Z",
+          "title": "Get organized with nested folders",
+          "description": "Organize files the way your team actually works with nested folders. Folders replace Projects and can be nested and colorized to add structure that can flex as your work grows. Projects are now folders. All files in Teams now live in folders. All previous references to Projects in the UI have been renamed to Folders. Folder nesting and colors. Nest folders up to 10 layers deep and assign folders colors to create hierarchy. Simpler sharing. Nested folders inherit access from the folder above it, or you can limit access to specific people. Folders are rolling out over the coming weeks to all users on all plans. Learn more in the help center . From treating code as a proposal to turning handoffs into conversations, read the story of how nested folders got built on the Figma blog ."
+        },
+        {
+          "date": "2026-07-30T00:00:00.000Z",
+          "title": "New - The editing panel in Figma Make",
+          "description": "- Shape it yourself with granular control over spacing, type, and layout. Your edits stack in the chat panel, so you can review each one before you apply it. - Point to what you mean with annotations—mark a spot and describe intent that's easier to say than to click, like \"make this section feel calmer,\" and the agent makes the change right there. - See it across screen sizes by switching device frames as you edit, so your design holds up everywhere. - Reach the panel faster from the updated toolbar— Edit and Annotate to the agent are right where you start. Read more about how the new properties panel and annotations bring a more direct way to build in Figma Make. Learn more in the help center."
+        }
+      ],
+      "product_page_url": "https://www.figma.com/release-notes/?page=9",
+      "input": {
+        "url": "https://www.figma.com/release-notes/"
+      }
+    },
+    {
+      "release_notes": [
+        {
+          "date": "2026-08-21T00:00:00.000Z",
+          "title": "Responsive spacing across design and CSS",
+          "description": "Auto layout's auto spacing now has two new options, “Around” and “Evenly”, alongside the existing default auto spacing behavior now called “Between”. These match spacing patterns CSS already supports including: → Between: even gaps between items, nothing at the edges. Same existing default functionality, renamed to match CSS terminology. → Around: even gaps between items, with half that gap at each edge. → Evenly: every gap is identical, including the edges."
+        },
+        {
+          "date": "2026-08-17T00:00:00.000Z",
+          "title": "Recommend resources you want users to discover and use",
+          "description": "Admins can now choose which resources (skills, templates, libraries, and Make kits) are recommended to your organization or workspace, so your users work with the right tools from the start. Recommended resources display a checkmark and a tooltip noting \"Recommended by [organization or workspace admin],\" helping users identify the right resources without guessing."
+        },
+        {
+          "date": "2026-08-14T00:00:00.000Z",
+          "title": "Get responsive text across screens with text wrap",
+          "description": "Text wrap makes your text responsive with two new options: Balance and Pretty. Set either on a text layer, a text style, or an individual paragraph in text settings. → Balance : distributes text evenly across lines. → Pretty: avoids a single word stranded alone on the last line."
+        },
+        {
+          "date": "2026-08-13T00:00:00.000Z",
+          "title": "Try skills from the Community and make your own with the Figma agent",
+          "description": "We've added more ways to discover, create, and share skills for the Figma agent. What's new: Agent skills in the Figma Community : Browse through 50+ skills for design workflows—from research and design systems to handoff—in the AI skills library. Add skills to your agent to try them for yourself, or copy and paste markdown files to your agent of choice. Create skills with the agent : Ask the Figma agent to create a skill based on context in a file to package up repeatable workflows. The newly created skill can be invoked with a / in the Figma agent. Publish skills to the Figma Community : Add your skill to the AI skills library on the Figma Community for anyone to try or remix it for their workflows. Read more about authoring your own skills and discover some of our favorite ones published on the Figma Community ."
+        },
+        {
+          "date": "2026-08-11T00:00:00.000Z",
+          "title": "Figma MCP: Run Weave tools, right from your favorite agent.",
+          "description": "Starting today, you can run your Figma Weave tools from clients like ChatGPT, Claude, or Cursor using the Figma MCP server. Describe what you need and the agent finds the tool, runs it, and returns the result in your conversation. This helps you: Stay in the flow by running Weave tools without switching apps. Keep your context, including prompts, images, and brand guidelines. Chat with your agent as results return directly to your conversation. For example, if you’ve built a Brand mockup tool that turns product images into a mockup, just ask your agent: “Run my Brand mockup tool in Figma Weave with these images.” Your agent can find the tool, run it, track its progress, and return the result. You can learn more about Weave tools via Figma MCP server in our article or watch our tutorial . For the full list of supported clients, see the Figma MCP catalog . Coming next: Build new workflows in Figma Weave without leaving your agent."
+        },
+        {
+          "date": "2026-08-05T00:00:00.000Z",
+          "title": "AI credit user limits and credit requests",
+          "description": "Admins now have more control over how AI credits are used in their teams and organizations. Admins can set a \"Custom credit limit\" for individual users to control how many AI credits any one person can use. When users hit the limit, they can send a request to their admin to raise their limit."
+        },
+        {
+          "date": "2026-08-03T00:00:00.000Z",
+          "title": "Get organized with nested folders",
+          "description": "Organize files the way your team actually works with nested folders. Folders replace Projects and can be nested and colorized to add structure that can flex as your work grows. Projects are now folders. All files in Teams now live in folders. All previous references to Projects in the UI have been renamed to Folders. Folder nesting and colors. Nest folders up to 10 layers deep and assign folders colors to create hierarchy. Simpler sharing. Nested folders inherit access from the folder above it, or you can limit access to specific people. Folders are rolling out over the coming weeks to all users on all plans. Learn more in the help center . From treating code as a proposal to turning handoffs into conversations, read the story of how nested folders got built on the Figma blog ."
+        },
+        {
+          "date": "2026-07-30T00:00:00.000Z",
+          "title": "New - The editing panel in Figma Make",
+          "description": "- Shape it yourself with granular control over spacing, type, and layout. Your edits stack in the chat panel, so you can review each one before you apply it. - Point to what you mean with annotations—mark a spot and describe intent that's easier to say than to click, like \"make this section feel calmer,\" and the agent makes the change right there. - See it across screen sizes by switching device frames as you edit, so your design holds up everywhere. - Reach the panel faster from the updated toolbar— Edit and Annotate to the agent are right where you start. Read more about how the new properties panel and annotations bring a more direct way to build in Figma Make. Learn more in the help center."
+        }
+      ],
+      "product_page_url": "https://www.figma.com/release-notes/?page=7",
+      "input": {
+        "url": "https://www.figma.com/release-notes/"
+      }
+    },
+    {
+      "release_notes": [
+        {
+          "date": "2026-08-21T00:00:00.000Z",
+          "title": "Responsive spacing across design and CSS",
+          "description": "Auto layout's auto spacing now has two new options, “Around” and “Evenly”, alongside the existing default auto spacing behavior now called “Between”. These match spacing patterns CSS already supports including: → Between: even gaps between items, nothing at the edges. Same existing default functionality, renamed to match CSS terminology. → Around: even gaps between items, with half that gap at each edge. → Evenly: every gap is identical, including the edges."
+        },
+        {
+          "date": "2026-08-17T00:00:00.000Z",
+          "title": "Recommend resources you want users to discover and use",
+          "description": "Admins can now choose which resources (skills, templates, libraries, and Make kits) are recommended to your organization or workspace, so your users work with the right tools from the start. Recommended resources display a checkmark and a tooltip noting \"Recommended by [organization or workspace admin],\" helping users identify the right resources without guessing."
+        },
+        {
+          "date": "2026-08-14T00:00:00.000Z",
+          "title": "Get responsive text across screens with text wrap",
+          "description": "Text wrap makes your text responsive with two new options: Balance and Pretty. Set either on a text layer, a text style, or an individual paragraph in text settings. → Balance : distributes text evenly across lines. → Pretty: avoids a single word stranded alone on the last line."
+        },
+        {
+          "date": "2026-08-13T00:00:00.000Z",
+          "title": "Try skills from the Community and make your own with the Figma agent",
+          "description": "We've added more ways to discover, create, and share skills for the Figma agent. What's new: Agent skills in the Figma Community : Browse through 50+ skills for design workflows—from research and design systems to handoff—in the AI skills library. Add skills to your agent to try them for yourself, or copy and paste markdown files to your agent of choice. Create skills with the agent : Ask the Figma agent to create a skill based on context in a file to package up repeatable workflows. The newly created skill can be invoked with a / in the Figma agent. Publish skills to the Figma Community : Add your skill to the AI skills library on the Figma Community for anyone to try or remix it for their workflows. Read more about authoring your own skills and discover some of our favorite ones published on the Figma Community ."
+        },
+        {
+          "date": "2026-08-11T00:00:00.000Z",
+          "title": "Figma MCP: Run Weave tools, right from your favorite agent.",
+          "description": "Starting today, you can run your Figma Weave tools from clients like ChatGPT, Claude, or Cursor using the Figma MCP server. Describe what you need and the agent finds the tool, runs it, and returns the result in your conversation. This helps you: Stay in the flow by running Weave tools without switching apps. Keep your context, including prompts, images, and brand guidelines. Chat with your agent as results return directly to your conversation. For example, if you’ve built a Brand mockup tool that turns product images into a mockup, just ask your agent: “Run my Brand mockup tool in Figma Weave with these images.” Your agent can find the tool, run it, track its progress, and return the result. You can learn more about Weave tools via Figma MCP server in our article or watch our tutorial . For the full list of supported clients, see the Figma MCP catalog . Coming next: Build new workflows in Figma Weave without leaving your agent."
+        },
+        {
+          "date": "2026-08-05T00:00:00.000Z",
+          "title": "AI credit user limits and credit requests",
+          "description": "Admins now have more control over how AI credits are used in their teams and organizations. Admins can set a \"Custom credit limit\" for individual users to control how many AI credits any one person can use. When users hit the limit, they can send a request to their admin to raise their limit."
+        },
+        {
+          "date": "2026-08-03T00:00:00.000Z",
+          "title": "Get organized with nested folders",
+          "description": "Organize files the way your team actually works with nested folders. Folders replace Projects and can be nested and colorized to add structure that can flex as your work grows. Projects are now folders. All files in Teams now live in folders. All previous references to Projects in the UI have been renamed to Folders. Folder nesting and colors. Nest folders up to 10 layers deep and assign folders colors to create hierarchy. Simpler sharing. Nested folders inherit access from the folder above it, or you can limit access to specific people. Folders are rolling out over the coming weeks to all users on all plans. Learn more in the help center . From treating code as a proposal to turning handoffs into conversations, read the story of how nested folders got built on the Figma blog ."
+        },
+        {
+          "date": "2026-07-30T00:00:00.000Z",
+          "title": "New - The editing panel in Figma Make",
+          "description": "- Shape it yourself with granular control over spacing, type, and layout. Your edits stack in the chat panel, so you can review each one before you apply it. - Point to what you mean with annotations—mark a spot and describe intent that's easier to say than to click, like \"make this section feel calmer,\" and the agent makes the change right there. - See it across screen sizes by switching device frames as you edit, so your design holds up everywhere. - Reach the panel faster from the updated toolbar— Edit and Annotate to the agent are right where you start. Read more about how the new properties panel and annotations bring a more direct way to build in Figma Make. Learn more in the help center."
+        }
+      ],
+      "product_page_url": "https://www.figma.com/release-notes/?page=5",
+      "input": {
+        "url": "https://www.figma.com/release-notes/"
+      }
+    },
+    {
+      "release_notes": [
+        {
+          "date": "2026-08-21T00:00:00.000Z",
+          "title": "Responsive spacing across design and CSS",
+          "description": "Auto layout's auto spacing now has two new options, “Around” and “Evenly”, alongside the existing default auto spacing behavior now called “Between”. These match spacing patterns CSS already supports including: → Between: even gaps between items, nothing at the edges. Same existing default functionality, renamed to match CSS terminology. → Around: even gaps between items, with half that gap at each edge. → Evenly: every gap is identical, including the edges."
+        },
+        {
+          "date": "2026-08-17T00:00:00.000Z",
+          "title": "Recommend resources you want users to discover and use",
+          "description": "Admins can now choose which resources (skills, templates, libraries, and Make kits) are recommended to your organization or workspace, so your users work with the right tools from the start. Recommended resources display a checkmark and a tooltip noting \"Recommended by [organization or workspace admin],\" helping users identify the right resources without guessing."
+        },
+        {
+          "date": "2026-08-14T00:00:00.000Z",
+          "title": "Get responsive text across screens with text wrap",
+          "description": "Text wrap makes your text responsive with two new options: Balance and Pretty. Set either on a text layer, a text style, or an individual paragraph in text settings. → Balance : distributes text evenly across lines. → Pretty: avoids a single word stranded alone on the last line."
+        },
+        {
+          "date": "2026-08-13T00:00:00.000Z",
+          "title": "Try skills from the Community and make your own with the Figma agent",
+          "description": "We've added more ways to discover, create, and share skills for the Figma agent. What's new: Agent skills in the Figma Community : Browse through 50+ skills for design workflows—from research and design systems to handoff—in the AI skills library. Add skills to your agent to try them for yourself, or copy and paste markdown files to your agent of choice. Create skills with the agent : Ask the Figma agent to create a skill based on context in a file to package up repeatable workflows. The newly created skill can be invoked with a / in the Figma agent. Publish skills to the Figma Community : Add your skill to the AI skills library on the Figma Community for anyone to try or remix it for their workflows. Read more about authoring your own skills and discover some of our favorite ones published on the Figma Community ."
+        },
+        {
+          "date": "2026-08-11T00:00:00.000Z",
+          "title": "Figma MCP: Run Weave tools, right from your favorite agent.",
+          "description": "Starting today, you can run your Figma Weave tools from clients like ChatGPT, Claude, or Cursor using the Figma MCP server. Describe what you need and the agent finds the tool, runs it, and returns the result in your conversation. This helps you: Stay in the flow by running Weave tools without switching apps. Keep your context, including prompts, images, and brand guidelines. Chat with your agent as results return directly to your conversation. For example, if you’ve built a Brand mockup tool that turns product images into a mockup, just ask your agent: “Run my Brand mockup tool in Figma Weave with these images.” Your agent can find the tool, run it, track its progress, and return the result. You can learn more about Weave tools via Figma MCP server in our article or watch our tutorial . For the full list of supported clients, see the Figma MCP catalog . Coming next: Build new workflows in Figma Weave without leaving your agent."
+        },
+        {
+          "date": "2026-08-05T00:00:00.000Z",
+          "title": "AI credit user limits and credit requests",
+          "description": "Admins now have more control over how AI credits are used in their teams and organizations. Admins can set a \"Custom credit limit\" for individual users to control how many AI credits any one person can use. When users hit the limit, they can send a request to their admin to raise their limit."
+        },
+        {
+          "date": "2026-08-03T00:00:00.000Z",
+          "title": "Get organized with nested folders",
+          "description": "Organize files the way your team actually works with nested folders. Folders replace Projects and can be nested and colorized to add structure that can flex as your work grows. Projects are now folders. All files in Teams now live in folders. All previous references to Projects in the UI have been renamed to Folders. Folder nesting and colors. Nest folders up to 10 layers deep and assign folders colors to create hierarchy. Simpler sharing. Nested folders inherit access from the folder above it, or you can limit access to specific people. Folders are rolling out over the coming weeks to all users on all plans. Learn more in the help center . From treating code as a proposal to turning handoffs into conversations, read the story of how nested folders got built on the Figma blog ."
+        },
+        {
+          "date": "2026-07-30T00:00:00.000Z",
+          "title": "New - The editing panel in Figma Make",
+          "description": "- Shape it yourself with granular control over spacing, type, and layout. Your edits stack in the chat panel, so you can review each one before you apply it. - Point to what you mean with annotations—mark a spot and describe intent that's easier to say than to click, like \"make this section feel calmer,\" and the agent makes the change right there. - See it across screen sizes by switching device frames as you edit, so your design holds up everywhere. - Reach the panel faster from the updated toolbar— Edit and Annotate to the agent are right where you start. Read more about how the new properties panel and annotations bring a more direct way to build in Figma Make. Learn more in the help center."
+        }
+      ],
+      "product_page_url": "https://www.figma.com/release-notes/?page=10",
+      "input": {
+        "url": "https://www.figma.com/release-notes/"
+      }
+    },
+    {
+      "release_notes": [
+        {
+          "date": "2026-08-21T00:00:00.000Z",
+          "title": "Responsive spacing across design and CSS",
+          "description": "Auto layout's auto spacing now has two new options, “Around” and “Evenly”, alongside the existing default auto spacing behavior now called “Between”. These match spacing patterns CSS already supports including: → Between: even gaps between items, nothing at the edges. Same existing default functionality, renamed to match CSS terminology. → Around: even gaps between items, with half that gap at each edge. → Evenly: every gap is identical, including the edges."
+        },
+        {
+          "date": "2026-08-17T00:00:00.000Z",
+          "title": "Recommend resources you want users to discover and use",
+          "description": "Admins can now choose which resources (skills, templates, libraries, and Make kits) are recommended to your organization or workspace, so your users work with the right tools from the start. Recommended resources display a checkmark and a tooltip noting \"Recommended by [organization or workspace admin],\" helping users identify the right resources without guessing."
+        },
+        {
+          "date": "2026-08-14T00:00:00.000Z",
+          "title": "Get responsive text across screens with text wrap",
+          "description": "Text wrap makes your text responsive with two new options: Balance and Pretty. Set either on a text layer, a text style, or an individual paragraph in text settings. → Balance : distributes text evenly across lines. → Pretty: avoids a single word stranded alone on the last line."
+        },
+        {
+          "date": "2026-08-13T00:00:00.000Z",
+          "title": "Try skills from the Community and make your own with the Figma agent",
+          "description": "We've added more ways to discover, create, and share skills for the Figma agent. What's new: Agent skills in the Figma Community : Browse through 50+ skills for design workflows—from research and design systems to handoff—in the AI skills library. Add skills to your agent to try them for yourself, or copy and paste markdown files to your agent of choice. Create skills with the agent : Ask the Figma agent to create a skill based on context in a file to package up repeatable workflows. The newly created skill can be invoked with a / in the Figma agent. Publish skills to the Figma Community : Add your skill to the AI skills library on the Figma Community for anyone to try or remix it for their workflows. Read more about authoring your own skills and discover some of our favorite ones published on the Figma Community ."
+        },
+        {
+          "date": "2026-08-11T00:00:00.000Z",
+          "title": "Figma MCP: Run Weave tools, right from your favorite agent.",
+          "description": "Starting today, you can run your Figma Weave tools from clients like ChatGPT, Claude, or Cursor using the Figma MCP server. Describe what you need and the agent finds the tool, runs it, and returns the result in your conversation. This helps you: Stay in the flow by running Weave tools without switching apps. Keep your context, including prompts, images, and brand guidelines. Chat with your agent as results return directly to your conversation. For example, if you’ve built a Brand mockup tool that turns product images into a mockup, just ask your agent: “Run my Brand mockup tool in Figma Weave with these images.” Your agent can find the tool, run it, track its progress, and return the result. You can learn more about Weave tools via Figma MCP server in our article or watch our tutorial . For the full list of supported clients, see the Figma MCP catalog . Coming next: Build new workflows in Figma Weave without leaving your agent."
+        },
+        {
+          "date": "2026-08-05T00:00:00.000Z",
+          "title": "AI credit user limits and credit requests",
+          "description": "Admins now have more control over how AI credits are used in their teams and organizations. Admins can set a \"Custom credit limit\" for individual users to control how many AI credits any one person can use. When users hit the limit, they can send a request to their admin to raise their limit."
+        },
+        {
+          "date": "2026-08-03T00:00:00.000Z",
+          "title": "Get organized with nested folders",
+          "description": "Organize files the way your team actually works with nested folders. Folders replace Projects and can be nested and colorized to add structure that can flex as your work grows. Projects are now folders. All files in Teams now live in folders. All previous references to Projects in the UI have been renamed to Folders. Folder nesting and colors. Nest folders up to 10 layers deep and assign folders colors to create hierarchy. Simpler sharing. Nested folders inherit access from the folder above it, or you can limit access to specific people. Folders are rolling out over the coming weeks to all users on all plans. Learn more in the help center . From treating code as a proposal to turning handoffs into conversations, read the story of how nested folders got built on the Figma blog ."
+        },
+        {
+          "date": "2026-07-30T00:00:00.000Z",
+          "title": "New - The editing panel in Figma Make",
+          "description": "- Shape it yourself with granular control over spacing, type, and layout. Your edits stack in the chat panel, so you can review each one before you apply it. - Point to what you mean with annotations—mark a spot and describe intent that's easier to say than to click, like \"make this section feel calmer,\" and the agent makes the change right there. - See it across screen sizes by switching device frames as you edit, so your design holds up everywhere. - Reach the panel faster from the updated toolbar— Edit and Annotate to the agent are right where you start. Read more about how the new properties panel and annotations bring a more direct way to build in Figma Make. Learn more in the help center."
+        }
+      ],
+      "product_page_url": "https://www.figma.com/release-notes/?page=4",
+      "input": {
+        "url": "https://www.figma.com/release-notes/"
+      }
+    }
+  ]
+}

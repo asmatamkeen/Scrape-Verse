@@ -1,0 +1,1309 @@
+{
+  "company": "linear",
+  "collector_id": "c_mt0j11at1nvvxddo9i",
+  "url": "https://linear.app/changelog",
+  "scraped_at": "2026-08-21T20:24:28.719Z",
+  "raw_count": 100,
+  "raw": [
+    {
+      "changelog_entries": [
+        {
+          "date": "June 18, 2026",
+          "title": "Agent assisted project updates",
+          "description": "Project and initiative updates keep teams aligned, but writing them means pulling out recent changes from issues, documents, and discussions. Instead of finding that context manually, click Write with Agent to let Linear do it for you. The agent reviews changes made since the last update, checks messages in the linked Slack channel, and writes an update draft for you to refine. Add your own perspective by prompting for further changes or editing directly, then publish the update. Desktop navigation history and pinned tabs ⁠ We’ve rebuilt our desktop tabs to make navigation feel fluid and predictable. Each desktop tab now has its own history stack, so moving backwards won’t navigate you to another tab Pinned tabs are now a reliable home for important work. They stay anchored in the tab bar, persist after quitting and reopening the app, and aren’t replaced by new content you open. These changes are live for current desktop users. Try Linear on desktop by downloading the app . Private sub-teams ⁠ Private sub-teams organize groups that work together under one umbrella, like independent business units, skunkworks efforts, or teams handling sensitive data like People Ops. When you create a sub-team under a private team, you can now choose between two access options: Restricted to parent team members — parent team members can see and choose to join the sub-team. This makes it easy to manage private team structures without coordinating invitations to each sub-team. Private to team members — the team is hidden, except to members directly invited to that sub-team Private sub-teams are available on Business and Enterprise plans. Learn more in our documentation . Build agents with Vercel Eve ⁠ Vercel Eve is an open-source framework for building custom agents. Build agents that can investigate incidents, monitor SLAs, or analyze customer feedback. You can deploy agents on Vercel with the guided setup, or host them wherever you run your Eve app. Once connected to Linear, teammates can delegate issues to your agent or mention it in comments. Learn more about Eve in Vercel’s documentation . Release pipeline changelogs ⁠ Releases let you plan and track your software releases. Now, you can also keep your team aligned on what’s shipping with changelogs for each release pipeline. These changelogs bring a pipeline’s release notes together in one place, so progress is easy to review and share. Choose to auto-generate release notes in pipeline settings so your changelog is always up to date. Learn more in our documentation . OAuth application manifests ⁠ OAuth application manifests let platforms provide a one-click OAuth app setup experience for users creating integrations. Use URL parameters to send users directly to a pre-filled Create OAuth App form in Linear. An equivalent JSON manifest format lets you store configurations in files, validate them locally, or generate them programmatically. Find the details in our developer docs . "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2026-06-18-agent-assisted-project-updates",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "June 11, 2026",
+          "title": "Coding sessions in Linear",
+          "description": "Earlier this year, we launched Linear Agent , giving teams a new way to plan and coordinate their issues and projects. Since then, we’ve added Code Intelligence to extend that understanding to the codebase, and MCP support to bring all of your context together. Today we’re closing the loop: Linear Agent can now write code using Claude Code and Codex. You can triage, plan, review, and ship—all in Linear. Start a coding session by assigning an issue to Linear, or ask it to make a change in a chat, comment, or Slack thread. Each session is grounded in your workspace context, pulling in issue details, history, customer requests, discussions, and related work. A coding agent your team will love ⁠ Coding sessions run in the cloud, so you can prototype ideas and make changes without setting up a local development environment. When the change is ready, Linear returns a new diff for review. Share preview links , bring teammates into the discussion, and address feedback with further iterations in the same thread. Automate the first pass ⁠ When a new issue is reported, Linear Agent can investigate and attempt a fix before it reaches an engineer, reducing the load on your team. It follows your team’s guidance, gathers evidence from tools like Sentry or Datadog through MCP, and inspects the codebase to trace the root cause before producing a fix. Linear uses this workflow internally to resolve roughly 30% of incoming bug reports, mostly on the first pass. You can set up your own agent automation in your team’s Triage settings. Availability and pricing ⁠ Coding sessions are available on Basic, Business, and Enterprise plans. They require a GitHub connection with code access and use AI credits to run. Workspace admins can enable coding sessions in Settings and manage access, usage, and credits from the usage dashboard. Learn more in the docs ."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2026-06-11-coding-sessions",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "July 23, 2026",
+          "title": "Text attribution and agent-assisted editing",
+          "description": "Documents and project descriptions are critical context for your teams and agents. You can now edit text with Linear Agent , and use Loops to keep docs and project descriptions up-to-date. Author name indicators let you check if text was written by a colleague or added by a loop. When editing, changes you make through Linear Agent highlight separately so they’re easy to review. If you need to revert to an earlier version, restore to any previous checkpoint from version history. Show author names or open version history from the ⌘ / Ctrl + K menu, or in document display options. Learn more in our documentation . Refreshed issue sidebar ⁠ The issue sidebar now closely integrates issue properties with the main content. We’ve pinned Diffs to the top of this panel so you can access the issue’s pull requests from anywhere on the page."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2026-07-23-agent-assisted-editing",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "July 2, 2026",
+          "title": "Initiative properties",
+          "description": "Initiatives define your company’s high-level goals and organize the projects that contribute to them. To help you manage initiatives as your roadmap grows, we’ve added a new set of focused initiative properties: Proposed and canceled statuses make it clear when an initiative is under consideration or has been intentionally set aside Priority communicates which initiatives are most important Labels group initiatives by product line, region, or other meaningful categories Use these properties to group and filter initiatives on any plan, or build custom initiative views on Enterprise plans. Learn more about initiative properties in the docs . Centrally manage access to Linear’s MCP server in Claude ⁠ Give employees secure access to Linear and other MCP servers in Claude, without requiring them to authenticate with each server individually. Enterprise-managed Authorization lets Okta administrators manage access and permissions centrally, and users automatically get access to the MCP servers they’re authorized to use when they sign in to Claude. Enterprise-Managed Authorization is available to Enterprise workspaces using Okta as an identity provider and Claude as an MCP client. Learn more in the docs or in the MCP specification . Share filtered views ⁠ You can now share any filtered view by copying its URL from your browser, or by pressing ⌘ / Ctrl Shift C on desktop. Share filtered views to discuss a subset of an existing view with someone else — like an issue view filtered by an assignee, or project or initiative view filtered by a label."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2026-07-02-initiative-properties",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "July 30, 2026",
+          "title": "Coding sessions on mobile",
+          "description": "Your coding session doesn’t have to stop when you leave your desk. Use the Linear mobile app to review code changes, comment on specific lines, and iterate with Linear Agent. Open any diff and switch to the Changes tab to inspect the code. When you spot something to change, tap the relevant line to add it to your message to steer the coding session in the direction you want. We’ve also added section under My Issues → Assigned for your delegated issues. It shows the status of each coding session, and gives you a quick way back into active work. Download the Linear mobile app for iOS and Android . Guided Reviews are now generally available ⁠ Guided Reviews break diffs into focused sections with explainers on what changed and why. As part of general availability, they are now generated for larger pull requests, with a bigger context window and better latency. Guided Reviews are available on Business and Enterprise plans at no additional cost. Support for GitHub teams in reviews ⁠ You can now assign reviews to GitHub teams. Review requests assigned to your GitHub teams appear in a dedicated section of the Reviews inbox. Learn more in the docs . Signed commits for coding sessions ⁠ Coding sessions now support signed commits. Add your SSH or GPG key in Settings to enable signing. Workspace admins can also require users to upload a signing key before using coding sessions. GitHub Copilot for Linear ⁠ GitHub Copilot users can assign issues directly to Copilot’s cloud agent from Linear. Copilot uses the issue context to work in its own development environment, open draft pull requests, and update the issue as it makes progress. Choose model and agent settings, set the base and working branches, then steer ongoing work through comments in Linear. To get started, install GitHub Copilot for Linear , or read the GitHub announcement for more details."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2026-07-30-coding-sessions-on-mobile",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "August 20, 2026",
+          "title": "Coding sessions: environments, browser use, and updated pricing",
+          "description": "Linear Agent can now set up, run, and test your code before returning its work. That means fewer handoffs and changes that are further along when they come back to you. We’re also introducing lower, more transparent pricing, making AI credit usage easier to understand and control. Configurable environments ⁠ Coding sessions now automatically adapt to each codebase’s configuration, with broader out-of-the-box support for Python, Ruby, Go, and more. During a session, Linear detects and installs the toolchains and dependencies it needs to complete the task. Teams can go further by pinning runtime versions, adding setup scripts, and defining environment variables. To get started, create an environment in settings . Visit the docs for more details. Browser testing ⁠ Once the application is running, Linear Agent tests its work where users experience it: in the browser. The agent opens the app, navigates through a flow, and verifies its implementation. It also captures before-and-after screenshots, making visual changes easier to review alongside the code. Browser testing can catch broken interactions and visual regressions that code review alone might miss. If the agent finds a problem, it can make a fix, rerun the test, and return the work with that validation complete. Transparent pricing ⁠ As coding sessions take on more work, costs need to be easy to understand and easy to control. Starting today, coding sessions use a lower-cost pricing model with two components: Model usage: Tokens are charged at the provider’s published rates, with no markup Sandbox runtime: Charged at $0.25 per 20-minute block Together, model usage and runtime determine the AI credit cost of a session. The usage dashboard shows the breakdown, along with token usage and cost by model. Admins can also set workspace-wide and per-user spend limits that reset daily, weekly, or monthly. When a limit is reached, additional AI credit usage is paused until the limit resets or an admin increases it. Learn more about AI credits in the docs ."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2026-08-20-coding-environments",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "May 28, 2026",
+          "title": "Linear Diffs",
+          "description": "Agents generate large volumes of code, but individuals are still accountable for the changes that merge. This leads to a lot of review work, and the capability and performance of traditional review tools hasn’t kept up. Today, we’re releasing Linear Diffs to make reviewing code a fast and fluid experience native to Linear. You can now review diffs from any issue with a PR, iterate on further changes with agents, and ship code from Linear. All reviews in Linear sync back to GitHub, so the current state of review work is always clear. Guided reviews (beta) ⁠ Guided reviews help you efficiently review large PRs. When you view a diff in this format, you’ll see the core of change first, so you don’t have to dig for an entrypoint. Each section of diffs has an explanation — starting with what the change is, then moving into its consequences. Guided reviews separate out glue code and secondary changes so you can stay focused on what matters. This style of review makes it much easier to move through large changes in a single sitting. Guided reviews are free during beta and available for Linear customers on Business and Enterprise plans. Review Inbox ⁠ Staying on top of reviews is easier when review notifications live alongside the rest of your work. Linear notifies your Inbox for work like review requests, your approved PRs, and comment mentions. You can set up additional real-time desktop, Slack, email, or mobile notifications . We’ve also added a dedicated Reviews tab in your sidebar so you can see all your review work at once. The default focus ordering sorts reviews by what’s closest to shipping, so the work that needs your attention most rises to the top. Reviewing code ⁠ When a review calls for changes, keep iterating from the diff surface with a background coding agent. Agent changes update the diff in real-time, so you don’t need to check out the branch locally for every small tweak. Diffs is responsive when reviewing even very large PRs. You can view unified or split diffs, enable line wrapping and structural highlighting, and choose custom code themes. Linear Diffs is available now on all plans. Guided reviews are free during beta and available for Linear customers on Business and Enterprise plans. Workspace admins can enable Diffs by upgrading Linear’s GitHub integration for code access. Then, individual users can choose to review diffs in Linear . To learn more about why we built Diffs, read Code review should be fast . For more on Diffs functionality, check our documentation .  "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2026-05-27-linear-diffs",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "July 20, 2026",
+          "title": "Introducing Loops",
+          "description": "Loops are a new way for Linear Agent to take on recurring work for your team. Describe the job in plain language and then choose whether it should run on a schedule or in response to an event. From there, Loops use context from your workspace and connected tools to decide on the next best action. For example: Review incoming issues, research root causes, and dispatch to coding agents Create and coordinate follow-up work based on unstructured notes, like meeting transcripts or incident reports Keep launch plans and project specifications up-to-date See more ways to use Loops in the docs Loops run at the team and workspace level, with shared visibility and control. Anyone with access can review their instructions, see how they are configured, and inspect what happened during each run. Loops are available today on Business and Enterprise plans and use AI credits. To help you get started and understand usage, we’re giving your workspace $20 per seat in promotional credits. These credits are applied automatically to runs, and expire on August 20, 2026. Read the blog post to learn more."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2026-07-20-introducing-loops",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "June 4, 2026",
+          "title": "Team documents",
+          "description": "Important team context doesn’t always belong in a specific issue, project, or initiative. Teams also need a dedicated place for the notes, docs, and shared references that support their work over time. Now, every team has a page to keep its context organized and easy to access. Teams can create documents directly from their home page, add existing documents from projects and issues, and group resources into sections. Open a team’s page by clicking on its name in your sidebar, or search by pressing o , then t . Learn more in our documentation . Shared skills for Linear Agent ⁠ Skills let you save reusable instructions for Linear Agent. We now support sharing skills with your team so great personal workflows can become shared team process. Sharing a skill helps your team standardize recurring workflows like writing specs, running weekly planning, or drafting updates. Use skills in any agent conversation by clicking on Skills or using a slash command. You can share an existing skill from settings , or by asking Linear Agent. Learn more in our documentation . Issue description comments ⁠ You can now comment directly on text or images in issue descriptions. Select any part of a description to leave a comment anchored to that exact spot. Use description comments to share feedback on a specific part of the description, rather than commenting on the issue as a whole. "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2026-06-04-team-documents",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "August 13, 2026",
+          "title": "Team initiatives",
+          "description": "Initiatives are Linear’s way to manage product strategy and high-level planning across projects. Strategy may start at the company level, but teams carry it forward. You can now assign a team to lead an initiative, making it clear who is responsible for driving the work and how it contributes to the broader direction. For work that requires tighter access, initiatives led by private teams are only visible to team members. This creates a secure place for confidential planning, regulated projects, audits, and other restricted work. Learn more about initiatives in the docs . Enterprise-managed authorization for MCP ⁠ Linear’s MCP now supports managing employee access through your existing Okta-managed identity. When employees connect from a supported Anthropic agent, Linear verifies their identity through Okta and applies their existing Linear permissions. Admins can manage access centrally, without requiring employees to sign in or authorize Linear individually. Available to Enterprise workspaces with Okta SAML configured. Learn more in the docs ."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2026-08-13-team-initiatives",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "April 9, 2026",
+          "title": "Multi-level sub-teams",
+          "description": "Structure your teams in Linear to match how your organization works. Teams can nest up to five levels deep, making it possible to represent divisions, departments, groups, squads, and more. Sub-teams inherit workflows and settings from their parents at every level, so you can maintain consistency while giving each unit flexibility in how they work. Multi-level sub-teams are available on the Enterprise plan. Learn more in our docs . Project and initiative comments ⁠ Projects and initiatives now support comments in their activity feed, giving teams a place for high-level discussion alongside updates. Conversations stay attached to the work itself, making it easier for both people and agents to follow and reference. Use comments to: provide lightweight feedback that doesn’t belong in an inline comment or formal update discuss open questions and resolve threads once decisions are made capture meeting takeaways and mention @Linear to update docs, revise descriptions, and create issues"
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2026-04-09-multi-level-sub-teams",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "September 19, 2024",
+          "title": "Introducing Linear Mobile",
+          "description": "Introducing Linear Mobile ⁠ Linear Mobile has arrived. Bring the speed and power of Linear to your pocket with our fast, compact, and fully native iOS and Android applications. Use the app to stay informed about important updates, file issues on the go, and unblock your team whenever necessary. Linear Mobile is purpose-designed for “away from keyboard” workflows, so you can move product work forward, no matter where you are. Read more and download it today for iOS and Android ."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2024-09-19-introducing-linear-mobile",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "April 2, 2026",
+          "title": "Web forms for Linear Asks",
+          "description": "Linear Asks allows you to capture internal requests and bring them into Linear so the appropriate team can work on them. Previously, we’ve enabled intake through Slack and email. Now we’ve added custom web forms as well. Teams can create a dedicated Asks page with forms for the types of requests they handle, like feature requests, bug reports, data pulls, or HR and IT tasks. Forms are powered by issue templates, so teams control exactly what information gets collected. Every submission becomes an issue in the team’s triage inbox, where it can be fielded by a team member or routed with Triage Intelligence . Anyone in your company can create an ask, even if they don’t have a Linear account. After submitting an ask, submitters can follow up through a synced email thread on the issue. Web forms for Linear Asks are available on the Enterprise plan. Learn more in our documentation . "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2026-04-02-web-forms-for-linear-asks",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "August 23, 2024",
+          "title": "Slack channel notifications for custom views",
+          "description": "Slack channel notifications for custom views ⁠ You can now receive Slack notifications for any custom issue view in Linear. Use custom views to select any subset of your issues that you’re interested in, and then set up Slack notifications to keep your team up to date when issues are added to the view, marked closed, or canceled. Examples include: High priority bugs Issues blocking other work Issues moved from one team to another Learn more in the docs and configure notifications from the bell icon in the top right of any custom view. HIPAA compliance ⁠ In addition to SOC2, Linear is now compliant with HIPAA. Request a BAA (Enterprise plans only). New and noteworthy ⁠ Convert milestones to projects ⁠ You can now convert milestones into projects. This will bring over the milestone description and inherit the properties of the parent project, including initiatives and project priority. Auto-detection for links ⁠ We’ve simplified the process of linking to external resources. Just attach a URL and we will auto-detect if it matches an existing integration like Slack or Github. Arm build for Windows ⁠ We now offer an Arm build of Linear for Windows. Make sure you’re running the correct architecture for the best performance – the new build is available on our download page ."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2024-08-23-slack-channel-notifications-for-custom-views",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "June 25, 2024",
+          "title": "Introducing Initiatives",
+          "description": "Introducing Initiatives ⁠ Today, we are launching a new feature called Initiatives. With Initiatives, you can align projects with larger, strategic product efforts and monitor their progress at scale. Initiatives provide a canonical entry point for your company’s most important streams of work. Initiatives are an evolution of what we set out to achieve with Roadmaps and will directly replace them. All of your roadmap data, views, and favorites will be replaced 1:1, so that none of your workflows will be affected. One place for your most important product work ⁠ When you navigate to Initiatives, you’ll find a list of all active initiatives in your workspace. Use initiatives to plan and manage strategic streams of work that span multiple projects and longer timelines, such as major launches, product goals, or company-wide objectives. From the Active view, you’ll access key details for each initiative, including status, target date, associated teams, and owners. Additionally, you’ll see a health column with indicators that summarize project health, highlighting any efforts that may need attention. Health indicators show the status of projects: on track (green), at risk (yellow), and off track (red). A gray indicator appears in the health column when a project within the Initiative lacks an update. Select a health indicator to view and discuss related project updates. Plan strategically ⁠ During your planning process, utilize the Planned section to capture ideas and develop strategic plans. When you’re ready to advance an initiative, update its status from Planned to Active. Each initiative has a dedicated overview page where you can link to resources, create related documents, and provide a detailed summary including notes, research, and GTM ideas. At the bottom of the overview page, you can add and view projects associated with the initiative. Navigate to the Projects tab to display the projects in your initiative on a timeline, board, or list view. You can also create custom project views and pin them to the top of the Initiative page. Plan and build in a single, purpose-built system ⁠ With the addition of Initiatives, you can now plan and track your entire product development process in a single system, where all details of your work remain current and consistent. Trace the impact of a single issue up to company-level initiatives and understand the realtime progress of your plans."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2024-06-25-introducing-initiatives",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "June 20, 2024",
+          "title": "A new home for your projects",
+          "description": "A new home for your projects ⁠ We added a new Projects page that acts as a single home and entry point for all of your projects. It is easy to access from the sidebar and by default shows you a view of all of the projects in your workspace. If you have a specific slice or view of your projects that everyone should be looking at, you can create and save that view right from this page. It will be pinned to the top of the Projects page, making it easier to share important views with others and keep everyone aligned. You can now create and attach views to team Projects pages, too. Here are some examples of views you may want to attach to Projects pages: Product pipeline : Show all projects by status on a board view In progress : List out active projects for a single team or across multiple teams Launch calendar : Highlight major marketing releases on a timeline Asks for Enterprise ⁠ We’ve made improvements to Linear Asks to better support different customer use cases. On the Enterprise plan, we support granular channel-specific controls. Enterprise users can now also connect multiple Slack workspaces to the same Linear workspace for both the Asks and Slack integrations. This lets you use Asks to manage requests in your internal Slack workspace while also using Asks to triage customer requests from a public or community Slack workspace. On the Business plan, we added support for a streamlined offering that lets you enable Asks for all public channels. Anyone can create an Ask by selecting a template or reacting to a message with the ticket emoji 🎫. ⌘F for desktop app ⁠ You can now press Cmd/Ctrl F to search for text within issues, documents, and projects."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2024-06-17-a-new-home-for-your-projects",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "April 23, 2026",
+          "title": "Linear Agent MCP support",
+          "description": "Linear Agent can now connect to your tools via MCP, giving it access to data and actions beyond your Linear workspace. Bring external context into your workflows to investigate issues, plan projects, write specs, and draft updates grounded in your full context. For example: Pull meeting takeaways from Granola into a project update and create follow-up issues Use enterprise context from Glean to draft a more complete project spec Turn interview notes from Notion into customer requests Use PostHog data to validate a product hypothesis Admins can control access with allowlists and workspace-level MCP permissions. Connect servers in your agent personalization settings or within triage automations . See the docs for supported servers and setup instructions. Improvements to Linear Agent ⁠ We’re continuously improving Linear Agent and adding new capabilities and features. Select text anywhere in Linear and press ⌘ J to send it directly to the agent as context Agent chat now opens in a maximized overlay, so it feels like a natural extension of the toolbar chat instead of a separate page More control over sharing issues ⁠ We recently introduced issue-level sharing , which lets teams share individual issues from private teams with guests and members who don’t have team-level access. This update gives team owners more control over how that access is managed. Team owners can now configure who can share issues with non-members in team settings. Sub-issues also no longer inherit the parent issue’s share state and can be shared independently. Issue-level sharing is available on Enterprise plans. Learn more in our docs . "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2026-04-23-linear-agent-mcp-support",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "September 6, 2024",
+          "title": "Auto-close parent and sub-issues",
+          "description": "Auto-close parent and sub-issues ⁠ Streamline your issue workflow with auto-close for parent and sub-issues. This new automation can be enabled in two ways: Parent auto-close When all sub-issues [2] are marked as done, the parent issue [1] will also be marked as complete automatically. Sub-issue auto-close When the parent issue [1] is marked as done, all remaining sub-issues [2] will also be marked as complete. These automations will work in tandem with your existing git workflow automations and can be enabled under Settings > Team > Workflow . Reverse sort ordering ⁠ You can now reverse the sort order of issues or projects in Linear. Open the Display options on any view to change the ordering direction. Reverse sort order is available for all views except those ordered manually or by status."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2024-09-06-auto-close-parent-and-sub-issues",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "March 12, 2026",
+          "title": "UI refresh",
+          "description": "Introducing a calmer, more consistent interface. We’ve visually refreshed Linear’s interface design to make it easier to scan information, navigate between workflows, and stay focused. A few highlights: Headers, navigation, and view controls are now consistent across projects, issues, reviews, and documents, making it simpler to orient yourself and move between workflows Icons across the app have been redrawn and resized Navigation sidebars are slightly dimmer, allowing the main content area to stand out Learn more about our design process on our blog . Additional launchers for AI coding tools ⁠ We recently gave you the ability to open issues directly in your AI coding tools with all of the context they need to take a first pass. We’ve now expanded the list of supported tools. In addition to popular options like Claude Code, Cursor, and Codex desktop, you can also now open issues in: Amp Codex CLI Devin Factory Lovable Netlify Agent Runners Warp Windsurf Enable your tools in preferences , and launch them from any issue using the dedicated shortcut or with ⌘ Opt . (Mac) or Ctrl Alt . (Windows/Linux). Mobile agent sessions ⁠ Work with your coding agents on the go. After delegating an issue to an agent, open its session in the Linear mobile app to see realtime reasoning or review past sessions. For agents that support it, you can also send additional messages in the session to help steer the work. Multiple parents for sub-initiatives ⁠ Sometimes a sub-initiative contributes to multiple high-level goals. This is common in goal setting frameworks like OKRs. Sub-initiatives can now belong to multiple parent initiatives in Linear, allowing you to express how work rolls up in different ways across your org. Available on Enterprise plans. Send comment on Enter preference ⁠ As part of our design refresh, we’ve made commenting across Linear more lightweight. You can now select between sending comments with just the Enter key or with ⌘ / Ctrl Enter in preferences . "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2026-03-12-ui-refresh",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "July 25, 2024",
+          "title": "Priority for projects",
+          "description": "Priority for projects ⁠ We’ve improved how prioritization works in Linear. You can now give projects a priority level, ensuring the most important projects are always in focus. Project priorities use the same scale as issues (Urgent, High, Medium, Low, or No priority). Micro-adjust priority ⁠ Sometimes you want to indicate that a specific piece of work is more important than another one, even if they share the same priority level. You can now do this by micro-adjusting the priority within a list of issues or projects. On any view ordered by priority, simply drag & drop an issue or project above other ones to indicate it is more important. The exact position will be saved globally across your workspace, so that anyone else looking at a view ordered by priority will see these issues or projects in the same relative positions. If the moved item is dragged above an issue or project with a different priority level, it will adopt the priority level of the item right below it. By default, items without an assigned priority level are now always sorted last. Learn more by visiting the docs or watch Sagan from our product team walk you through how to micro-adjust priority. GitHub Enterprise Server ⁠ We’ve expanded Linear’s pull request support to self-hosted GitHub Enterprise Server. You can now install the new integration to link Linear issues with a GitHub instance that’s hosted in a custom URL. The integration doesn’t require new firewall rules and is designed to fulfill the security requirements of our most demanding customers who decide to host GitHub themselves. GitHub Enterprise Server will support the majority of the functionality of our existing GitHub integration with the exception of issue syncing and commit linking. GitHub.com and Enterprise Cloud users should use our existing GitHub integration and the new one is only meant for Enterprise Server customers."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2024-07-25-priority-for-projects-and-micro-adjust",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "May 23, 2024",
+          "title": "European Union data hosting",
+          "description": "You can now choose to store your data in the European Union or the United States when creating a Linear workspace. This change also builds the foundation for us to support hosting data in other regions in the future. You can learn why we chose to make this change now and how we designed and built the technical architecture in this blog post . To store your data in the EU, select the option when creating a new workspace (we set the default storage location based on your system timezone). The data storage location cannot be changed for existing workspaces. Learn more in the docs ."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2024-05-23-european-union-data-hosting",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "May 21, 2026",
+          "title": "Project Slack channels",
+          "description": "Project teams often use a Slack channel to discuss and share feedback about their project as it takes shape. Now, Linear can spin up that Slack channel automatically every time a new project is created. All project members are automatically added to the project Slack channel, and project updates post to that channel by default. When working in a project’s Slack channel, you can use Linear Agent to answer questions or take actions in the project. Try sending messages to the channel like “ @Linear what’s our target date?” or “ @Linear file this bug and assign it to me.” Admins can enable channel creation from settings . Learn more about project Slack channels in our documentation . Linear Asks Agent ⁠ Linear Asks brings internal requests into Linear, where the appropriate team can work on them. Now, anyone in your Slack workspace can file a request in Linear by mentioning @Linear Asks . Linear checks the templates enabled for that channel, picks the best match, and creates an issue using the conversation as context. When a template uses required fields, Linear follows up to collect any missing details before creating the issue. Admins can configure Linear Asks agent in settings for any connected Slack workspace. Asks is available on Business and Enterprise plans. Learn more in our documentation . Issue duplicates ⁠ Duplicate issues now use a dedicated status type in Linear and move context to the original issue. When an issue is marked as a duplicate, its customer requests, synced Slack threads, and attachments are moved to the original issue. Whether a teammate, agent or Triage Intelligence marks an issue as a duplicate, the issue context moves to the right place. Because of theses changes, every issue with a duplicate status must now link to the original issue. On duplicate issues, that original issue is shown clearly in the sidebar. When the original issue is completed, every synced Slack thread is notified. Each linked customer ticket in Zendesk or Intercom also reopens, so you can keep your customers in the loop. Reorder groups in issue and project views ⁠ Issues and projects in views are often organized into groups like status, priority, or label. You can now reorder these groups in any list or board view to put the most important sections first. Click the reorder groups icon in display options, then drag groups into your preferred order. You can reset the view back to the default order at any time. GitHub Enterprise Cloud integration ⁠ Linear now supports GitHub Enterprise Cloud. Once connected, GitHub Enterprise Cloud users have access to all the benefits of our popular GitHub integration. Linked pull requests update issue statuses automatically, GitHub Issues sync can be enabled for select repos, and you can review PRs natively with Linear Diffs. This integration is available on Linear’s Enterprise plan. Read more in our documentation , and install the GitHub Enterprise Cloud integration to get started. "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2026-05-21-project-slack-channels",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "April 16, 2026",
+          "title": "Linear for Microsoft Teams",
+          "description": "Mention @Linear in any Microsoft Teams channel to turn your conversations into actionable work. You can ask Linear to make changes directly in Linear, or pull information from Linear into Teams. Try it by sending a message like: @Linear file a bug for this and assign it to me @Linear what’s the latest progress on our billing API project? @Linear create issues for each feature request mentioned in this video Keep everyone up to date on progress ⁠ Connect your Linear projects to Teams channels to keep everyone aligned. After connecting, project notifications like updates will automatically post to Teams. Install Linear for Microsoft Teams in settings , or learn more in our documentation . Custom coding tool integrations ⁠ Linear already supports one-click integrations to open issues in popular tools like Claude Code, Codex and Cursor. To better support custom workflows and new tools, we’ve added support for custom coding tool integrations. Custom coding tool integrations let you open issues in tools that aren’t supported out of the box. You can configure them in two ways: Launch a tool using a URL with query parameters Run a local command from the desktop app Add a new custom coding tool in preferences , or learn more in our documentation . Sync multiple Slack threads to an issue ⁠ When an issue is reported in Slack, either through Asks or the Linear Agent, a synced thread is added to that issue to enable follow-up communication. Now you can sync an issue to multiple Slack threads when there are multiple reports or requests for the same issue. When the issue is completed, every synced thread receives an update with the outcome. Connect a new Slack thread to an issue by mentioning @Linear or using the “Link to existing issue” option in the Slack integration."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2026-04-16-linear-for-microsoft-teams",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "March 24, 2026",
+          "title": "Introducing Linear Agent",
+          "description": " Try Linear Agent We’re excited to share the next major step in Linear’s evolution. For the vision behind Linear Agent, read the letter from our CEO, Karri . As execution accelerates, the bottleneck in product development shifts toward judgment: deciding exactly what to build and where your team’s time, attention, and tokens are best spent. Your workspace already contains much of the context needed to drive good product decisions, but getting to it means reading through threads, combing the backlog, reviewing customer requests, and piecing together what’s relevant. Linear Agent brings all of that context within reach. Built directly into Linear, and accessible everywhere, Linear Agent understands your roadmap, issues, and code. It can help you synthesize context, make recommendations, and take action. For example, when starting a new project, instead of manually researching past feature requests, you can ask Linear to find related issues, group them by relevance, and pull the right ones in. From there, ask it to extract common requirements across customer requests and scope out a starting point for your spec — all in a few minutes. Linear Agent is powered by frontier language models and fully grounded in the context of your workspace. Use it to supercharge your everyday workflows: In Slack, send: “@Linear Make issues based on the discussion here and assign them to me” When writing a project update, tell it: “I’m writing an update for this project. What’s changed recently, and what should I include?” When planning your next cycle: “Read this backlog and pull out repeated themes that we can prioritize” When you come back from time off and need to know what’s going on: “Is anything at risk or falling behind that I should be aware of?” Linear Agent works with you wherever you are. Open a chat from the bottom-right of the desktop app (shortcut Cmd/Ctrl + J ) or the mobile app, or mention @Linear in any comment or reply. It’s also available in Slack and Microsoft Teams . Skills and Automations ⁠ As you use Linear Agent, you’ll find workflows worth repeating. When a conversation gets you to a good result, you can ask Linear to save it as a reusable skill. This is especially useful for recurring workflows, like catching up on projects or drafting issues from meeting notes. Run a skill from the skills menu in any chat or with a slash command. Linear will also automatically use skills when it thinks they are applicable. You can also trigger agent workflows automatically when issues enter triage. Every new issue adds context to your workspace, and Linear can intelligently help you refine, synthesize, or act on it. Automations are available on Business and Enterprise plans. Code Intelligence (coming soon) ⁠ We’re also announcing Code Intelligence, a capability that extends Linear Agent’s understanding to your codebase. Once enabled, it supports code-aware tasks like diagnosing app functionality and designing technical specifications. Non-technical teammates can ask questions they’d normally have to track down an engineer to answer — how a feature works, who owns a system, what recently changed — and get a reliable response. Code Intelligence is coming soon to Business and Enterprise plans. Availability and pricing ⁠ Linear Agent is now available in public beta for all teams. Agent and Skills are included on all Linear plans. Automations and Code Intelligence are available on Business and Enterprise. During the beta period, all features are available at no additional cost as we refine and expand the product. At general availability, we expect chat functionality — in-app, in comments, Slack, and Microsoft Teams — to remain included in the base seat price. High-volume compute capabilities like Automations and Code Intelligence may move to usage-based pricing beyond a certain threshold. We’ll provide clear advance notice before any pricing changes take effect. Reach out if you have any questions. "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2026-03-24-introducing-linear-agent",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "October 10, 2024",
+          "title": "Document subscriptions",
+          "description": "Document subscriptions ⁠ Never miss an important change with document subscriptions. Get notified about revisions to documents, project descriptions, and initiative descriptions including: New comments and replies Content changes Document moves or deletions You’ll be auto-subscribed to: Documents you create Project descriptions when you’re a lead or member Initiative descriptions when you’re the owner For project documents, you can also subscribe team members. Manage subscriptions using the bell icon at the top of any document, project description, or initiative description. Pull request preview links ⁠ Preview links associated with your pull requests are now accessible directly from Linear issues. Preview links are automatically detected for popular platforms like Vercel and Netlify if you have connected Linear with your GitHub repository. We also support custom preview links: pull request descriptions and comments are parsed for any markdown links ending with “preview”. Multiple previews for a single PR are available in a dropdown menu, with icons and customizable names for easy identification (e.g. mobile and desktop previews). Learn more in our documentation ."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2024-10-10-document-subscriptions",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "February 26, 2026",
+          "title": "Deeplink to AI coding tools",
+          "description": "⁠ Starting an issue used to mean manually creating a feature branch. Now it means assembling the right context so your coding agent can take a first pass. We’ve made this much easier to do in Linear. You can now launch your preferred coding tool directly from a Linear issue, with a prefilled prompt that includes the issue ID and all relevant context: description, comments, updates, linked references, and images. No copying or reformatting required. Open in a coding tool by pressing Cmd Option . (Mac) or Ctrl Alt . (Windows/Linux) to launch your most recently used tool, W then O to choose from your enabled tools, or by clicking the button next to the issue identifier. Supported tools: Claude Code Codex Conductor Cursor GitHub Copilot OpenCode Replit v0 Zed Prompt templates can also be customized to add standing instructions for how your agent should approach issues. For example, you may always want your agent to give you a detailed plan before writing any code. Configure your personal coding tools, prompt template, and more in preferences . Linear in Notion’s Custom Agents ⁠ Create and update Linear issues and projects using Notion’s new Custom Agents . Flexibly and seamlessly connect your workflows across both tools. "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2026-02-26-deeplink-to-ai-coding-tools",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "May 30, 2024",
+          "title": "Passkeys: A fast and secure way to log in to Linear",
+          "description": "Passkeys: A fast and secure way to log in to Linear ⁠ Linear now supports Passkeys as a login method in addition to email and SSO options. Passkeys are a new standard enabling secure and fast login without having to rely on passwords. They are supported by all major browsers, mobile operating systems, and many password managers like 1Password. To set up Passkeys on your account, head to Security & Access settings. You’ll be able to register several devices if you wish. You can log in to Linear on your browser or mobile app using passkeys today and we’re looking to add support to our desktop application later this year. In addition to adding Passkey support, we also added email-based security notifications for new sessions, API keys, and other security options. These notifications will help you keep track of activity on your account and you’ll always see the active sessions listed in your security settings. IP restrictions ⁠ Linear Enterprise customers now have the option to enable an extra security layer for accessing Linear by restricting workspace access to their private network. When enabled, all direct user access to Linear, including web, desktop, mobile, and API access, will be limited to the set of configured IPs. Be careful, don’t lock yourself out. Table improvements ⁠ You can now resize tables in the text editor by adjusting the column width. Hover over any column border and then click and drag to change the size. Large tables will overflow the document boundary and allow horizontal scrolling."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2024-05-30-passkeys-a-fast-and-secure-way-to-log-in-to-linear",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "August 8, 2024",
+          "title": "Project dependencies",
+          "description": "Project dependencies ⁠ You can now create and visualize dependencies between projects. Easily identify blockers and critical paths when planning out your work. Add project dependencies directly from the timeline or from the project overview page. If a blocking project ends after its dependencies are set to start, the connecting line will turn red and receive an indicator badge. When you move a project around on the timeline, its dependencies will automatically adjust to compensate. Projects that have already started will remain in place Hold Shift to shift the full dependency chain of projects Hold Cmd/Ctrl to ignore constraints and just move a single project Persisted drafts ⁠ Drafts have a new home in Linear. You will now find any issues, comments, and project updates that you’ve started writing but haven’t yet published in a dedicated drafts page, accessible from the sidebar (only when you have existing drafts). Drafts are saved across all clients, so you can start an issue or a comment on one device and finish it on another. Search improvements ⁠ We redesigned search to make it much faster and easier to find results. By default, results will include all matching issues, projects, and documents which you can view at once or by content type Results now show up in a split view, so that you can jump through them without losing context"
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2024-08-08-project-dependencies",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "April 30, 2026",
+          "title": "Releases",
+          "description": "Plan and track your software releases directly from Linear. Linear Releases integrates with your CI/CD tools to precisely track the deployment environment, version, and status of every issue, giving team members and agents your full deployment context. Issue statuses automatically update when their associated code changes land in production. See what’s live to customers, not just what’s been merged. Write release notes for a single release or for a range of releases. Generate release notes with Linear Agent based on included issues. Releases supports both continuous deployment and scheduled release methodologies. Add up to 15 release pipelines on Business, or unlimited on Enterprise plans. Learn more in our documentation ."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2026-04-30-releases",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "May 15, 2025",
+          "title": "Custom feeds in Pulse",
+          "description": "Create custom feeds in Pulse to focus on a targeted subset of updates. Filter recent updates by author, team, project, initiative, status, and more—then save as a personalized custom feed for future access. These custom feeds are only visible to you and not shared with others. Projects in Google Sheets ⁠ Our Google Sheets integration now supports syncing project data in addition to issues. Projects sync to their own dedicated Google Sheet and include all key project properties like status, priority, target date, lead, customer request count, etc. Use this sheet to power external analysis and workflows. To get started, enable the Linear Google Sheets integration from settings and toggle on Sync projects . To get an idea of how to use the synced sheet, see a basic example here. New media players ⁠ We’ve redesigned our video player and added a new audio player to improve the media experience in Linear. Drop a video or audio file into an issue, document, or comment to try it out. Both players support custom controls for adjusting the playback rate, changing volume, and downloading the file. Dozens of new keyboard shortcuts let you control the playback including: Seeking ←→ by percent 1234567890 and by frame ,. Volume ↑↓ and mute M Playback rate <> Fullscreen F and picture-in-picture P Mobile apps: Customer requests ⁠ The latest mobile release brings full support for viewing customer requests on the go. Browse requests linked to projects and issues, open customer pages to view all of their requests and mark them as favorites. Also available on the Android app: You can now save drafts for project and initiative updates Pulse audio is now supported Update now on iOS and Android . "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-05-15-custom-feeds-in-pulse",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "June 15, 2023",
+          "title": "Burn-up charts",
+          "description": "Burn-up charts ⁠ Linear Insights now includes burn-up charts, or cumulative flow diagrams, that show how streams of work have changed over time. Unlike other Insights, burn-up charts display your historical issue data so that you can analyze and detect patterns across specific time windows. For example, you can create a burn-up chart to investigate how well you’ve been managing bugs over time. In this snapshot, we are looking at issues with the label Bug across all engineering teams. You can see the overall bug growth by looking at the top level issue count. By segmenting by Status type, you can compare the ratio of closed to open bugs and see if you are fixing bugs faster than you are creating them. Look for spots where bugs get stuck in Triage or another workflow step. Apply different segments to your burn-up chart to explore: How effort has been allocated across teams Changes in the type of work your team has focused on If your backlog is under control How scope has increased in a specific project By default, burn-up charts show data in monthly increments. Adjust Insights settings to plot the data week over week, include archived issues, or to expand the view to fullscreen. Burn-up charts based on large data sets can take a bit longer to generate. We are working on performance improvements to get them to the same speed that you are used to from other Linear features. Insights is now out of beta and available to all Plus plan customers. Learn more about the feature and sign up to a free 30-day trial to try Insights and see if it is right for your team."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2023-06-15-burn-up-charts",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "August 3, 2023",
+          "title": "Similar Issues",
+          "description": "Similar Issues ⁠ We now use AI to surface existing issues in your workspace that may be duplicates or related issues. When creating a new issue, you’ll see possible duplicates appear under the issue modal. If it’s a duplicate, you can quickly turn your issue draft into a comment on the canonical issue instead. If your team uses Triage, you’ll see similar issues appear above the issue title when the triage issue matches other issues in your workspace. You can take quick actions to mark the triage issue as a duplicate of the similar issue (with the keyboard shortcut 2 ) or reference the similar issue in the triage issue. If you use our Zendesk or Intercom integrations, you’ll also see related issues appear whenever creating a linked issue from the integration, so that it’s easy to review issues related to the customer problem or feature request. Overview sidebar for Views and Roadmaps ⁠ We added sidebars to custom views and roadmaps that show you essential details and let you quickly filter issues. On custom issue views, the overview will show you how issues are distributed by assignee, label, and projects. On project views, you’ll see how projects are spread across leads, teams, roadmaps, and project health. Similarly on individual roadmaps, you’ll see a breakdown of projects by leads, team, and project health. Select a value in the table to filter the view or roadmap to just those issues or projects. View Owners ⁠ You can now assign an owner to custom views. You’ll see the owner displayed when looking at views in a list and in the overview sidebar for any issue or project view. By default, the creator is the view owner but you can change the owner from the overview sidebar. Rich embeds ⁠ We’re making improvements to the editor, starting with adding more control over how links appear. When adding an external link, we now give you the option to insert it as an ordinary link, a preview with thumbnail, or a rich embed where possible, including Figma , Loom , and Descript ."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2023-08-03-similar-issues",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "May 11, 2023",
+          "title": "Issue Drafts",
+          "description": "Issue Drafts ⁠ Drafts offer a way to store issues that you’re not ready to create yet. Save an issue you’re composing as a draft by using Esc or clicking the X icon and choosing Save draft when prompted. Your draft retains the issue’s title, description and properties. Saved drafts will persist on logout and are available across devices, unlike the existing feature that minimizes one issue you’re composing when clicking elsewhere in Linear. Access your saved drafts by opening a new issue and clicking the Drafts button. Keyboard shortcut trainer ⁠ There are many keyboard shortcuts in Linear that can help speed up your workflow. To help build habits of using some of the most valuable shortcuts, we’ve added a lightweight trainer. Trainer hints trigger when clicking certain buttons and menus in Linear’s interface, and can be turned off by clicking on a hint or by using the toggle in Preferences."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2023-05-11-issue-drafts",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "April 27, 2023",
+          "title": "Improved Drag & Drop",
+          "description": "Improved Drag & Drop ⁠ Easily reorganize your issue lists by dragging and dropping issues into different groups regardless of your chosen ordering method. To try this out, click and hold an issue within a group and drag it to another group; the issue will automatically be placed in the new group and update accordingly. On a page grouped by status for example, dropping an issue into a new group will move that issue to the new group and update its status automatically.  Vercel integration ⁠ Vercel released their official Linear integration . It allows Vercel users to convert feedback from comments on Preview Deployments into actionable Linear issues. When leaving comments on Vercel Preview Deployments you’ll have the option to Convert to Issue which will prompt you to create an issue that will appear in your Linear board under a selected project. Your comment screenshots and replies will also appear in your issue. "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2023-04-27-improved-drag-and-drop",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "June 21, 2023",
+          "title": "Figma x Linear",
+          "description": "Figma x Linear ⁠ Streamline work across design and engineering with the new Linear plugin for Figma. The plugin creates a deep integration between Figma designs and Linear issues, allowing you navigate tasks in their spatial context. This makes collaboration between engineers and designers easier and more frictionless than ever before. When you run the plugin you get an overview of all Linear issues that have been linked to the respective page in Figma (you can use filters and sort options to narrow the list down those issues that are most relevant to you). When you select an issue, it instantly takes you to the corresponding element on the Figma canvas. Create new issues or link to existing ones directly from Figma without leaving the canvas. Issues can be connected to frames, sections, and pages of your design. When you update an issue from either Linear or Figma, the changes immediately get synced across both applications. This keeps everyone aligned and focused. To use the plugin, install it in Figma. You can also take a tour of the plugin at our interactive Figma release page . Linear has been built on Figma since day one and we’re excited to launch the plugin at Config as an official Figma partner."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2023-06-21-figma-plugin-config",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "July 6, 2023",
+          "title": "Slack Sync",
+          "description": "Slack sync ⁠ You can now bi-directionally sync comments, shared files, and important status changes between Slack and Linear. When you choose to sync a Slack thread with a Linear issue, any message or file posted in the Slack thread will automatically cross-post to a comment thread in the Linear issue and vice versa. Linear also posts updates to the synced thread when the issue is completed, closed, or opened. This keeps everyone following along in Slack updated. You can sync an issue with a Slack thread anytime you create an issue from a Slack message using the More actions menu. To link an existing issue to a thread, post the issue link as a reply to the thread you want to sync and then select Sync thread from the quick actions menu. This update reduces context-switching between Slack and Linear and keeps conversations aligned across both applications. Anyone in your Slack workspace can reply and see issue updates in synced threads, and messages they post in Slack will be visible in Linear as well. Slack sync also works in shared Slack channels. If you have a shared channel set up with a customer, for example, you can use Slack sync to keep people outside of your Linear workspace updated on bugs or features they’ve requested. You may need to reinstall your workspace’s Slack integration to access this update. Learn more in our documentation . Breadcrumb navigation ⁠ Linear now features breadcrumbs at the top of most pages as a way to navigate through the product. As you move through Linear, your path will be displayed. Select a breadcrumb to move back to the previous page."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2023-07-06-slack-sync",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "May 14, 2026",
+          "title": "Code Intelligence",
+          "description": "Code Intelligence gives Linear Agent controlled access to your codebase, turning repositories into shared product context your whole team can use. With Code Intelligence, Linear Agent can reason about how your product actually works, not just what’s captured in issues, projects, and docs. Ask how a feature is implemented, why something behaves a certain way, what a change might affect, or which technical constraints should shape a plan or customer request without digging through the codebase or interrupting an engineer. PMs can write sharper specs, Support and Sales can answer technical questions with more confidence, and Engineering can investigate bugs, regressions, and unfamiliar parts of the system faster. To set up Code Intelligence, a workspace admin should: Install the GitHub integration and enable code access Turn on Code Intelligence in AI Settings From there, admins can choose which repositories to include and whether access is limited to members with existing GitHub permissions or available to the entire workspace. Code Intelligence is now available in public beta for Business and Enterprise plans, and free to use during the beta period. See the docs for more details."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2026-05-14-code-intelligence",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "December 4, 2025",
+          "title": "OpenAI Codex agent",
+          "description": "OpenAI Codex users can now delegate issues directly to the Codex agent without leaving Linear. Codex can answer questions about your codebase, fix bugs, or take a first pass at issues in your Triage queue. Assign issues to the Codex agent, and it will use the full issue context, automatically choose the right repo, and start working on a solution. Engineers can fully delegate well-defined issues to Codex, so they can stay focused on more complex projects. Follow Codex’s reasoning as it works on the issue or just review the summary when the task finishes. When you’re ready, open the Codex task on web to review the code changes and turn them into a PR. Codex gives every team engineering-level help — without consuming actual engineering time. Support teams can ask Codex to explain how the code works when triaging bug reports. PMs and designers can use Codex to prototype new ideas, or even handle small coding tasks like updating copy or fixing UI issues. You can assign multiple issues to Codex and it will work on them in parallel. You’ll receive inbox notifications when Codex needs your input or when work is ready for review. To get started, add the Codex agent to your Linear workspace. You’ll be asked to connect your ChatGPT account when you delegate an issue to Codex for the first time. You must be on a ChatGPT paid plan and connect your Github account to use Codex. Learn more in our docs . Workspace owners ⁠ Enterprise plans now have a new Workspace owner role, the highest permission level in Linear. Workspace owners have exclusive control over billing, security settings, OAuth app management, audit logs, and workspace exports. This change enables admins to continue to handle everyday management needs while limiting who has access to the most sensitive settings in your Linear workspace. Learn more in the docs . Initiatives in Google Sheets ⁠ Linear’s Google Sheets integration can now sync initiatives in addition to projects and issues. Initiatives sync to their own dedicated Google Sheet with properties including owner, teams, description, health, and target dates. Use this sheet to power external analysis and workflows for high-level planning. To get started, enable the Linear Google Sheets integration from your Linear workspace settings and toggle on Sync initiatives . "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-12-04-openai-codex-agent",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "April 16, 2025",
+          "title": "Introducing Pulse — your personalized feed for what’s happening across your company",
+          "description": "Introducing Pulse — your personalized feed for what’s happening across your company ⁠ Today, we’re launching Pulse, a new way to stay in sync with your product organization through a personalized, realtime feed of updates and discussions. As companies grow, answering the simple question “What’s happening right now?” becomes increasingly hard. Information is spread across tools, projects, and teams, making it difficult to get a clear, high-level view. Pulse changes that by bringing relevant updates from across your Linear workspace into a single unified feed. It’s tailored to the workstreams that are most relevant to you, and makes it easy to dive deeper into the projects, initiatives, or teams behind each update. Tailored for you ⁠ You’ll see your own personalized feed inside Pulse called “For me”, showing updates from projects and initiatives you are subscribed to or a member of. “Popular” and “Recent” show updates from across your entire company, providing a broader perspective and helping you stay informed about what’s happening beyond your immediate focus. A personal AI-generated summary of updates will be delivered daily or weekly to your Linear inbox. You can read it or listen to your Daily Pulse as a short audio digest for catching-up on the go. Audio is available on desktop and iOS, with Android support coming soon. Pulse is available today on all plans. To enable it for your workspace and change the frequency of your inbox summaries, head to Pulse settings . Pulse extends Linear’s vision of being the source of truth for your product organization by providing information that is timely, visible, and actionable."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-04-16-pulse",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "June 5, 2025",
+          "title": "Asks fields and Triage routing",
+          "description": "Asks fields ⁠ Customize your intake forms for Asks . Let users set priority, customer, or due date and allow them to upload files when submitting new Asks. Additionally, you can expose any label group as a dropdown field to help with up-front categorization. Asks fields can be added to any existing issue template. Triage routing ⁠ Automatically route Triage issues to the right team or assignee based on predefined rules. You can create triggers from nearly any combination of parameters including the priority, creator, template, project, due date or SLA status, then choose how the issue should be processed. Use rules to: Assign issues to specific members or agents Mark specific issues as high-priority Move issues to their appropriate teams Configure Triage rules from Team settings > Triage. When combined, Asks fields and Triage routing eliminate manual work and help you scale intake workflows. Users fill out what they know and automations send the issue to the right team or assignee. Asks is available on business and enterprise plans. Triage routing is available on enterprise plans. To try either of these features, start an enterprise trial . ChatGPT Deep Research integration ⁠ Access your Linear data in ChatGPT. Ask questions, analyze trends, and get insights across your entire workspace when running deep research queries. Available for ChatGPT Plus and Pro subscribers. Linear MCP server available in Cursor 1.0 ⁠ Linear now supports Cursor’s one-click MCP server installs with OAuth2 based authentication. Install Linear from Cursor’s Tools directory or open Cursor directly . "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-06-05-asks-fields-and-triage-routing",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "July 20, 2023",
+          "title": "Templates for Slack, Intercom & Zendesk",
+          "description": "Slack templates ⁠ You can now apply a template when creating an issue from Slack, so that it is easier to follow best practices and capture information for issues such as bug reports and feature requests. Add templates to your Slack integration from workspace template settings or the Slack settings page. You can make up to 5 issue templates available in your Slack integration, which any Linear members in your Slack workspace can view and apply when creating issues from Slack. If you have a default template set for your team, it will show up as an additional (6th) template option after the team has been selected. When using a template, any fields set in the template will be pre-filled for you such as the assignee, label, project, status, and description. If your issue template has sub-issues, they’ll be created automatically with the parent issue and can be edited in Linear. Intercom & Zendesk templates ⁠ We’ve also added templates to Intercom and Zendesk to make it easier to follow your existing workflows and file high quality bug reports and feature requests coming for your customers. Like with Slack, you can choose up to 5 issue templates to add to your support integration. Enable the desired templates for your integration from workspace template settings or any team template settings page, or from the templates section in the Intercom or Zendesk settings pages. Once enabled, they’ll become available in those applications in the Linear sidebar under Templates . When applied, the template will pre-fill available fields such as title, description, status, and label as well as create sub-issues when applicable."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2023-07-20-templates-for-slack-intercom-and-zendesk",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "May 26, 2023",
+          "title": "Project Views",
+          "description": "Project Views ⁠ Today we’re introducing project views. Project views let you create custom views of projects according to properties such as status, project health, team, and target date range. This allows you to better track projects and share this information with other members of your Linear workspace. Here are a few examples of project views that you can create: At Risk projects: See which projects are currently at risk to quickly spot projects that need attention. Quarterly review : Look at projects completed last quarter and compare that to last quarter’s planned roadmap. Upcoming releases : Create a list of projects that are coming up for release by filtering for specific milestones (e.g. Alpha, Beta, GA). Projects across roadmaps: Filter by roadmap to create a view of projects across different roadmaps. Project Views can be created from the Views page or by saving a filtered project or roadmap view. See more example project views in the docs . Desktop Tabs ⁠ The Linear desktop app now supports organizing work across multiple tabs. Tabs in Linear closely mirror the tab management features you’re accustomed to in web browsers, including pinned tabs, drag to re-arrange, and a host of keyboard shortcuts. You can even use the command menu to search across your tabs by pressing T . To get started, open a new tab with Cmd/Ctrl T or by holding Cmd/Ctrl and clicking a link. If you don’t see tabs in your desktop app yet, you may need to restart your app or download version 1.18 from linear.app/download . My Activity ⁠ We’ve built an activity log that shows you a historical list of issues that you’ve interacted with in some way. Go the Activity tab in My Issues to see issues where you’ve added a comment, reacted to a comment, changed its status, linked a pull request, or created, updated, or deleted the issue. This should make it easier to find issues you’ve touched earlier but are not able to find through search or the recently viewed issues dropdown in the desktop app. By default, the activity log orders issues by the activity date. You can change the ordering, grouping, and apply filters like any other view to focus or find the issues you need."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2023-05-25-project-views",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "June 1, 2023",
+          "title": "AI Filters",
+          "description": "AI Filters ⁠ Today we’re releasing AI Filters. Describe the issues or projects you want to see in a few words, and the corresponding filters will be applied using AI. You can chain multiple requests together to quickly find the issues you need. Here are some prompts you can use to quickly build views: Issue Views Open bugs with SLAs Open issues assigned to me What are Jacob and Sarah working on? Show me everything that belongs to the design team that is overdue Project views Open projects 3 months past their target date Completed this quarter Open projects Raissa is part of Access AI Filters from the Filter button or by pressing F on any issue or project view. You can filter for any field that is available in the regular filter menu. To filter across all issues in your workspace, create a custom view shared with all teams and then filter on top of it. AI is powerful and at times can be unpredictable. If you’re not getting the results you expect, try rephrasing your query. We’re working hard to improve the feature and make it more accurate. AI Filters is part of an ongoing set of experiments from our AI Skunk Works team to explore how artificial intelligence can help to make Linear faster and more effective. Expect to see more from the team in the coming months. Improved navigation ⁠ We have made several improvements that made it easier to navigate within the app and utilize the new desktop tabs feature. Interactive Popovers ⁠ Now, when you hover over links, properties, and controls for issues, projects, roadmaps, and views, an interactive popover will appear. The popovers share more context about the linked item as well as key details and metrics. For instance, when you hover over the project property that shows up on an issue, a popover will appear that includes the project name, description, project health, and percentage completion. Hovering over the PR link on an issue will show you PR details including who reviewed it. Click on the popover title to navigate to the corresponding page. Interactive popovers are accessible across the app from list views, board views, and sidebar controls. ⌘ + Left Click to open a new tab ⁠ For even more convenience, you can now use ⌘ + Left Click to open the page in a new tab on your browser or desktop. We’ve also added the ability to use ⌘ + Left Click to navigate to a corresponding page. For example, clicking on a project link will open a dropdown to change the project, while ⌘ + Left Click will open the corresponding project page in a new tab. Right-click contextual menus ⁠ All links and controls for for issues, projects, roadmaps, and users now have a right-click contextual menu. Recently Viewed ⁠ On the desktop app, the Recently viewed modal now includes other pages such as projects, roadmaps, and custom views you’ve recently opened. This makes it easier to switch between recently viewed pages. For a detailed list of issues that you’ve interacted with, head to the new Activity tab in My Issues . "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2023-06-01-ai-filters",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "April 5, 2023",
+          "title": "Project Milestones",
+          "description": "Project Milestones ⁠ Every project is a journey. You might have a clear end goal in mind, but the path to get there is shrouded in a fog of uncertainty, making it challenging to navigate and stay on track. To shine some light into the fog, we are introducing Project Milestones — a new way to divide and organize work within projects. Milestones mark important points in a project’s lifecycle that the team needs to synchronize on. They make these key moments legible and break the project down into more granular phases. Creating project milestones in Linear is easy: All you need is a name and a target date (the latter is optional). You can then assign issues to it ( ⇧ + M is the fastest way to move an issue to a milestone). The project side-panel contains an overview of your milestones with progress data for each of them. Click on a milestone to instantly see all issues associated with it. Milestones are also visible on roadmaps, highlighting the stage each project is currently in and how much progress has been made. This gives you a better understanding of what’s going on across multiple streams of work. We designed Milestones to answer a fundamental question that every project team faces: “ Where are we? ” Milestones act as reassurance that you are still on the correct path, but they also give you a sense of how far you have come. They are a reflection point. So you can look back and celebrate what you have achieved, before taking the next step towards your final destination.  Triage notifications ⁠ We’ve added notifications for when an issue is added to a team’s triage queue. These will allow you to stay up to date and respond quickly to issues in your team’s triage queue. You can easily subscribe to these notifications from the team’s header in the sidebar, the command menu, or the “Teams” section in your notification settings . Once subscribed, you can triage issues directly from your inbox. You can also receive the notifications across all the other regularly available notification channels.  Label group support for Views and Insights ⁠ You can now group issues by “Label group”. This will let you pick a label group in the View options and group issues based on the labels inside that group. Because an issue can only have one label from a group, you are sure each issue will only appear once in the list, unlike when grouping by “Label”. This feature is also available on Insights where you can select it as a Dimension or Segment, even on scatterplot charts.  "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/project-milestones",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "May 1, 2025",
+          "title": "Linear MCP server",
+          "description": "⁠ Your AI models and agents can use our official MCP server to access your Linear data in a simple and secure way. Connect to our MCP server natively as a new Claude Integration , or by using the mcp-remote module in Cursor, Windsurf, and other clients. We’re following the authenticated remote MCP spec , so the server is centrally hosted and managed. It has tools available for finding, creating, and updating objects in Linear like issues, projects, and comments — with more functionality on the way. We’re excited to see how you and your agents use Linear data to power your workflows. If you have questions, feedback, or requests for new MCP tools, please let us know. We want to thank our partners at Cloudflare and Anthropic for helping us get up and running. For anyone in the community looking to build their own MCP server, Cloudflare provides excellent guides and hosting options . Setup Instructions ⁠ "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-05-01-mcp",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "May 20, 2025",
+          "title": "Linear for Agents",
+          "description": "Build and deploy AI agents in Linear that work alongside you as teammates. Agents are first-class users in Linear. Assign them to issues, add them to teams and projects, and @mention them in comments – just like any other member of your workspace. Each agent has a full user profile and is clearly identified as an app user, so you can see what they are working on and track their progress. Today, we’re launching with a first set of agents, each designed to support a different part of the product development lifecycle: Devin scopes issues and drafts PRs ChatPRD writes requirements, manages issues, and gives feedback Codegen builds features, debugs issues, and answers codebase questions For a full list of available agents, head over to our Linear for Agents page. We’ll continue adding more to our Integration Directory over time, including upcoming agents from partners like Sentry and Intercom, which will be available very soon. In addition to deploying third-party agents, you can also build your own. Agents you create can be used privately within your own workspace or submitted to the Integration Directory to share with the broader Linear community. To get started, check out the new Agent API in our Developer Docs and join the #api-agents channel in our community Slack to connect with other developers building agents. LLM summaries for document content changes ⁠ We now generate AI summaries for document changes, so you can quickly see what’s been updated. These summaries appear in inbox, email, and Slack notifications for document and project description changes. We automatically filter out minor changes that fix grammar, styling, or typos. Sortable column headers ⁠ Click on a column header in any list view to re-order the list by that column. Click again on a sorted column header to update the sorting direction. This is supported on lists views such as projects, initiatives, and the members page in settings. "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-05-20-linear-for-agents",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "April 10, 2025",
+          "title": "New search",
+          "description": "New search ⁠ We’ve completely overhauled Linear’s search with a new engine built from scratch. Under the hood, we replaced the traditional keyword-based search index with a new hybrid semantic search, which combines AI vector embeddings with keyword-matching. Even if you don’t use the exact phrasing from an issue title or description, the hybrid engine will infer what you mean and find the results you are looking for. Search is also more comprehensive. When you look for an issue, for example, Linear search will pull in context from attached customer requests, comments, and linked support tickets. New search will be rolling out to all Linear users over the coming weeks. You’ll receive an in-app notification once it’s available in your workspace. Quick filters for search ⁠ Available now: quickly narrow your search by @ -mentioning teams, users, status, and other properties. This will automatically create and apply a filter to your search without your hands leaving the keyboard. Granular permissions for API keys ⁠ Personal API keys now support fine-grained permission controls. Instead of keys inheriting all your permissions, you can tailor access to specific use cases. Restrict keys to individual teams you have access to (public or private) Set keys to read-only or write-only Limit permissions to specific actions such as creating issues This is a more secure approach since it minimizes each key’s access surface. Configure permissions when creating new API keys or manage existing ones in Settings > Account > Personal API Keys ."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-04-10-new-search",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "April 30, 2025",
+          "title": "Customer Requests on projects",
+          "description": " We recently introduced Customer Requests to allow you to bring the voice of your customer directly into your issues. Now customer requests can be added to projects as well, so you can capture product feedback and connect customer needs with your roadmap and planning processes. Add a customer request from the project overview page and a new Customers tab will appear. In one consolidated view, you’ll see requests captured at the project level as well as those related to issues within the project. Filter and sort these requests to focus on the most relevant feedback as you build features and make product decisions. Use customer requests to align your planning process to real demand. In any project view, you can display and organize projects by customer count and revenue. To target a specific segment of customers, filter by attributes like customer size or status. Customer subscriptions ⁠ Stay informed about the customers you care about the most. Open a specific customer page and select the bell icon to subscribe to notifications. You can be notified when the customer submits new requests, when one of their requests is marked as important, or when any of their requested issues and projects ships. Access notifications and review requests from desktop, iOS , and Android . "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-04-30-customer-requests-on-projects",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "January 29, 2026",
+          "title": "Time in status",
+          "description": "Time spent in individual statuses is now tracked and available throughout Linear. Hover over any issue’s status indicator to see the cumulative time it’s spent in each status. You can use this to spot where things are getting stuck, identify bottlenecks, and optimize your development process. On lists and boards, you can see how long items have been in their current status. Order by time in status to surface blocked work, or filter by conditions like In Review > 7 days to catch issues that have fallen through the cracks. In Insights and Dashboards, analyze the time spent in any status and slice by time period or other attributes to see how performance changes and differs across your workspace. Use this to quickly uncover systemic bottlenecks and outliers. Time in status is available as a display option in views, and as a new measure in Insights . Jira Epic sync ⁠ We’ve upgraded our Jira integration to support bi-directional syncing between Jira Epics and Linear projects. Changes to properties like status, target date, and description automatically reflect in both applications, so you don’t have to update them manually. Configure the Jira integration from your Linear workspace’s integration settings ."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2026-01-29-time-in-status",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "June 12, 2025",
+          "title": "Project labels",
+          "description": "Organize projects across your workspace with project labels. Apply labels to categorize projects with custom attributes, so you can group, filter, and view them in ways that are unique to your organization. Project labels work with custom views and are available within Insights as slice and segmentation options. Project list views now support label groups as an explicit display property, giving each group its own dedicated column. Create and manage project labels in your workspace settings . You can now collapse grouping headers in issue and project views. Use the toggle button, double-click, or press T while hovering over a group to collapse and expand groups. Hold Opt / Alt to toggle all headers at once. Editing performance ⁠ We’ve improved editing speed for large collaborative documents by as much as 50x. Table editing is now also significantly faster. Series C fundraise ⁠ We’re happy to announce that we’ve raised an $82M Series C at a $1.25B valuation led by Accel. We remain focused on making product development and coordination across teams and tools effortless. Read more on the blog . "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-06-12-project-labels",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "October 28, 2025",
+          "title": "GitHub Copilot agent",
+          "description": "GitHub Copilot users can now work with the GitHub Copilot agent directly within Linear. Delegate any issue directly or mention GitHub Copilot in a comment, and the agent will use the full issue context to start an implementation in a draft PR. You can follow Copilot’s progress on the Linear issue or on the PR in GitHub. You’ll get notified if the agent needs your input or when the work is ready for review. Prompt Copilot to make further changes by adding comments to the PR. GitHub Copilot agent can handle lightweight tasks in your backlog like quick bug fixes, small refactors, or UI polish so your team can stay focused on complex projects. Track all issue delegated to GitHub Copilot and other agents from My Issues or create a custom view. To get started, add the GitHub Copilot agent to your Linear workspace. You’ll be prompted to link your individual GitHub account when you delegate an issue to GitHub Copilot for the first time. Check out the GitHub documentation to learn more. "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-10-28-github-copilot-agent",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "July 10, 2025",
+          "title": "Sub-initiatives",
+          "description": "Large enterprise companies can now organize strategic initiatives into a hierarchical structure that reflects how they plan and manage work. Initiatives can now be nested up to five levels deep, making it possible to represent cascading goals, workstreams, and OKRs. Each initiative has a dedicated page that displays its projects and sub-initiatives together, giving initiative owners a central place to track progress, post updates, and share context. Sub-initiatives are available on the Enterprise plan . Learn more in the docs . Copy Developer Docs as Markdown for LLMs ⁠ Any Docs page can now be copied as Markdown, so you can feed the full content into an LLM. This is particularly helpful for developer documentation —for example, when you’re building an integration or working with the Linear API. Use the ⌘⌥C shortcut or the Copy page button in the top-right corner to copy the page content. You can also fetch the raw Markdown by appending .md to the URL (e.g. https://linear.app/developers/agents.md ). "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-07-10-sub-initiatives",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "July 17, 2025",
+          "title": "Email intake for Linear Asks",
+          "description": "Turn any email thread into a trackable issue with Linear Asks . Asks helps internal teams manage workplace requests from Slack and email. Create designated email addresses – such as helpdesk@, legal@, or ops@ – and any messages sent, forwarded, or cc’d to those addresses will create an issue in the selected team’s triage queue. Comments sync both ways with the original email thread, so you can respond to the sender without leaving Linear and email replies will appear as new comments. Asks is available on Business and Enterprise plans . To get started, go to Asks settings and create your first intake email. "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-07-17-email-intake-for-asks",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "December 9, 2024",
+          "title": "Customer Requests",
+          "description": "Customer Requests ⁠ Customer feedback is often scattered across support tickets, Slack messages, and calls – outside the product team’s workflow and sometimes entirely out of reach. This creates a disconnect between what gets built and what customers actually want. We’ve built Customer Requests in Linear to close this gap and integrate the voice of the customer directly into the product development process. Add customer requests to issues from the tools you already use, including Intercom , Zendesk , Front , Slack , and Linear Asks . Requests are visible and actionable for the engineers and designers working on these issues, and can be used by product managers to prioritize issues by customer attributes. With Customer Requests, you can: Track feature demand across your customer base Filter requests by customer revenue, size, and tier See the features that specific customers have requested and what you’ve delivered for them Give your team full context about who needs each feature and why Enable Customer Requests today to bring customer focus to all of your teams. Learn more ->"
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2024-12-09-customer-requests",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "December 5, 2024",
+          "title": "Recurring Issues",
+          "description": "Recurring Issues ⁠ Create recurring issues for repeating tasks. Recurring issues can be set to a daily, monthly, weekly, or yearly schedule. Each new instance of the issue is automatically created when the previous one reaches its due date. View and manage all of your recurring issues from team settings and learn more in the docs ."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2024-12-05-recurring-issues",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "February 13, 2025",
+          "title": "Initiative updates",
+          "description": "Initiative updates ⁠ Keep up-to-date on strategic product work using initiative updates. Write initiative updates to report on progress and summarize work across multiple projects. Important changes like revised target dates are automatically appended to updates. From the initiatives list , monitor health across all initiatives, quickly read individual updates, and leave feedback. Configure initiative updates to cross-post to Slack for additional visibility. Comments and reactions sync bi-directionally and appear in both Linear and Slack. The latest initiative and project updates now display in their respective overview tabs. Schedules for project & initiative updates ⁠ Set expectations for how often project and initiative updates should be posted. Align updates with specific meetings or change the frequency of updates for individual projects and initiatives as needed. Project leads and initiative owners will get a reminder in their Inbox when they need to share an update and follow-up reminders if the deadline has passed and the update is still missing. Copy Issues as Markdown for LLMs ⁠ Copy issues and documents as Markdown with Cmd Opt C , or from the command menu. When copying an issue, this command captures its full context — including title, description, comments, and customer requests — in a structured format for use in AI chat tools. Copy multiple issues at once by selecting them on a list or a board and using the same command. Invite and assign ⁠ You can invite team members to Linear and assign them to an issue at the same time. They’ll see any assigned work in their Linear Inbox when they log in for the first time. "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-02-13-initiative-updates",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "March 19, 2025",
+          "title": "Collapsible sections",
+          "description": "Keep long documents and descriptions tidy with collapsible sections. Conceal supporting details and notes so that they’re hidden by default but available to anyone who wants to read them. Create a collapsible section by typing the command /collapsible , using the text shortcut >>> , or selecting text and applying formatting. Initiative grouping ⁠ We’ve added new grouping options for Initiatives. Group initiatives by team, owner, and health to scan and navigate larger lists of product initiatives efficiently. Graphite integration ⁠ Graphite users can now connect Linear issues directly to pull requests. From Graphite, create new Linear issues, link existing ones, and view all Linear issues associated in the Graphite sidebar. Learn more "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-03-19-collapsible-sections",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "July 24, 2025",
+          "title": "Dashboards",
+          "description": "⁠ Create dashboards to track key metrics for your team or workspace. Dashboards let you combine data from different insights into a single page view. Use them to monitor operational health across teams and workflows or build reporting dashboards to show how resources are spent across initiatives and projects. Dashboards are modular and customizable. You can display insights as charts, tables, or single-number metrics, depending on your needs. Dashboards can be filtered to target a specific team or scope. Drill into specific insights and segments to view the underlying issues and examine patterns or outliers. From there, take action—assign work, update statuses, or triage directly from the issue list. You can share dashboards with your workspace, to a specific team, or kept private as personal dashboards. To create your first dashboard, go to the Dashboards tab under Views or start from an existing insight and choose Add to dashboard . Dashboards are available on the Enterprise plan or with an enterprise trial starting today. Learn more in the docs and watch the demo video below. Quick navigation in Settings ⁠ Navigate between pages in Settings using the command menu ( Cmd/Ctrl K ). From anywhere else in the app, use O then S to find and open a specific Settings page. Notion AI Connector ⁠ Search across Linear projects and issues directly from Notion AI. Once you’ve set up the integration, Notion AI will have access to all project and issue details including the title, description, assignee, creator, and issue comments. "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-07-24-dashboards",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "October 24, 2024",
+          "title": "New team issues page",
+          "description": "New team issues page ⁠ Team pages have been restructured to help you focus on your most important issues. The main views — All Issues , Active , and Backlog — now appear as tabs at the top of your team issues page. You can also create and add custom views as tabs to support your team’s specific workflows and build shared context. For example, you can create custom views for high-priority bugs, quick wins, or quality improvements. Navigate between views quickly using keyboard shortcuts: press [1] for All Issues , [2] for Active , [3] for Backlog , and [4-9] for your custom views. New Zapier integration: Instant triggers and new actions ⁠ We’ve rebuilt the Zapier integration for improved speed and reliability. Upgrade now to access instant triggers, which update immediately after actions are taken in Linear (previously, updates could take 1-5 minutes). We’ve also added a trigger for project creation, support for templates during issue creation, and several brand new actions: create a project , add an attachment , and update existing issue . With these updates, you can create automated workflows such as: A form that anyone can fill out to propose and create new projects Create a corresponding Google Doc for every new project Link an issue to every file posted into a Slack channel To upgrade, go to Zapier and update each Zap to use the the latest Linear integration (v4.4 or above). Earlier versions of the integration will be deprecated on April 24, 2025 (in 6 months), so create an issue to upgrade before that date."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2024-10-24-new-team-issues-page",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "April 3, 2025",
+          "title": "Collapsed issue history",
+          "description": "Collapsed issue history ⁠ When there’s a lot of activity in an issue , it’s easy to lose track of important changes. To reduce clutter and keep the issue activity feed focused, we now group similar consecutive events and collapse older activity between comment threads. Sub-issue display options ⁠ Customize how sub-issues appear when viewed from parent issues. For example, update the list to only show properties relevant to you or hide completed sub-issues to focus on remaining work. Your preferences will be applied across all issues you view. Project group order ⁠ When viewing issue lists grouped by project, customize the order in which these groups are displayed. Mobile improvements ⁠ We’ve made several improvements to Linear on iOS and Android. Download the latest version from their respective app stores. Custom views attached to projects and teams appear as tabs, giving you quick access to your most important issues From a team’s cycles view, easily navigate between current, upcoming, and all cycles for that team We’ve added native support for initiative updates from your Inbox. Comment or react to updates directly from the notification Long-press on reaction emojis to see who reacted to a comment, issue, or update "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-04-03-collapsed-issue-history",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "December 17, 2025",
+          "title": "Team owners",
+          "description": "We are introducing a new team owner role to give teams more control over their team settings. Alongside this new role, we’re adding team permissions so you can choose who can manage team settings, labels, templates, and membership — either any team member or only team owners. This empowers teams to define their own policies, while ensuring workspace owners and admins retain control over workspace-wide settings. You can also control access and require an invite to join a team. Issues and projects of any team will still remain visible to everyone, and workspace owners and admins can always manage the settings for any team. Configure these permissions on your team’s Access and permissions page. Team owners and permissions are available on Business and Enterprise plans . Learn more in the docs . v0 by Vercel MCP connector ⁠ Access your Linear data from v0 to generate prototypes, dashboards, and internal tools. After connecting Linear’s MCP server, you can pull context from Linear issues, projects, and discussions when building in v0. Learn more."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-12-17-team-owners",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "February 5, 2026",
+          "title": "Linear MCP for product management",
+          "description": "We’ve expanded Linear’s MCP server with support for initiatives, project milestones, and updates. These allow product managers to keep plans up to date and communicate progress from other tools like Cursor and Claude. Newly added MCP tools: Create and edit initiatives Create and edit initiative updates Create and edit project milestones Create and edit project updates Manage project labels Support for loading images We also improved performance and reduced token usage through better tool documentation, and added broad support for loading Linear resources through URLs. Deprecation of /sse MCP endpoint ⁠ SSE as a transport was deprecated starting with protocol version 2024-11-05 . As all modern clients now support the more reliable HTTP streams, Linear MCP is fully removing SSE support. To switch, update your endpoint from https://mcp.linear.app/sse to https://mcp.linear.app/mcp . Deprecation errors for SSE will be rolled out gradually over the next two months. Read more in Linear MCP documentation . Nested sub-issues ⁠ Issue lists can now show sub-issues as a nested hierarchy. Turn on this display option from any issue list view. Retired teams ⁠ Teams form and disband as organizations evolve. When a team is no longer active, its issues and projects still hold useful context, but shouldn’t clutter your workspace. We’re introducing the ability to retire teams, giving you a clean way to wind a team down while preserving its project and issue history. Retired teams are read-only and hidden from the sidebar, but their issues, projects, and documents are still accessible. When retiring a team, you can choose to cancel any remaining open issues or move them to another team. Retired teams can be restored at any time. Admins, workspace owners, and team owners can retire a team from its settings page. "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2026-02-05-linear-mcp-for-product-management",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "November 13, 2025",
+          "title": "Pulse on mobile",
+          "description": "Pulse is now available in Linear’s iOS and Android apps. Stay up-to-date on the progress of your projects and initiatives, no matter where you are. Pulse brings relevant updates from across your Linear workspace into a single unified feed, so you can quickly see what’s happening. For me shows you a personalized feed of project and initiative updates most relevant to you. Popular and Recent surface updates from across your entire company, helping you stay informed beyond your immediate focus. Leave a comment on any update, or react with an emoji. Updated Progress Graphs ⁠ Initiative, project, and cycle graphs have been refreshed to make progress and activity trends clear at a glance. Progress graphs for projects and cycles now include a bar chart to highlight completed issues, providing a clear view of momentum over time. Initiative graphs have been redesigned to highlight the most active projects at any given time. Each curve represents the rate of completed issues within a single project, rising during periods of high activity and leveling off during quieter periods or after project completion. Hover over the x-axis to see your most active projects in a given week. Initiative and project views now include an activity indicator. It highlights which efforts are most active across your workspace, so it’s clear where your team is spending time. Datadog integration ⁠ Datadog users can now automatically create Linear issues from Datadog monitor notifications. This ensures that any critical alerts from Datadog are translated directly into tracked and actionable work in Linear. Learn more in our docs . "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-11-13-pulse-on-mobile",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "November 13, 2024",
+          "title": "Improvements for SLAs, templates, and Jira & GitHub Issues Sync",
+          "description": "Improvements for SLAs, templates, and Jira & GitHub Issues Sync ⁠ This week we improved a few features that weren’t quite living up to their potential. They each had small limitations that were annoying and prevented some teams from using them well, or at all. Business Day SLAs ⁠ SLAs are a great way to ensure consistency in responding to issues and bug reports. Now you don’t have to worry about SLA deadlines landing on a weekend or coming in on Monday morning with a bunch of broken SLAs. Confidently set SLA parameters and trust that they will behave the way that your team needs. Configure your SLAs to follow business days from settings or update individual issues by selecting the SLA and typing “ n business days” in the custom option. Nested sub-issues in Templates ⁠ Templates can help you standardize processes and automate issue creation. You can now add multiple layers of nesting in issue templates to create issues at the level and granularity you need. Spec out project templates in full detail by adding sub-issues to project tasks. Improved notifications for Jira & GitHub Issues Sync ⁠ We now indicate when issues sync (or fail to sync) with Jira or Github Issues . You can bidirectionally sync Linear issues with Jira and GitHub Issues, for instance to manage open source projects from Linear. Previously it was hard to tell if a Linear issue you were looking at successfully synced or if there had been errors. This information is now clearly visible in banners on Linear issues."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2024-11-13-improvements-for-slas-templates-and-jira-and-github-issues-sync",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "December 18, 2024",
+          "title": "Personalized sidebar and new settings pages",
+          "description": "Personalized sidebar ⁠ Linear’s application sidebar now supports customization to better fit your personal workflows. You can reorder items, hide items you don’t use often, and decide how unread notifications should be shown: with a count or dot. The Workspace section includes new links to Teams and Customers (if you’ve enabled Customer requests). You can also hide items you don’t need frequently behind a More menu. To customize your sidebar, right-click on a specific item to update it or select Customize sidebar to show all options. You can also drag & drop to reorder items. New Linear settings ⁠ We redesigned Linear’s settings pages from the ground up so they are easier to navigate and manage. The new design includes separate sections for: Account — Personal settings, notifications, and preferences Features — Configuration for workspace-level features such as Initiatives , Customer requests , and SLAs Administration — Workspace settings and configuration (admins only) Your teams — A list of teams you’re a member of and their settings Team settings pages ⁠ We’ve consolidated all of a team’s settings into a single view to make them easier to control and update. When you go to your team’s settings page, you’ll now see a summary of what features have been enabled and basic details about the configuration, such as the number of templates, team members, and your cycles schedule. Select the specific setting to view and update the full configuration. Improved admin tools ⁠ To make managing your workspace easier, user and team lists have been converted into data-rich table layouts. This lets you filter and sort any column to find what you are looking for. We’ve also added more information to these views so you get a better sense of activity. To improve access visibility, we’ve added an admin-only API section where you can view and control all OAuth applications and webhooks connected to your workspace. Simplified notifications ⁠ We’ve also refined how Inbox notifications work. The Notifications page is now organized by channel: desktop, mobile, email, and Slack. For each notification channel, you’ll be able to customize which types of messages you want to receive from a streamlined list of options. We also added these controls to mobile push notifications, so you’ll have the ability to control your notification schedule from the desktop application. See when issues were added to cycles ⁠ Get better at planning cycles by understanding whether issues were planned, added when a cycle was already underway, or added afterward during cooldown. Apply the Added to cycle filter to get a sense of scope creep or use Insights to see trends from past cycles."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2024-12-18-personalized-sidebar",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "September 18, 2025",
+          "title": "New to Product Intelligence: Auto-apply triage suggestions",
+          "description": " This feature has been renamed to Triage Intelligence Let Product Intelligence take the first pass at triage and automatically apply suggestions to issues. Set up rules to automatically accept suggestions for individual issue properties, or only for specific values. For example, you can configure triage suggestions to always apply the suggested team and assignee but only automatically apply specific labels like bug . Properties that have been automatically applied are clearly marked in the suggestions header. Hover over them to review the reasoning or to make changes. By letting Product Intelligence take the first pass, you can dramatically reduce the time it takes to triage issues. Your team can focus its attention fully on solving problems, rather than being continuously interrupted. You can configure Triage suggestions at the workspace or team level. It is part of Product Intelligence, which is available in Technology Preview to anyone on the Business and Enterprise plans . To get started, ask your workspace admin to enable Product Intelligence or learn more in the docs . OAuth improvements ⁠ We’re moving OAuth apps to use short-lived access tokens for user-initiated OAuth. These new tokens will be valid for 24 hours and paired with refresh tokens. Starting October 1st, 2025, all newly created OAuth apps will issue refresh tokens by default. Existing apps will have until April 1st, 2026 to migrate to the new refresh token system. We also added support for the client_credentials grant type for apps that use OAuth tokens for direct server-to-server communication and cannot support a user-initiated OAuth flow involving refresh tokens. View the updated OAuth developer documentation to learn more. "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-09-19-auto-apply-triage-suggestions",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "October 16, 2025",
+          "title": "Mobile app redesign",
+          "description": "We’ve refreshed our iOS and Android apps with a new visual design system. Both now use a custom frosted glass material that adds depth and contrast to the UI. Navigation has been rebuilt with a new bottom toolbar for quick access to core workflows. You’ll also now find a “Create Issue” button at the top of every screen. Update now in the App Store and Play Store . Factory agent ⁠ Users of Factory AI coding agents can now access them directly within Linear. Delegate an issue to Factory to spin up a remote workspace and launch a coding agent. Factory’s remote workspaces allow you to create custom development environments for coding agents, so you can delegate several Linear issues simultaneously to run in consistent, isolated environments. Learn more about Factory in our Integration Directory .  Issue SLAs now available on Business plans ⁠ Workspaces on the Business plan can now use SLAs to set clear expectations on when time-sensitive work should be completed. SLAs apply automatically to issues based on configurable rules. When an SLA is at risk or becomes breached, issue subscribers receive immediate notifications. Learn more about SLAs in our docs .  "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-10-16-mobile-app-redesign",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "September 4, 2025",
+          "title": "Salesforce integration",
+          "description": "⁠ Linear’s Salesforce integration connects customer cases and account data from your CRM with product work in Linear. Escalate customer cases to the product team by creating Linear issues or linking existing ones — directly from Salesforce. Customer-facing teams can submit feature requests, share product feedback, and report bugs affecting existing customers or impacting new opportunities. Linear issue details are surfaced directly in Salesforce and updated in realtime. This lets you keep track of development progress, close the loop with customers when issues are completed, and engage prospects as soon as their feature requests ship. Salesforce account data also syncs with Linear. Product teams can view customer requests alongside details like revenue, tier, and company size, helping them prioritize the most impactful product work. Any Salesforce case field can now be used to filter issues in Linear. Create custom views and stay updated with view notifications, or create Triage rules based on Salesforce case fields to automatically prioritize and route issues. The Salesforce integration is available as a paid add-on to the Enterprise plan. Contact sales to learn more and request a trial. Sync customer data ⁠ Customer attributes can now be synced from external data sources like Zendesk , Intercom , Front , or Salesforce . Map attributes in Linear — like revenue, tier, status, customer owner, and company size — to corresponding attributes in your external system of record. Linear automatically syncs updates from your external data source, ensuring data in Linear always stay up to date. To get started, head to customer requests settings and select a source. Customer data syncing is available on Business and Enterprise plans for Zendesk, Intercom, Front. You must have the Salesforce integration (add-on to the Enteprise plan) in order to sync customer data from Salesforce. "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-09-04-salesforce",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "August 14, 2025",
+          "title": "Product Intelligence (Technology Preview)",
+          "description": "⁠ This feature has been renamed to Triage Intelligence Product Intelligence streamlines your product operations with AI assistance for routine, manual tasks. Today we are previewing the first of its capabilities: automating the overhead of triage intake. When activated, Product Intelligence examines all issues sent to Triage and does the tedious parts of the intake process for you. It will research past and existing issues for context, making informed suggestions on which team, projects, and assignee to route the new issue to. It also identifies related issues and likely duplicates. You can accept or dismiss the suggestions, or hover over them to see the reasoning behind the match. If you want to give Product Intelligence more context to steer its behavior, you can add additional guidance at the workspace, team, or sub-team levels. Product Intelligence transforms intake from an inconsistent, research-heavy process into an automated approval flow. Because suggestions are based on your issue data, they will improve over time as you accept and dismiss them. The more you enrich your data, the more precise future suggestions become. Product Intelligence is available in Technology Preview to anyone on the Business and Enterprise plans . To get started, ask your workspace admin to enable it in Product Intelligence settings and learn more in the docs . Mobile: New search experience ⁠ Mobile search now uses our hybrid semantic search engine to find comprehensive results beyond just keyword matching. When you open search, you’ll see recently viewed issues, projects, and documents, along with navigation shortcuts. Start typing to filter the recently viewed list or press Enter to search across all of your issues, projects, and documents. Customize Asks email auto-replies ⁠ Linear Asks helps internal teams manage workplace requests from Slack and email. For Asks over email, choose when an automated reply is sent, and customize the exact message. Go to Asks settings and select an intake email to configure your custom replies. Attio integration ⁠ Share user feedback and sync customer details from Attio and into Linear with their integration . Create customer requests from any company, person, deal, or call from within Attio and add them to Linear projects and issues. "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-08-14-product-intelligence-technology-preview",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "December 11, 2025",
+          "title": "Linear agent for Intercom, Zendesk, Gong",
+          "description": "The Linear agent can now handle the tedious work of turning customer conversations into actionable issues. Available through our Intercom, Zendesk, and Gong integrations, the agent parses conversations and automatically files issues with the relevant details. This ensures your product team gets the right customer context while your customer-facing teams spend less time manually filing issues. From Intercom and Zendesk, use the Linear agent to turn support tickets into issues with a single button click. The agent analyzes the full conversation and files any relevant bugs or feature requests — even from long, multi-topic threads. Issues are created with concise summaries, key details, and include relevant screenshots. When a conversation contains several distinct requests, the agent can automatically create multiple issues at once. The new Gong integration brings a fully self-driving issue creation workflow to customer calls. The Linear agent reviews each transcript to capture product feedback and feature requests and automatically routes them to Linear. No prompts or clicks required. Every issue filed by the Linear agent is routed to the relevant team’s triage queue and attributed to the right customer. With Triage intelligence , duplicate requests are automatically merged into existing issues, keeping your backlog clean without losing important customer context. The Linear agent is included with the Intercom and Zendesk integrations on Business and Enterprise plans, and with the Gong integration on the Enterprise plan. Linear agent in Slack workflows ⁠ The Linear agent for Slack now works inside Slack workflows. You can already mention @Linear in any Slack thread to turn conversations into issues using natural-language prompts. With this update, the Linear agent can also be invoked by automated steps in Workflow Builder, allowing bots to request @Linear to create issues and take actions. Warp agent ⁠ Users of Warp can now delegate issues to the Warp agent directly from Linear. Assign an issue to Warp and the agent will create a plan and start working on implementing it. You can follow how the agent is progressing against its plan, steer it further, or review the PR once the agent finishes. You can always open the remote session in Warp to take over directly. Warp cloud agents are available to paid Warp users. Learn more and install the agent. "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-12-11-linear-agent-for-intercom-zendesk-gong",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "March 6, 2025",
+          "title": "Sub-teams",
+          "description": "Sub-teams ⁠ Sub-teams let you build a team hierarchy in Linear that mirrors your organizational structure, making team relationships clear and navigable to workspace members. Define team hierarchies ⁠ Create parent teams and nest sub-teams under them to group teams by function, department, or product area. When a team grows large enough for specialized work to emerge, split it into sub-teams to provide focus without disrupting ongoing work or losing visibility. Simplify administration ⁠ Standardize processes across multiple teams with shared settings. Sub-teams inherit workflows, cycles, and labels from their parent team. These settings are configured in a single place, reducing administrative overhead and enabling you to maintain consistent processes across teams as you grow. View and manage work across multiple teams ⁠ Create views at the parent team level to see projects and issues from every sub-team. Members of any sub-team automatically have access to their parent team, enabling cross-team visibility. With shared workflows, cycles, and labels, teams can collaborate more effectively, understand dependencies, and coordinate timelines—all while maintaining their individual focus areas. Sub-teams is available on Business and Enterprise plans . Go to Team settings > Team hierarchy to set up parent and sub-team relationships and learn more in the docs . Reminders on projects, initiatives, and documents ⁠ Set reminders on issues, projects, initiatives, or documents so you can revisit them at a later date. Schedule reminders from the contextual menu of each page or use the keyboard shortcut H . You’ll receive reminder notifications in your Linear Inbox. Pending reminders are labeled at the top of their respective page, and they can be modified or canceled from there. Mobile app: Team projects and navigation ⁠ View and update your team’s projects from the mobile app. Dive into a project to create issues, view and edit the project overview, or post updates. A new navigation menu lets you quickly switch between views of your team’s projects, issues, cycles, and Triage. Improved Billing Settings ⁠ We’ve updated the billing page to give you more visibility into your Linear subscription. See scheduled plan renewals, active discounts and trials (with their expiry dates), and a complete invoice history. "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-03-06-sub-teams",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "November 20, 2025",
+          "title": "Form templates",
+          "description": "Form templates are a new type of issue template that support form fields. Use these templates to collect specific issue details upfront so work is actionable from the start. Form templates are useful for teams that require specific details in every request, like bug reports that need repro steps and environment details, security incidents that should capture severity and when the incident occurred, and IT or HR requests for new equipment or onboarding details. You can specify generic fields like text input, dropdowns, and checkboxes, as well as issue property fields like priority, customer, and label groups. Name each field, add descriptions to give submitters clear instructions, and mark any field as required. When creating an issue, form templates appear to users as fillable forms. Any user in your Linear workspace can create templated issues in Linear or through the Slack integration. With Asks , you can add form templates to Slack channels and let everyone in your Slack workspace turn their requests into Linear issues — even if they don’t have a Linear account. Form templates are available on all plans, and can be used in Asks for teams on Business and Enterprise plans. To create a form template, add a new issue template and choose Form . Any issue templates previously used with Asks have been converted to form templates. Learn more in our docs . Mermaid diagrams ⁠ Build modifiable diagrams like flowcharts and sequence diagrams natively in Linear. Create a new diagram by typing /diagram in a text field or searching for mermaid as the language in a code block. See the official Mermaid docs for more on the syntax. Figma Make connector ⁠ Access Linear issues, projects, and documents from Figma Make to design prototypes with full context. You can also create and manage Linear issues and projects without leaving Figma — turning your prototypes into tracked work. All tools supported by Linear’s MCP server are accessible in the connector. Learn more in our docs . "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-11-20-form-templates",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "January 23, 2025",
+          "title": "Pull Request reviews (alpha)",
+          "description": "Pull Request reviews (alpha) ⁠ Your development speed can only be as fast as your code review cycle, yet the tools we use to manage pull request (PR) reviews are complicated and unreliable. It’s hard to know which PRs need attention and easy to miss a request to review a PR. We are making your PRs visible in Linear to streamline the review process. You’ll receive notifications in your Linear Inbox whenever you are asked to review or need to take action on a PR. Get early access to this feature by joining the public alpha . Reviews section ⁠ See all of your open PRs and PRs you need to review in a new Reviews section in the sidebar. Flip through the list to read descriptions, check status, see related issues, and add comments—all without leaving Linear. Comments sync bi-directionally, so they’ll appear in both Linear and GitHub no matter where the comment is made. Notifications ⁠ Notifications appear in your Linear Inbox whenever you need to take action on a PR, so you don’t have to juggle multiple notification streams across different tools. PR authors receive notifications for new comments, when builds fail, and when someone has left a review Reviewers receive notifications when someone requests their review and for comments in threads they’re participating in Anyone mentioned in a PR comment within Linear will receive a corresponding mention in Github and vice versa Join the alpha ⁠ Go to Settings > Account > Connected accounts to enable Pull Request reviews for your personal account. This is an open alpha release available on all workspaces that have enabled the GitHub integration. This feature is still in development. We’re seeking feedback early since pull request reviews are such a critical part of engineering workflows. Next, we’re planning to add support for merging PRs from Linear, viewing code diffs, and to add the same functionality to the GitLab integration. Read more in the docs and share feedback in the #pr-reviews-alpha channel in the community Slack. Sub-grouping in issue lists ⁠ Use sub-groups to organize a list of issues across two properties. For example, you can group your current cycle by assignee and then sub-group by status. This sub-grouping configuration allows you to see what everyone is working on and the progress they are making. Table improvements ⁠ Tables in Linear got several upgrades. Here are some new functionalities we added: Add lists within table cells by pasting, converting text to a list, or using Markdown Rearrange table columns and rows with drag and drop Select table cells with Shift Arrow"
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-01-23-pull-request-reviews",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "September 28, 2023",
+          "title": "Resize images",
+          "description": "Resize images ⁠ Images can now be resized in issue descriptions, documents, and comments. Hover over an image to reveal handles on either side and drag the image to the desired size. If there are multiple images in a description, they will snap to the size of other images to make alignment easier. Editor improvements ⁠ Editor content can now be moved around using just keyboard shortcuts. Use Option/Alt Up/Down to move paragraphs, list items, and lines of code up or down. Select multiple lines of content to move them as a group. Linear now supports hard line breaks in descriptions and comments. Try Shift Enter to create a line break but remain in the same paragraph."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2023-09-28-resize-images",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "March 27, 2024",
+          "title": "Welcome to the new Linear",
+          "description": "Welcome to the new Linear ⁠ Today, we are revealing the result of many weeks of work redesigning Linear’s interface. You can read about the changes we made and the design process in-depth in our two-part series: How we redesigned the Linear UI (part II) A design reset (part I) We have redefined the foundational layers of Linear’s design to improve the hierarchy, balance, and density of all interface elements. As you use the application, you will see improvements across every view. Whether you heavily rely on favorites and folders or prefer a minimalist approach, your sidebar should feel better and less cluttered now. Tabs, headers, filters, and panels are adjusted to reduce the visual noise and clutter. The current view, available actions, and meta properties are now presented more clearly. The Inbox has a new look with increased density and better contrast. The default dark and light themes have increased contrast. If you are feeling nostalgic, you can still apply the Magic Blue theme to the improved UI from the command menu or settings. We have also built a new theme generator that lets you easily adjust the themes."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2024-03-20-new-linear-ui",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "April 3, 2024",
+          "title": "Swimlanes",
+          "description": "Swimlanes ⁠ Swimlanes bring a powerful new way to visualize your projects and issues on the board view. This highly requested feature allows you to group cards into rows based on different dimensions and instantly see how work is distributed across teams, projects, assignees, and other properties. Use swimlanes to: View a high-level overview of the roadmap by quarter or team Use simple drag-and-drop to reorganize, reassign, or update issues Understand resource allocation across members of your team Review work per project or assignee during a stand-up To create swimlanes, open the display options from any issue or project board view and select grouping by Rows . Protip: You can use keyboard shortcuts to navigate and update cards on board views without using your mouse. The following shortcuts are especially helpful when using swimlanes: Move to the left ⌥ ← or right ⌥ → column Move to the top ⌥ Shift ↑ or bottom ⌥ Shift ↓ of the group Move up ↑ K , down ↓ J , right → , and left ← Collapse/expand row T See all shortcuts by opening searching for board in the keyboard shortcuts list. New UI ⁠ Last week we revealed a refreshed design for Linear’s interface. We redefined the foundational layers of the application’s design to improve the hierarchy, balance, and density of all interface elements. You can read about the changes and the design process in-depth in our two-part series: A design reset (part I) How we redesigned the Linear UI (part II)"
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2024-04-03-swimlanes",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "November 8, 2023",
+          "title": "Resolve comments",
+          "description": "Resolve comments ⁠ You can now resolve comments in threads to keep discussions focused and decisions clear. Resolve the first comment to collapse all replies. Choose specific comments to hide all replies except that one so that you can highlight key details or decisions made. Resolve comments from the ··· menu, by right-clicking on any comment, or by submitting your current reply with ⌘ ⌥ Enter . Asks improvements ⁠ We’ve added two new features to Linear Asks based on your feedback: Auto-create Asks by mentioning the @Linear Asks bot Mark Asks as urgent from Slack to signal they need a fast response"
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2023-11-08-resolve-comments",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "October 2, 2025",
+          "title": "Issue discussion summaries",
+          "description": "Discussion summaries now appear on issues with substantial activity. Read these summaries to understand what’s happened in an issue without reading every comment. Summaries capture decisions, blockers, debates and their resolutions, and key people involved. When new comments are posted, summaries automatically regenerate to reflect changes. Citations point back to specific comments that support the summary’s claims. Hover over a citation to view the source material and click through to read the original comment. Issue discussion summaries are available on Business and Enterprise plans . Learn more in the docs . Updates tab on projects and initiatives ⁠ Visit the updates tab to see the history of all updates and changes to a project or initiative. Write new updates from this page and share the link with anyone in your workspace so they can track progress. Updates appear in chronological order along with any changes to properties such as the target date, members, and milestones. On initiatives, display updates from sub-initiatives and projects, so you can see all relevant information in one place. Sentry Agent ⁠ Use the Sentry Agent to run a root cause analysis on any Linear issue linked to Sentry. Once assigned to an issue, the Sentry agent will analyze the related stack trace, logs, events, and other metadata and share its findings. You can use this analysis as additional context when fixing the problem, either manually or using a coding agent. Date mentions ⁠ Add date mentions in project descriptions, issues, and documents by typing @ followed by a date expression like @tomorrow , @October 12th , or @next Wednesday . Date mentions always resolve to the correct calendar date. "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-10-02-issue-discussion-summaries",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "December 20, 2023",
+          "title": "Jira Sync",
+          "description": "Jira Sync ⁠ We’ve upgraded our existing integration with Jira to support two-way syncing and added support for more fields including synced comment threads. If you work with colleagues who use Jira, or need to keep a Jira project updated while working on issues in Linear, Jira Sync makes this seamless and efficient. Enable Jira Sync to link Jira projects to Linear teams. Any issues created in the linked Jira project will appear in Linear and vice versa. Updates to an issue title, description, assignee, status, label(s), and priority will sync immediately across both applications. Use the synced comment thread in Linear to see and reply to comments posted in Jira. To start syncing issues from your Jira project, set up the integration in settings . Existing Jira Link users can follow these instructions to enable bi-directional syncing. The integration syncs newly created issues only; to import existing Jira issues into a Linear team, use our migration assistant ."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2023-12-20-jira-sync",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "January 22, 2026",
+          "title": "Customize your navigation in Linear Mobile",
+          "description": "Now you can customize Linear Mobile to fit your daily workflow. Personalize the bottom toolbar to prioritize the features you use the most. Rearrange the main navigation items, or pin specific projects, initiatives, and documents for quick access. For example, you can choose Pulse to stay up to date with work across your teams, or My issues to manage your assigned tasks. To pin specific projects, initiatives, or documents, open the item and use the ••• menu in the top-right. Available today in the App Store and Play Store . Redesigned timing charts in Insights and Dashboards ⁠ Timing charts in Insights and Dashboards have been redesigned to make it easier to spot workflow trends and bottlenecks. Timing charts now use a logarithmic scale by default so outliers don’t visually flatten the rest of your data. Percentile metrics also display by slice, allowing you to compare across different dimensions or track changes over time. We’ve also removed issue limits to support analysis across much larger datasets. Linear Agent for Slack on all plans ⁠ We’ve made Linear Agent for Slack available on every plan, including Basic and Free. Update your Slack integration , then create issues or ask questions by mentioning @Linear in Slack. Linear Code Reviews (Private Beta) ⁠ Linear Code Reviews is now available in private beta. We’ve brought code reviews directly into Linear, with support for both traditional PR workflows and agents output. Join the waitlist to request early access. "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2026-01-22-customize-your-navigation-in-linear-mobile",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "February 29, 2024",
+          "title": "A new era for the timeline",
+          "description": "Milestones on the timeline ⁠ A new timeline design layers in details to give a more accurate overview of project progress. Milestones will now appear on project bars as long as they have a target or completion date. Represented by diamonds, milestones indicate status and can be hovered over or clicked on to show details. Milestones near each other collapse into a set, like on a map app. You can change a milestone’s target date from the timeline view by dragging it to a new date. Select individual milestones to move them, or if they appear together, hold shift to drag all milestones to a new date. Dragging a project to change its start and target date will move the milestones along with it, but you can hold Cmd/Ctrl to keep milestones in place. Right-click on the project to add a new milestone. A new chronology bar makes it easier to navigate the roadmap and understand where you are in time. When you move your mouse, a cursor line will appear to indicate the exact date. You can now also choose to display week numbers instead of dates. You can now display team cycles on the timeline, too, which appear below the chronology bar. And we’ve added a few more settings to make working with the timeline easier: A display option to show the project list, which can be hidden with Shift [ to get more space Shortcuts to leap to T oday or change the zoom to Y ear, Q uarter, or M onth Offscreen project indicators that show the dates of the project and can be dragged to reorder A display option to hide prediction bars to reduce clutter and take cleaner screenshots for status reports"
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2024-02-29-milestones-on-the-timeline",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "April 24, 2024",
+          "title": "Editor improvements",
+          "description": "Editor improvements ⁠ We’ve made multiple quality of life improvements and bug fixes to the editor to create a smoother writing experience, whether you are creating an issue or drafting a project spec. You can now drag to re-arrange videos and drop images from outside Linear. We’ve also added support for GraphQL and improved TSX and JS support in code blocks. Read through some of the 70+ fixes and improvements we made to the editor below. Table of contents ⁠ A table of contents now automatically appears in documents that have at least two headings. This makes it easier to navigate long documents—like detailed project specs or meeting notes—to find what you need. Mobile beta ⁠ Invites for our mobile beta are continually rolling out to iOS users. Pre-orders are still open if you’d like to join the waitlist for iOS or Android: https://linear.app/mobile ."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2024-04-24-editor-improvements",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "December 6, 2023",
+          "title": "Inline comments",
+          "description": "We’ve made several editor improvements that make it easier to collaborate on work directly in Linear. Inline comments ⁠ You can now create comments on project documents. Select any text and press the comment button that appears or use the shortcut Cmd Option M . Notifications go to the document creator and anyone mentioned Reply to the comment or resolve it with a single click Access the full comment history from the header Collaborative editing ⁠ All documents and issue descriptions in Linear can now be edited by multiple people at the same time. You’ll see input cursors whenever someone else is editing or viewing the text. All changes are instantly saved and synced to everyone else in realtime. Slash commands ⁠ Type / into the editor to see a list of actions you can perform, including creating lists or headings and uploading files. This is available when writing issue descriptions, comments, documents, and project updates."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2023-12-06-editor-improvements",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "September 21, 2023",
+          "title": "Project templates",
+          "description": "Project Templates ⁠ You can now create standard templates for projects. You’ll be able to define basic details such as the project name, description, lead, project members, project status, and associated roadmaps. You can create pre-defined milestones, for instance, so that every project includes Alpha, Beta, and GA milestones (e.g. this makes it easy to filter for all projects actively in beta), and also create standard issues for the project. Issues created in a project template can be assigned to different teams and milestones as well. This feature is particularly useful for workflows that require a standard set of tasks. To create or edit a project template, go to the Templates section in your team or workspace settings. When you initiate a new project, you’ll have the option to apply one of these templates from the project creation modal, in the same way you do for issue templates. Series B ⁠ Last week we announced our Series B fundraise, led by Accel, with participation from Sequoia Capital, 01Advisors, and some of the world’s best product builders and operators including the founders of Slack, Vercel, and Supercell. We didn’t have to raise a new round, but it gives us the capital and confidence to build and grow for many years to come. Thank you for building with Linear. We’re committed to our focus on building intuitive, high-quality, and magical software and helping you do the same. Read the full post on our blog."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2023-09-21-project-templates",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "October 23, 2025",
+          "title": "Linear agent for Slack",
+          "description": "⁠ Creating issues has never been easier. Mention @Linear in discussions on Slack, and the Linear agent will create issues informed by your conversation’s context. Use natural language to specify issue details or simply let the agent infer what’s needed. Linear agent for Slack is available now on all plans. Update your Slack integration , then create issues by mentioning @Linear in Slack. Learn more in our docs . "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-10-23-linear-agent-for-slack",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "August 21, 2025",
+          "title": "Cursor background agents",
+          "description": "Assign issues to Cursor and launch background agents from within Linear. You can now add Cursor as an agent in your workspace. The Cursor agent can work alongside your team to make code changes or answer questions. When an issue is delegated to Cursor, it will use the full issue context to create a plan and start working on an implementation. Engineers can fully delegate well-defined issues to Cursor without leaving Linear. Describe the task in plain language and Cursor will automatically create a branch, draft a PR, and notify you when the work is ready for review. If the code changes need further refinement, you can continue prompting by commenting on the issue or take over the work directly in the Cursor app with a seamless handoff. Cursor background agents can be used by your whole team—not just engineers. Team members can directly ask Cursor how the code functions to investigate customer issues, rather than escalate all of those questions to engineering. Designers and PMs can specify quick prototypes to validate new ideas, or even ask the agent to handle small UI fixes, copy updates, or other polishing tasks. You can monitor all issues delegated to Cursor and other agents from the My Issues view and you’ll be notified when an agent needs your input or when their work is complete. To add Cursor to your Linear workspace, enable the integration . You’ll be asked to link your individual Cursor account when you delegate an issue to Cursor for the first time. Check out the Cursor documentation to learn more. Initiative views ⁠ Build curated lists of initiatives that can be shared with the rest of your team. Views can be created by filtering on properties—like owner and teams—or by specifying specific initiatives that you want to include. Create an initiative view by going to your workspace’s views page or by filtering your initiatives list and saving it as a new view. Initiative views are available on enterprise plans. "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-08-21-cursor-agent",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "March 19, 2024",
+          "title": "Custom statuses for projects",
+          "description": "Custom project statuses ⁠ You can now create custom statuses for your projects. Custom statuses help you share more context about where a project is in its lifecycle and what steps are needed to move the project forward. Go to workspace settings > projects to create or modify statuses under the categories: Backlog, Planned, Started, Completed, and Canceled. If your workspace has any paused projects, they’ll now be assigned a Paused status under the Planned category. Here is how we are using custom project statuses internally at Linear: We have three different Backlog statuses to communicate how early a project concept is and how seriously we’re exploring the idea. Under the Planned category, the Ready status indicates which projects are ready for engineering to pick up while Accepted signals there is scoping work left to be done. We’ve created a Maintenance status to capture evergreen projects as well as projects that have shipped but are still actively being worked on (e.g. to incorporate changes based on customer feedback). Triage responsibility integrations and API ⁠ If you use Triage responsibility to manage who reviews incoming issues on your team, you now have more options available for setting custom rotations. You can now link to schedules from OpsGenie and Incident.io , in addition to PagerDuty . Alternatively, you can use the API to build your own connections to schedules in other applications. Improvements to document comments ⁠ Open comments are now displayed next to documents and always visible until they’re resolved. You can view a document’s resolved and deleted comments by selecting the checkmark icon at the top right of the page."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2024-03-19-custom-statuses-for-projects",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "October 12, 2023",
+          "title": "Triage responsibility",
+          "description": "Triage responsibility ⁠ You can now enable triage responsibility to define how incoming issues and requests are handled in Triage . When an issue is added to Triage, you can either notify or assign the issue to specific workspace members. We recommend notifications for most product teams, but assignment works well for teams that typically handle small requests that anyone can pick up. If your team uses PagerDuty, you can connect a PagerDuty schedule to automatically rotate who is responsible for triage. Triage responsibility is indicated in issue history, so anyone can easily see who was responsible for handling an issue. We recommend this feature for any team using Triage. To start using triage responsibility, go to your team’s Triage inbox and click the unassigned icon in the header or to the team’s triage settings page. Sidebar filters & Insights everywhere ⁠ We’ve added overview sidebars across all views in the app, including My Issues, team issue views, and project views. Previously only available on custom views and roadmaps, sidebars show you essential details about the set of issues or projects in your view and let you apply quick filters. Open the sidebar from any view with Cmd/Ctrl I . Linear Insights is now also available across all issue and project views for Plus plan members. View subscriptions ⁠ Subscribe to get notified of key changes in the views you care about most. Opt-in to receive a notification when issues are added to the view or when issues are completed or canceled. This makes it easy to track your most important custom views such as high-priority bugs or issues ready for review. You can also enable notifications in the current cycle, backlog, label views, and user profiles. Subscribe to notifications directly from the view and manage subscriptions in notification settings . Also new: ⁠ 💼 Set a default project template for a team 👆 Swipe gestures to close sidebars on touch devices 🗂️ Filter projects and issues by template"
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2023-10-12-triage-responsibility",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "May 2, 2024",
+          "title": "The next generation of Linear projects",
+          "description": "The next generation of Linear projects ⁠ We’ve redesigned projects from the ground up. You can now start projects in Linear when they are just an idea and centralize all of your project work in Linear through research, planning, and execution. Closing the gap between planning and building ⁠ When planning a project, information often gets scattered across multiple platforms like docs, Slack channels, Figma files, and spreadsheets. This fragmentation can lead to data getting misplaced or outdated once work starts, placing a heavy burden on team members to keep project resources accessible and updated for everyone involved. Keeping stakeholders informed throughout the project’s lifecycle is challenging. Our new project design closes the gap between planning and execution. Now, you can now start, plan, and execute your projects entirely within Linear. All project information is consolidated in one place, making it easy to find what you need and establish a clear understanding of priorities and progress. Syncing data between planning documents and issues is now automated, removing the hassle of manual updates. Project Overview ⁠ When you open a project in Linear, you’ll now see an Overview tab. At the top you’ll see project properties including the status, lead, team members, target date, and a quick description. You’ll also see any documents that have been created in the project as well as links to artifacts such as specs, design files, and meeting notes. Collaborative, rich-text project descriptions ⁠ Project Overviews also have a project description that you can use while building out your project. During early phases of project development, you can use this space to jot down notes and ideas. Later, it can be transformed into a formal brief with a detailed description of the project. The text editor supports our full suite of functionality, such as building tables, @-mentioning teammates, issues, projects, and documents, as well as adding comments. Milestones with descriptions ⁠ You can now build out a project’s milestones directly from a project Overview page. Individual milestones support a detailed description with rich text editing and collaborative features. Turn text into issues and documents ⁠ To make the switch from building and planning easier, we’ve made it possible to turn text into issues or documents in a single click. Simply highlight text or a list of bullets to turn it into issues in the project. If the text is in the milestone description, issues will automatically be created under that milestone. You can similarly highlight text and turn it into a document linked to the project. Attach views ⁠ You can now attach views to projects so that important issues are easy to access. They will show up as tabs pinned to the top of the project."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2024-05-02-the-next-generation-of-linear-projects",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "August 30, 2023",
+          "title": "Mentions",
+          "description": "Mentions ⁠ We’ve made it easier to link issues, projects, and documents in Linear. Simply type @ and the name of the object that you want to link in the description or comment, just as you would mention a teammate. As you type, you’ll see matching items appear as options in the search, which we’ve also improved so that the most relevant issues show up. View explore mode ⁠ It is now easier to get started with views. You can make a new view to explore issues without the need to save it first. You can use filters to see a view of issues or projects, configure display options, and even see Insights (if you’re on the Plus plan). This makes it easier to build views, letting you adjust the view incrementally until it meets your need. We’re also utilizing AI to create a prefilled name and description for your view when you’re ready to save it. The new creation flow also opens up the option to explore data temporarily, so you can answer questions and create one-time reports without cluttering up your workspace with views you’ll never use again. You can share these exploratory views with your coworkers."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2023-08-30-mentions",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "February 15, 2024",
+          "title": "Create issues via email",
+          "description": "Create issues via email ⁠ Bring your email-based workflows into Linear by turning emails into issues. Quickly create bug reports and feature requests from customer emails Forward reports to general emails like security@ to specific Linear teams Automatically turn email notifications from service providers into issues Set up a unique intake email for your team so that any emails sent or forwarded to that address will go to Triage or your team’s default workflow status. You can also create unique intake emails for individual templates to automate the issue creation process further and apply specific fields. Learn more and generate intake emails from team or template settings. AI-generated issue titles in Slack ⁠ When you create Linear issues using the Slack integration or with Asks , we now pre-populate the title with AI-generated summaries to save you one step in the issue creation process. Linear Mobile (Private Beta) ⁠ Linear Mobile is now in private beta for iOS and Android. Pre-order to join the waitlist: https://linear.app/mobile . Google Calendar integration ⁠ Sync your status in Linear with out-of-office events from Google Calendar. If someone tries to assign an issue to you or mentions you in a comment when you are OOO, they’ll see that you are unavailable and for how long. /shrug ⁠ Typing :) will now convert to 🙂 and :joy: to 😂 automatically. Type /shrug to get the universal ¯\\_(ツ)_/¯ ."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2024-02-15-create-issues-via-email",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "October 9, 2025",
+          "title": "Label descriptions and archiving",
+          "description": "Label descriptions and archiving ⁠ Labels let you organize issues and projects in ways specific to your team or workspace. They can be used to define custom views and dashboards, or in Triage and SLA rules. We’ve made significant improvements to label functionality and management. Label descriptions ⁠ Add descriptions to labels to clarify their purpose and when they should be applied. Hover over a label from anywhere in the app to read its description. Label descriptions also help inform Product Intelligence on when to suggest a particular label. Archiving labels ⁠ Archive labels when they are no longer needed, but you wish to preserve historical data. Archived labels remain visible on issues and projects where they were previously applied and will continue to work in filters, insights, and views. Label management ⁠ We’ve shipped a series of quality of life improvements for managing labels. You can now easily update labels in bulk, merge multiple labels together, and see triage and SLA rules that they affect. "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-10-09-label-descriptions-and-archiving",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "January 17, 2024",
+          "title": "Project timeframes",
+          "description": "Project timeframes ⁠ Use broad date ranges as project start and target dates instead of specific ones. This lets you plan project timelines at your current level of certainty, such as next month, quarter, or year, when they more accurately reflect product timelines. Plan ahead by selecting more flexible target dates Filter your view to just the timeframe that matters (e.g. Q2 projects) See roadmaps in different time resolutions (e.g. group by month) Communicate launch timelines to colleagues Customize cycle dates ⁠ You can now customize cycle start and end dates to coincide with planning meetings and match the rhythm of your team. Choose the exact start date when activating cycles Edit the start or end date of individual cycles to work around holidays Navigate between individual cycle pages with Opt / Alt + J / K Issues completed during cooldowns are now attributed to the previous cycle"
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2024-01-17-project-timeframes",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "October 25, 2023",
+          "title": "Linear Asks",
+          "description": "Introducing Linear Asks ⁠ Let everyone in your Slack workspace turn their requests into Linear issues — even if they don’t have a Linear account. Found a bug? Have a question? Just create an Ask to send your request to the relevant Linear team. Eliminate cluttered channels and reduce context switching. Streamline intake with workflows, templates, and automations See realtime updates in Slack and get notified when your Ask is complete Receive requests in Linear in a shared team inbox Apply SLAs to time-sensitive requests Asks is available on the Plus plan and can be enabled in settings . Try Asks and other Plus features for 30 days with a free trial . Learn more ↗"
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2023-10-25-linear-asks",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "August 16, 2023",
+          "title": "Project progress reports",
+          "description": "Progress reports for projects ⁠ Project updates now include a concise overview of changes in a project since the last project update. Below the project health and written summary, you’ll see key metrics around issues completed, progress toward milestones, as well as changes to target dates, project leads, and teams involved in the project. This makes it easier to see progress at a glance and spot when a project might be at risk. These new progress reports are included in project updates shared to Slack if you have set up the notification in project update settings (we highly recommend it). This makes it easy to communicate progress to stakeholders across your organization. Project boards ⁠ Whenever you’re looking at a list of projects, you can now view it in a board layout in addition to the list and timeline views. The board layout supports the same display options as lists and can be grouped by roadmap or by project status, project lead, or project health. We’ve added flexibility so that you can configure different properties to appear on different layouts. For example, a view of this quarter’s projects seen in the board layout can show multiple properties while the list view can be kept simple and only show the project status, health, and lead. Issue reactions ⁠ You can now add emoji reactions to issues to provide quick feedback or celebrate a win. A button to add a reaction is available below the issue description, right above where you would add sub-issues. The issue’s creator will receive a notification for reactions to their issue. All standard emojis as well as any custom emojis you have imported from Slack are available to use. Slack integration improvements ⁠ The Linear Slack integration now lets you link a message to an existing Linear issue in addition to creating a new issue from a message. Select the “Link existing issue…” action from the overflow menu for any message in Slack to search across all issues currently in your Linear workspace. You can search by ID or title of the issue."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2023-08-16-project-progress-reports",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "November 15, 2023",
+          "title": "New Git automation: Ready for merge",
+          "description": "New Git automation: Ready for merge ⁠ You can now add issue status automations for pull requests that have passed checks and are ready to be merged. This new workflow step is available for both GitHub and GitLab and can be configured in your team’s Workflow settings. Linear will capture both approvals and passing checks/pipelines according to your repository’s branch protection rules. For example, if you require two approvals and specific checks to pass, Linear will update the issue status only when those conditions are met. The new status automation can be combined with a View Subscription to subscribe to all new issues that are marked as ready for merge which can be helpful for QA workflows. It also allows you to differentiate between issues in code review versus issues that have been approved.  Improved authentication controls ⁠  We shipped significantly improved controls to manage your authentication sessions. The new Security & Access settings page lists all authenticated desktop application and browser sessions with security information such as location, IP address, and last seen status. This makes it easier than ever to audit access to your account. You’ll also find a list of all OAuth integrations you have granted access to. To enable this level of granularity we completely reworked how Linear handles sessions behind the scenes. As a result, we now also allow better control over session length so you won’t get logged out by surprise. "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2023-11-15-github-workflow-updates",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "July 30, 2025",
+          "title": "Agent Interaction Guidelines and SDK",
+          "description": "Since the launch of Linear for Agents , teams have started using agents to accomplish real work inside of Linear. We’ve seen developers build agents that can write requirements, scope issues and projects, perform QA, fix bugs, and build features. From those early explorations, we’ve learned a lot about what makes agent collaboration work well — and where there’s still room to improve. Agent Interaction Guidelines ⁠ We’ve distilled the learnings from our agent partners into a new framework called the Agent Interaction Guidelines (AIG) . These principles and practices help developers design agents that integrate more naturally into human workflows. If you’re building agents and thinking through similar challenges, we encourage you to use AIG as a reference. AIG is a living document, and we expect to continually add to it as we learn more in practice. Agent Interaction SDK (Developer preview) ⁠ To put the AIG principles into practice, we are also releasing a developer preview of our new Agent Interaction SDK . The Agent Interaction SDK gives developers a structured way to define how agents communicate status and progress. Now, developers can define how agents should communicate with the users using our SDK, and Linear renders the appropriate UI automatically. Here’s what’s new in the Agent Interaction SDK: Agent Delegation Assignment now reflects accountability. When a user delegates an issue to an agent, the user remains the primary assignee, while the agent is added as a contributor working on the user’s behalf. Agent Session Agents can share a rich status indicating whether they’re actively working, waiting for input, have encountered an error, or completed their work. Agent Activity Agents can expose detailed activity like their reasoning steps, tool usage, prompts for clarification, and final responses. These updates give agent developers a structured, semantic way to communicate agent behavior, while giving users realtime visibility into what agents are doing — all within Linear where teams already manage their work. The Agent Interaction SDK is available as a developer preview, and developers can start implementing the new capabilities today. To build your own agent, check out the Developing agents doc and join the #api-agents channel in our Community Slack for support. "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2025-07-30-agent-interaction-guidelines-and-sdk",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "February 13, 2026",
+          "title": "Advanced filters and share issues in private teams",
+          "description": " Refine your searches, views, and dashboards with advanced filters. Combine multiple AND / OR conditions to define exactly what you want to see. For example, track high-priority bugs for prospective customers in a single view by combining Priority , Label , and Customer status filters. Subscribe to a view to get notified when issues match your conditions, or use advanced filters to power targeted dashboards. Get started by choosing advanced filter from the filter menu, or use AI filter to describe what you’re looking for in natural language. Share issues from private teams ⁠ You can now share individual issues from private teams with specific users outside of the team. This is especially useful when bringing collaborators on to solve individual problems for highly sensitive teams, like security or HR. You can assign them a specific issue from your team without giving them access to the rest of the team’s data. Shared issues will have a banner prominently displayed to indicate who that issue is visible to. Private issue sharing is available on Enterprise plans. Learn more in our docs . Create projects and initiatives on Android and iOS ⁠ Capture ideas on the go by creating new projects and initiatives on Linear’s mobile apps. Write project summaries and properties to express your intent, then build out full descriptions and milestones later. Gemini Enterprise connector ⁠ Gemini Enterprise users can now create issues from Gemini, and access data from their existing issues and projects. Learn more in our docs . "
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2026-02-13-advanced-filters-and-share-issues-in-private-teams",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "February 1, 2024",
+          "title": "Project update comments",
+          "description": "Project update comments ⁠ You can now comment on project updates to discuss changes and ask follow up questions. Comments sync bi-directionally across Linear and Slack, so everyone can chime in on one thread — even teammates who don’t have a Linear account. You can now also: Subscribe to receive updates from specific projects Copy project updates as markdown for easy sharing Disable progress report metrics on individual updates Tables ⁠ A long-standing feature request, Linear now support tables in issue descriptions, documents, and comments. Add a table using the /table command. Branch-specific workflow automations ⁠ Set custom workflow automations based on particular target branches with our GitHub and GitLab integrations. For example, you can set up your workflow so that when a PR is merged to… staging -> the issue status will change to In QA main -> the issue status will change to Deployed You can also override a default rule in a particular branch with no action if desired, so that issues linked to a change in that branch will not change status. Branch rules can also be specified using regex (e.g., ^fea/.* can set automations for all of your feature branches). Update your configuration in your team’s Workflow settings ."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2024-02-01-project-update-comments",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    },
+    {
+      "changelog_entries": [
+        {
+          "date": "December 14, 2023",
+          "title": "GitHub Issues Sync",
+          "description": "GitHub Issues Sync ⁠ We’ve heard your feedback that you would like to manage issues for open source projects in Linear. With GitHub Issues Sync, your OSS issues can now be synced bidirectionally between GitHub and Linear. This lets you triage and discuss your community requests in the same place as all of your other work. Issues in linked GitHub repositories will show up in Linear. Title, description, status, labels, assignee, and comments on the GitHub issue will sync across both applications. Reply to GitHub issue comments from Linear via the synced thread or have separate, private discussions in the issue with your teammates. To start ingesting issues from your OSS repository, set up the integration in GitHub Integration settings . Integrations gallery ⁠ You can now browse and search for all integrations, including those made by third parties, in the new integrations gallery in workspace settings. Individual integrations settings pages have been updated to include screenshots, a detailed description, and configuration instructions."
+        }
+      ],
+      "product_page_url": "https://linear.app/changelog/2023-12-14-github-issues-sync",
+      "input": {
+        "url": "https://linear.app/changelog"
+      }
+    }
+  ]
+}
